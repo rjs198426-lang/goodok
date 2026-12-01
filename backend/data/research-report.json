@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-11-30T11:47:24Z",
+  "generatedAt": "2026-12-01T02:27:06Z",
   "pipelineVersion": 5,
   "benefitChanges": {
     "new": 0,
     "changed": 0,
-    "reconfirmed": 8
+    "reconfirmed": 6
   },
   "publishedOffers": 8,
   "catalogueServices": 76,
   "newServicesCumulative": 23,
   "newServicesThisRun": 0,
-  "candidatesRetained": 4629,
-  "candidatesIncludingRejected": 5486,
+  "candidatesRetained": 4650,
+  "candidatesIncludingRejected": 5507,
   "factCheckOutcomes": {
     "needs_verification": 1461,
     "official_verified": 7,
     "partial_match": 33
   },
   "latestRun": {
-    "startedAt": "2026-11-30T11:45:52Z",
+    "startedAt": "2026-12-01T02:25:16Z",
     "searchAttempts": 33,
     "newServices": 0,
     "factChecks": {
@@ -79,6 +79,161 @@
   },
   "offers": [
     {
+      "id": "df37fa02e9e610ce3b5fbf87",
+      "campaignId": "lovable-student-pro",
+      "service": "lovable",
+      "title": "Lovable Pro 학생 할인",
+      "benefit": "학생 인증 시 최대 12개월 50% 할인",
+      "detail": "Lovable Pro 학생 할인",
+      "conditions": "학교 이메일·재학 인증 및 무료 플랜 이용자 대상. Pro 100크레딧 월간 플랜 할인, 취소하면 할인 재활성화 불가. 기간 후 정상 요금 적용.",
+      "source": "https://lovable.dev/students",
+      "publisher": "Lovable 공식",
+      "ends": null,
+      "planId": "pro-100",
+      "eligibility": "eligible_student",
+      "offerType": "eligibility",
+      "endsKnown": false,
+      "audience": {
+        "student": true
+      },
+      "checked": "2026-12-01",
+      "verifiedAt": "2026-12-01T02:27:06Z",
+      "firstSeen": "2026-11-11T08:37:25Z",
+      "factCheck": {
+        "status": "official_verified",
+        "checkedAt": "2026-12-01T02:27:06Z",
+        "officialSource": "https://lovable.dev/students"
+      }
+    },
+    {
+      "id": "087184eee8bb004a3643d0ba",
+      "campaignId": "spotify-student-trial",
+      "service": "spotify",
+      "title": "Spotify 학생 요금제 체험",
+      "benefit": "학생 요금제 첫 1개월 ₩0",
+      "detail": "Spotify 학생 요금제 체험",
+      "conditions": "승인된 대학 교육 기관 재학생 등 이용 자격 제한. 이후 월 ₩6,600(부가세 포함). 이전 체험 이력 확인.",
+      "source": "https://www.spotify.com/kr/premium/",
+      "publisher": "Spotify 한국 공식",
+      "ends": null,
+      "planId": "student",
+      "eligibility": "eligible_student",
+      "offerType": "trial",
+      "endsKnown": false,
+      "audience": {
+        "student": true
+      },
+      "checked": "2026-12-01",
+      "verifiedAt": "2026-12-01T02:27:06Z",
+      "firstSeen": "2026-10-27T15:02:51Z",
+      "factCheck": {
+        "status": "official_verified",
+        "checkedAt": "2026-12-01T02:27:06Z",
+        "officialSource": "https://www.spotify.com/kr/premium/"
+      }
+    },
+    {
+      "id": "2acd5057bab19be4a80b7a0b",
+      "campaignId": "apple-family-trial",
+      "service": "apple-music",
+      "title": "Apple Music 가족 요금제 체험",
+      "benefit": "가족 요금제 1개월 무료",
+      "detail": "Apple Music 가족 요금제 체험",
+      "conditions": "신규 가족 구독 자격 확인. 체험 이후 월 ₩13,500. 가족 공유·자동 갱신 조건 확인.",
+      "source": "https://www.apple.com/kr/apple-music/",
+      "publisher": "Apple Music 한국 공식",
+      "ends": null,
+      "planId": "family",
+      "eligibility": "new_family",
+      "offerType": "trial",
+      "endsKnown": false,
+      "audience": {
+        "newCustomer": true
+      },
+      "checked": "2026-12-01",
+      "verifiedAt": "2026-12-01T02:27:06Z",
+      "firstSeen": "2026-10-27T14:55:54Z",
+      "factCheck": {
+        "status": "official_verified",
+        "checkedAt": "2026-12-01T02:27:06Z",
+        "officialSource": "https://www.apple.com/kr/apple-music/"
+      }
+    },
+    {
+      "id": "90d2b13a6deb8abc9b52a56f",
+      "campaignId": "apple-device-trial",
+      "service": "apple-music",
+      "title": "Apple Music 대상 기기 구매 체험",
+      "benefit": "대상 기기 구매 시 3개월 무료",
+      "detail": "Apple Music 대상 기기 구매 체험",
+      "conditions": "적용 대상 기기 구매 및 체험 자격 확인. 일반 신규 체험과 중복 여부·이후 자동 갱신 요금 확인.",
+      "source": "https://www.apple.com/kr/apple-music/",
+      "publisher": "Apple Music 한국 공식",
+      "ends": null,
+      "planId": "individual",
+      "eligibility": "eligible_device",
+      "offerType": "trial",
+      "endsKnown": false,
+      "audience": {
+        "device": true,
+        "newCustomer": true
+      },
+      "checked": "2026-12-01",
+      "verifiedAt": "2026-12-01T02:27:06Z",
+      "firstSeen": "2026-10-27T14:55:54Z",
+      "factCheck": {
+        "status": "official_verified",
+        "checkedAt": "2026-12-01T02:27:06Z",
+        "officialSource": "https://www.apple.com/kr/apple-music/"
+      }
+    },
+    {
+      "id": "4b0ac5dbb84be7dce5c71f98",
+      "service": "apple-music",
+      "title": "Apple Music 한국 신규 개인 체험",
+      "benefit": "Apple Music 신규 1개월 무료",
+      "detail": "Apple Music 한국 신규 개인 체험",
+      "conditions": "신규 가입 자격 확인. 체험 이후 개인 월 ₩8,900. 자동 갱신과 기기별 혜택 중복 조건 확인.",
+      "source": "https://www.apple.com/kr/apple-music/",
+      "publisher": "Apple Music 한국 공식",
+      "ends": null,
+      "offerType": "trial",
+      "endsKnown": false,
+      "audience": {
+        "newCustomer": true
+      },
+      "checked": "2026-12-01",
+      "verifiedAt": "2026-12-01T02:27:06Z",
+      "firstSeen": "2026-10-25T09:41:23Z",
+      "factCheck": {
+        "status": "official_verified",
+        "checkedAt": "2026-12-01T02:27:06Z",
+        "officialSource": "https://www.apple.com/kr/apple-music/"
+      }
+    },
+    {
+      "id": "9b015f671c3754d75a01d6b4",
+      "service": "surfshark",
+      "title": "Surfshark One 첫 이용 기간 선결제",
+      "benefit": "첫 27개월 $61.83",
+      "detail": "Surfshark One 첫 이용 기간 선결제",
+      "conditions": "세금·갱신 가격 별도. 표시 통화와 지역별 적용 조건 확인.",
+      "source": "https://surfshark.com/pricing",
+      "publisher": "Surfshark 공식",
+      "ends": null,
+      "offerType": "introductory",
+      "endsKnown": false,
+      "audience": {},
+      "checked": "2026-12-01",
+      "verifiedAt": "2026-12-01T02:27:06Z",
+      "firstSeen": "2026-10-25T09:41:23Z",
+      "factCheck": {
+        "status": "official_verified",
+        "checkedAt": "2026-12-01T02:27:06Z",
+        "officialSource": "https://surfshark.com/pricing"
+      }
+    },
+    {
       "id": "01d568494298d8af6bff29dc",
       "campaignId": "proton-bf-plus",
       "service": "protonvpn",
@@ -130,161 +285,6 @@
         "status": "official_verified",
         "checkedAt": "2026-11-30T11:47:24Z",
         "officialSource": "https://protonvpn.com/black-friday"
-      }
-    },
-    {
-      "id": "df37fa02e9e610ce3b5fbf87",
-      "campaignId": "lovable-student-pro",
-      "service": "lovable",
-      "title": "Lovable Pro 학생 할인",
-      "benefit": "학생 인증 시 최대 12개월 50% 할인",
-      "detail": "Lovable Pro 학생 할인",
-      "conditions": "학교 이메일·재학 인증 및 무료 플랜 이용자 대상. Pro 100크레딧 월간 플랜 할인, 취소하면 할인 재활성화 불가. 기간 후 정상 요금 적용.",
-      "source": "https://lovable.dev/students",
-      "publisher": "Lovable 공식",
-      "ends": null,
-      "planId": "pro-100",
-      "eligibility": "eligible_student",
-      "offerType": "eligibility",
-      "endsKnown": false,
-      "audience": {
-        "student": true
-      },
-      "checked": "2026-11-30",
-      "verifiedAt": "2026-11-30T11:47:24Z",
-      "firstSeen": "2026-11-11T08:37:25Z",
-      "factCheck": {
-        "status": "official_verified",
-        "checkedAt": "2026-11-30T11:47:24Z",
-        "officialSource": "https://lovable.dev/students"
-      }
-    },
-    {
-      "id": "087184eee8bb004a3643d0ba",
-      "campaignId": "spotify-student-trial",
-      "service": "spotify",
-      "title": "Spotify 학생 요금제 체험",
-      "benefit": "학생 요금제 첫 1개월 ₩0",
-      "detail": "Spotify 학생 요금제 체험",
-      "conditions": "승인된 대학 교육 기관 재학생 등 이용 자격 제한. 이후 월 ₩6,600(부가세 포함). 이전 체험 이력 확인.",
-      "source": "https://www.spotify.com/kr/premium/",
-      "publisher": "Spotify 한국 공식",
-      "ends": null,
-      "planId": "student",
-      "eligibility": "eligible_student",
-      "offerType": "trial",
-      "endsKnown": false,
-      "audience": {
-        "student": true
-      },
-      "checked": "2026-11-30",
-      "verifiedAt": "2026-11-30T11:47:24Z",
-      "firstSeen": "2026-10-27T15:02:51Z",
-      "factCheck": {
-        "status": "official_verified",
-        "checkedAt": "2026-11-30T11:47:24Z",
-        "officialSource": "https://www.spotify.com/kr/premium/"
-      }
-    },
-    {
-      "id": "2acd5057bab19be4a80b7a0b",
-      "campaignId": "apple-family-trial",
-      "service": "apple-music",
-      "title": "Apple Music 가족 요금제 체험",
-      "benefit": "가족 요금제 1개월 무료",
-      "detail": "Apple Music 가족 요금제 체험",
-      "conditions": "신규 가족 구독 자격 확인. 체험 이후 월 ₩13,500. 가족 공유·자동 갱신 조건 확인.",
-      "source": "https://www.apple.com/kr/apple-music/",
-      "publisher": "Apple Music 한국 공식",
-      "ends": null,
-      "planId": "family",
-      "eligibility": "new_family",
-      "offerType": "trial",
-      "endsKnown": false,
-      "audience": {
-        "newCustomer": true
-      },
-      "checked": "2026-11-30",
-      "verifiedAt": "2026-11-30T11:47:24Z",
-      "firstSeen": "2026-10-27T14:55:54Z",
-      "factCheck": {
-        "status": "official_verified",
-        "checkedAt": "2026-11-30T11:47:24Z",
-        "officialSource": "https://www.apple.com/kr/apple-music/"
-      }
-    },
-    {
-      "id": "90d2b13a6deb8abc9b52a56f",
-      "campaignId": "apple-device-trial",
-      "service": "apple-music",
-      "title": "Apple Music 대상 기기 구매 체험",
-      "benefit": "대상 기기 구매 시 3개월 무료",
-      "detail": "Apple Music 대상 기기 구매 체험",
-      "conditions": "적용 대상 기기 구매 및 체험 자격 확인. 일반 신규 체험과 중복 여부·이후 자동 갱신 요금 확인.",
-      "source": "https://www.apple.com/kr/apple-music/",
-      "publisher": "Apple Music 한국 공식",
-      "ends": null,
-      "planId": "individual",
-      "eligibility": "eligible_device",
-      "offerType": "trial",
-      "endsKnown": false,
-      "audience": {
-        "device": true,
-        "newCustomer": true
-      },
-      "checked": "2026-11-30",
-      "verifiedAt": "2026-11-30T11:47:24Z",
-      "firstSeen": "2026-10-27T14:55:54Z",
-      "factCheck": {
-        "status": "official_verified",
-        "checkedAt": "2026-11-30T11:47:24Z",
-        "officialSource": "https://www.apple.com/kr/apple-music/"
-      }
-    },
-    {
-      "id": "4b0ac5dbb84be7dce5c71f98",
-      "service": "apple-music",
-      "title": "Apple Music 한국 신규 개인 체험",
-      "benefit": "Apple Music 신규 1개월 무료",
-      "detail": "Apple Music 한국 신규 개인 체험",
-      "conditions": "신규 가입 자격 확인. 체험 이후 개인 월 ₩8,900. 자동 갱신과 기기별 혜택 중복 조건 확인.",
-      "source": "https://www.apple.com/kr/apple-music/",
-      "publisher": "Apple Music 한국 공식",
-      "ends": null,
-      "offerType": "trial",
-      "endsKnown": false,
-      "audience": {
-        "newCustomer": true
-      },
-      "checked": "2026-11-30",
-      "verifiedAt": "2026-11-30T11:47:24Z",
-      "firstSeen": "2026-10-25T09:41:23Z",
-      "factCheck": {
-        "status": "official_verified",
-        "checkedAt": "2026-11-30T11:47:24Z",
-        "officialSource": "https://www.apple.com/kr/apple-music/"
-      }
-    },
-    {
-      "id": "9b015f671c3754d75a01d6b4",
-      "service": "surfshark",
-      "title": "Surfshark One 첫 이용 기간 선결제",
-      "benefit": "첫 27개월 $61.83",
-      "detail": "Surfshark One 첫 이용 기간 선결제",
-      "conditions": "세금·갱신 가격 별도. 표시 통화와 지역별 적용 조건 확인.",
-      "source": "https://surfshark.com/pricing",
-      "publisher": "Surfshark 공식",
-      "ends": null,
-      "offerType": "introductory",
-      "endsKnown": false,
-      "audience": {},
-      "checked": "2026-11-30",
-      "verifiedAt": "2026-11-30T11:47:24Z",
-      "firstSeen": "2026-10-25T09:41:23Z",
-      "factCheck": {
-        "status": "official_verified",
-        "checkedAt": "2026-11-30T11:47:24Z",
-        "officialSource": "https://surfshark.com/pricing"
       }
     }
   ],
@@ -1338,31 +1338,6 @@
       "nextCheckAt": "2026-11-18T14:34:26Z"
     },
     {
-      "name": "Official links: prime-video",
-      "status": "no_relevant_results",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Sitemap: prime-video",
-      "status": "unavailable",
-      "nextCheckAt": "2026-11-27T00:29:25Z"
-    },
-    {
-      "name": "Official links: naver-plus",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Sitemap: naver-plus",
-      "status": "unavailable",
-      "nextCheckAt": "2026-11-27T00:29:25Z"
-    },
-    {
-      "name": "Official links: coupang",
-      "status": "unavailable",
-      "nextCheckAt": "2026-11-27T09:38:17Z"
-    },
-    {
       "name": "Official links: amazon-prime",
       "status": "unavailable",
       "nextCheckAt": "2026-11-26T13:38:17Z"
@@ -1738,11 +1713,6 @@
       "nextCheckAt": "2026-11-30T22:20:39Z"
     },
     {
-      "name": "AppSumo",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
       "name": "Official links: disney-plus",
       "status": "ok",
       "nextCheckAt": null
@@ -1773,42 +1743,7 @@
       "nextCheckAt": "2026-11-30T07:58:43Z"
     },
     {
-      "name": "Sumo 구독 할인",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "StackSocial",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
       "name": "Slickdeals",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Google",
-      "status": "no_relevant_results",
-      "nextCheckAt": "2026-11-30T17:45:52Z"
-    },
-    {
-      "name": "Naver",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Bing",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Bing RSS",
-      "status": "no_relevant_results",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Public tool directory",
       "status": "ok",
       "nextCheckAt": null
     },
@@ -1838,11 +1773,6 @@
       "nextCheckAt": null
     },
     {
-      "name": "Google News",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
       "name": "DealMirror",
       "status": "ok",
       "nextCheckAt": null
@@ -1861,184 +1791,250 @@
       "name": "퀘이사존 핫딜",
       "status": "unavailable",
       "nextCheckAt": "2026-12-01T11:45:52Z"
+    },
+    {
+      "name": "Google",
+      "status": "no_relevant_results",
+      "nextCheckAt": "2026-12-01T08:25:16Z"
+    },
+    {
+      "name": "Naver",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Bing",
+      "status": "no_relevant_results",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Bing RSS",
+      "status": "no_relevant_results",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Public tool directory",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Official links: prime-video",
+      "status": "no_relevant_results",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Sitemap: prime-video",
+      "status": "unavailable",
+      "nextCheckAt": "2026-12-02T02:25:16Z"
+    },
+    {
+      "name": "Official links: naver-plus",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Sitemap: naver-plus",
+      "status": "unavailable",
+      "nextCheckAt": "2026-12-02T02:25:16Z"
+    },
+    {
+      "name": "Official links: coupang",
+      "status": "unavailable",
+      "nextCheckAt": "2026-12-02T02:25:16Z"
+    },
+    {
+      "name": "Google News",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "AppSumo",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Sumo 구독 할인",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "StackSocial",
+      "status": "ok",
+      "nextCheckAt": null
     }
   ],
   "retrieval": {
     "outcomes": {
-      "captcha": 3,
-      "cross_site_redirect": 67,
-      "deferred_captcha": 3,
-      "deferred_cross_site_redirect": 7,
-      "deferred_http_403": 23,
-      "deferred_http_404": 3,
-      "deferred_render_budget_exhausted": 8,
-      "gzip": 6,
-      "http_403": 74,
-      "http_404": 37,
-      "http_406": 1,
+      "captcha": 2,
+      "cross_site_redirect": 26,
+      "deferred_captcha": 1,
+      "deferred_cross_site_redirect": 1,
+      "deferred_http_403": 8,
+      "deferred_http_404": 1,
+      "deferred_render_budget_exhausted": 3,
+      "gzip": 3,
+      "http_403": 60,
+      "http_404": 26,
       "http_429": 2,
-      "http_502": 2,
-      "http_503": 1,
-      "network_error": 2,
       "non_public_url": 1,
-      "ok": 394,
-      "render_budget_exhausted": 65,
+      "ok": 177,
+      "render_budget_exhausted": 36,
       "render_http_403": 2,
-      "timeout": 6,
-      "unexpected_content_type": 10
+      "timeout": 3,
+      "unexpected_content_type": 8
     },
-    "cacheHitsThisRun": 13,
+    "cacheHitsThisRun": 29,
     "renderAttemptsThisRun": 10,
     "recentFailures": [
       {
-        "url": "https://www.tving.com/live/C00711",
-        "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
+        "url": "https://nordvpn.com/pricing/",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
       },
       {
-        "url": "https://www.tving.com/live/C00709",
-        "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-11-30T19:47:24Z"
+        "url": "https://www.adobe.com/kr/offer-terms/cc-full-special-offer-intro.html",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
+      },
+      {
+        "url": "https://www.lguplus.com/pogg/evet",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
+      },
+      {
+        "url": "https://www.spotify.com/signup",
+        "reason": "captcha",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
+      },
+      {
+        "url": "https://www.tving.com/event",
+        "reason": "http_404",
+        "nextCheckAt": "2026-12-01T14:27:06Z"
+      },
+      {
+        "url": "https://www.canva.com/pricing/",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
       },
       {
         "url": "https://www.tving.com/live/C00593",
         "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
-        "url": "https://www.coupangplay.com/",
-        "reason": "render_http_403",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
-      },
-      {
-        "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=ppomppu4",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1982558",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1992266",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1991771",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1894026",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1992801",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1791554",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1991998",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1993312",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1999546",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://quasarzone.com/bbs/qb_saleinfo/views/1993296",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
-      },
-      {
-        "url": "https://www.notion.so/product/ai",
+        "url": "https://www.tving.com/live/C52420",
         "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
-        "url": "https://alpha.midjourney.com/editor/new",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
+        "url": "https://www.tving.com/live/C52470",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
-        "url": "https://www.wavve.com/",
+        "url": "https://bitwarden.com/pricing-all/",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-11-30T12:47:24Z"
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
-        "url": "https://www.coupang.com/",
+        "url": "https://www.backblaze.com/cloud-storage/pricing",
+        "reason": "captcha",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
+      },
+      {
+        "url": "https://runwayml.com/pricing",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-01T14:27:06Z"
+      },
+      {
+        "url": "https://www.forbes.com/advisor/business/software/best-free-ecommerce-website-builder/",
         "reason": "http_403",
-        "nextCheckAt": "2026-12-01T11:47:24Z"
+        "nextCheckAt": "2026-12-02T02:27:06Z"
       },
       {
-        "url": "https://www.amazon.com/amazonprime",
-        "reason": "http_429",
-        "nextCheckAt": "2026-11-30T12:47:24Z"
+        "url": "https://event.sessions.us/kwhero/mastering-keyword-research-&-content-creation-with-kwhero-ai",
+        "reason": "non_public_url",
+        "nextCheckAt": "2026-12-01T14:27:06Z"
+      },
+      {
+        "url": "https://www.lguplus.com/pogg/",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
+      },
+      {
+        "url": "https://www.adobe.com/kr/creativecloud/plans.html",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
+      },
+      {
+        "url": "https://www.zoom.com/en/products/virtual-meetings/",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
         "url": "https://www.duolingo.com/super",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-11-30T13:47:24Z"
+        "nextCheckAt": "2026-12-01T06:27:06Z"
+      },
+      {
+        "url": "https://www.canva.com/",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
+      },
+      {
+        "url": "https://www.duolingo.com/",
+        "reason": "render_budget_exhausted",
+        "nextCheckAt": "2026-12-01T14:27:06Z"
+      },
+      {
+        "url": "https://webtoon.kakao.com/",
+        "reason": "render_budget_exhausted",
+        "nextCheckAt": "2026-12-01T14:27:06Z"
+      },
+      {
+        "url": "https://www.midjourney.com/",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
+      },
+      {
+        "url": "https://drive.kakao.com/",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-01T14:27:06Z"
+      },
+      {
+        "url": "https://nordvpn.com/",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-02T02:27:06Z"
+      },
+      {
+        "url": "https://www.notion.com/",
+        "reason": "render_budget_exhausted",
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
         "url": "https://www.kakaocorp.com/",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
-        "url": "https://www.deezer.com/offers_sitemap/discount.xml",
-        "reason": "unexpected_content_type",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
-      },
-      {
-        "url": "https://www.deezer.com/offers_sitemap/duo.xml",
-        "reason": "unexpected_content_type",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
-      },
-      {
-        "url": "https://www.deezer.com/offers_sitemap/family.xml",
-        "reason": "unexpected_content_type",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
-      },
-      {
-        "url": "https://webtoon.kakao.com/event?event_id=3921408393",
+        "url": "https://page.kakao.com/open/webview/event/?hash_uid=4842551a5c465a468fd16d91d2c30f7c",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
-        "url": "https://page.kakao.com/open/webview/event/?hash_uid=2d0e4c348bc10d5a6e27e1e306e090f2",
+        "url": "https://page.kakao.com/open/webview/event/?hash_uid=5a47035d1d248206e23f5ef3f32ee2ff",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
-        "url": "https://page.kakao.com/open/webview/event/?hash_uid=dca100c9633d34a1e27fad2785b77f89",
+        "url": "https://page.kakao.com/open/webview/event/?hash_uid=7739e98e292ef2181d70dfc592e1844a",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       },
       {
-        "url": "https://page.kakao.com/open/webview/event/?hash_uid=0897477c48b66b659e09dd057eac98d7",
+        "url": "https://www.spotify.com/kr-ko/legal/premium-promotional-offer-terms/",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-11-30T23:47:24Z"
+        "nextCheckAt": "2026-12-01T14:27:06Z"
       }
     ]
   },
