@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T23:00:22Z",
-  "lastSuccessAt": "2026-12-10T23:00:22Z",
+  "generatedAt": "2026-12-11T07:54:02Z",
+  "lastSuccessAt": "2026-12-11T07:54:02Z",
   "offers": [
     {
       "id": "df37fa02e9e610ce3b5fbf87",
@@ -21,12 +21,12 @@
       "audience": {
         "student": true
       },
-      "checked": "2026-12-10",
-      "verifiedAt": "2026-12-10T23:00:22Z",
+      "checked": "2026-12-11",
+      "verifiedAt": "2026-12-11T07:54:02Z",
       "firstSeen": "2026-11-11T08:37:25Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-10T23:00:22Z",
+        "checkedAt": "2026-12-11T07:54:02Z",
         "officialSource": "https://lovable.dev/students"
       }
     },
@@ -48,12 +48,12 @@
       "audience": {
         "student": true
       },
-      "checked": "2026-12-10",
-      "verifiedAt": "2026-12-10T23:00:22Z",
+      "checked": "2026-12-11",
+      "verifiedAt": "2026-12-11T07:54:02Z",
       "firstSeen": "2026-10-27T15:02:51Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-10T23:00:22Z",
+        "checkedAt": "2026-12-11T07:54:02Z",
         "officialSource": "https://www.spotify.com/kr/premium/"
       }
     },
@@ -76,12 +76,12 @@
         "device": true,
         "newCustomer": true
       },
-      "checked": "2026-12-10",
-      "verifiedAt": "2026-12-10T23:00:22Z",
+      "checked": "2026-12-11",
+      "verifiedAt": "2026-12-11T07:54:02Z",
       "firstSeen": "2026-10-27T14:55:54Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-10T23:00:22Z",
+        "checkedAt": "2026-12-11T07:54:02Z",
         "officialSource": "https://www.apple.com/kr/apple-music/"
       }
     },
@@ -98,12 +98,12 @@
       "offerType": "introductory",
       "endsKnown": false,
       "audience": {},
-      "checked": "2026-12-10",
-      "verifiedAt": "2026-12-10T23:00:22Z",
+      "checked": "2026-12-11",
+      "verifiedAt": "2026-12-11T07:54:02Z",
       "firstSeen": "2026-10-25T09:41:23Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-10T23:00:22Z",
+        "checkedAt": "2026-12-11T07:54:02Z",
         "officialSource": "https://surfshark.com/pricing"
       }
     }
@@ -823,7 +823,7 @@
       "id": "adobe",
       "name": "Adobe 한국",
       "status": "unavailable",
-      "errorCode": "http_403",
+      "errorCode": "deferred_http_403",
       "verifiedOffers": 0,
       "parseDiagnostics": null
     },
@@ -831,7 +831,7 @@
       "id": "nordvpn",
       "name": "NordVPN",
       "status": "unavailable",
-      "errorCode": "http_403",
+      "errorCode": "deferred_http_403",
       "verifiedOffers": 0,
       "parseDiagnostics": null
     },
@@ -884,7 +884,7 @@
       "id": "yodok",
       "name": "LG U+ 유독",
       "status": "unavailable",
-      "errorCode": "http_403",
+      "errorCode": "deferred_http_403",
       "verifiedOffers": 0,
       "parseDiagnostics": null
     },
@@ -908,7 +908,7 @@
       "id": "canva",
       "name": "Canva",
       "status": "unavailable",
-      "errorCode": "http_403",
+      "errorCode": "deferred_http_403",
       "verifiedOffers": 0,
       "parseDiagnostics": null
     },
@@ -947,9 +947,9 @@
   ],
   "catalogUpdate": {
     "version": "2026-12-11",
-    "revision": 1,
-    "signature": "a4b65295cfdb42aebbcb51c769946c279f7b3c51017cecbd047a29bd4fa7b8aa",
-    "publishedAt": "2026-12-10T23:00:22Z",
+    "revision": 2,
+    "signature": "99b68cd59df932c106eef418537a4f5f9dc041e8c7a8712e0219a07f7a6fe9a3",
+    "publishedAt": "2026-12-11T07:54:02Z",
     "timezone": "Asia/Seoul",
     "scheduledTime": "01:00",
     "incremental": true,
@@ -1246,19 +1246,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "assistant",
-        "purposes": [
-          "assistant"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUApO/yUCL/uQB/ugAAAAAAo+8Av/9/vwD/Pz//vwB+uQDxTyH/uAD/wwCFxADxTyIAqv+qqgD/qgAApO8At/9+ugCAugCFxQCO0AD/VQDzUCL/VST/VVX/ugD/wgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABXBUbdAAAAYHRSTlP+/v7+AMMEBAQEw8PD/v77AwMDlf+V+cP/A5XDA5XDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkTV3AAAAkUlEQVR42u3QOQ6DQBBE0R7T7JjNBu++/zEREuRUMAn6P289VVs4XhdqL3Kv2kTIAAAAAAAAAAAAAAAAAAAAzgR0QjswR1oQNuDZClkt9Hn7d/DpUQmZR84Kpdd6MuRKlin1KzCWSvFflCrdvB/992+ETOmeelZ6c1WSANuAixAAAAAAAAAAAAAAAAAAAACA0AKig1shF/c1KgAAAABJRU5ErkJggg==",
           "sha256": "ccfa7d269606e483d861e9878733c3516c7890c6ce273397ff745d10f3e3d1e7",
@@ -1284,19 +1271,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "coding",
-        "purposes": [
-          "coding"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": true,
-          "recurringPrice": true,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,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",
           "sha256": "290d566f5422f4c305448c75286428707a4013f5adce300015d46f5acdea5dcc",
@@ -1360,19 +1334,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "music_creation",
-        "purposes": [
-          "music_creation"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": true,
-          "recurringPrice": true,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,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",
           "sha256": "11262e89c7ee6d24db951fed7a031782e24d302d89e220c602777d4496354130",
@@ -1396,19 +1357,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "video",
-        "purposes": [
-          "video"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX7/Pzo6erV2drlAwrd4eLFysyxtrnb3uDqREy9wsX3uLjcAgj0qq25vsHnKTTnMzrpOkXsaHD2yMfudnvxhIiorbDlERj41dPjGSXylJjznabxeIP1vcHrVVntVmP0wrr449zaEhneGyTeNkPwL0HzgnzeDiHfJiffMzveVVvdYWjyoZ//3uMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8Gbu4AAAAYHRSTlP///////////////////////////////////////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYeqVAAAAD6ElEQVR42u2aC3PjKAyARXBrYoifqV9J03b3bvdu9/7/7ztZxmA7trtNYeduJprOhBTQh4SADAKenh5RDvsHlB1JGARsRYBkrZaFYa9hh7r2h07v0xOQ/sf9XqsPw+BKqVU9Fls3kkAzLAGsAXr4S2PekjkimAEm+heG/3HC1IQJYOJ9+JiM3TQHGAOCG5XPGBMnDYCxfrhZpoQBYBz0WfUWMXISoH5tgAP1BmEJQEvgQTsInMjISfsDjB0E4JRAJsAQQcwxYHAS6D3IpX5CDLEK7h00dRLYCAW3BO0k6Pcg5t4C7SRwPsOWQLsemD3CPSAYAKEHgAlVMJucP4A+BcCPjwwAfABCDWC+AAEBAo+AEAGhPwAjgCcLKIzQR3fAfwEQetkp7oA74A5YBrAsFTnW9B+F6CWDij5T/FPQpvrfedfsResqUhFhdyFa/NKmSbYEYMC+c37EmpjzCCDlKJLzGKq+hOUCCt6LfIGES6UB2BaLGedp371YASSSWqQEEKReIiDnUvaIAo66xF+0VhJBPfI3zs+gJK+rFUAsqWEyADLVtq0CplSLwzqpJoc/ORdK/VQtmwFU/5GBkDyDNQAvu0o0hAAysjOG2nLyNpfZVOuo2KC9Ucn5yxYgZtYCNQEQ7sj5MqCrZTX/hqYK2AJgSwMYWYAzet4EUDGjAGhWAUlXnRmAxDlo8gGgLZD8j1NRNMuAqAuBmG1YgFK/DoCy+1pMASeKLQq2BQCkWHmCDQtKnGAlBhctA/gGAIOsrNZXcsLrYymFWQfp38+0Nn/ZRfDM7cwtz0GUyLpeiKLkvSiiIi7JN36BrTnI+73gRgB1rqtNQG4B8j2AWYl2HWyHaQeAeAZgqwDJG/Y6BmBlfNleaNiusC4S2bNILsNKXlhoX+I4TY7GRX/hbtxtvfnGJJ8hsgAK+Zhax9qCQhpAojfuy2BBhJtu1S2F0woAu5Q4zK98ch6k1PgSf6VxtUIcNeBHHddlWcrn4TzAGMVyM4xp0UXdtBX9pp2JrDg2Kso3zsTXKs+7Bk12OUNVU/d/Sh1Si4AaW1eNym86hKu89+IXbfX1oR+dKxenfZWr+++iO+AOuAM+Dvh/XufYCyn/V2reLwV3/q41Q783v8O9qZe768nVst/LcT/5CXO9r/MHgc8EhSG4TrHsdIpF52E9Jokc5wFH+gmwtyb4SdQd9u5NmKQaJ8lS5thBXbLUpHtd7UjMLIFO/+9IWPtLuRvA49WjgdsgpvP80YCLZw9s4dnD/updxS74/MONYPY0ZP70JFh5MPOL+oOx/oN927L1eGYNs9CoU3/9eGZmwjrjXdGjnz7/+RewID6GEfTlXwAAAABJRU5ErkJggg==",
           "sha256": "735b8b1213246645e0e2099c875146902e442b7abfa6c31c675c15611e66a306",
@@ -1435,19 +1383,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "video_platform",
-        "purposes": [
-          "video_platform"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX/ADIAAAD//P3/ADL/ADL/ADL/AAD/ADL/ADH/GUb/ADL/ADH/xdD/dI//JlH/5+z/M1z/prn/AFX/SG3/WHn/ZYT/hJ3/lav/AH//tsX/1N3/2+L/PmP/jqUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADxdHDoAAAAYHRSTlP9AP/QsZABDm7/Ty3///////8D//////8C//////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATwgmZAAAB1klEQVR42u3Z226DMAwGYAM5mIRCoZTSbnv/15xDuWgnpgXGr6lafFeJ+iMJJMShDByUgAQkIAH/BjDWTj+s984xawkVorgHfRvzBdPF4V/Mznk/J7PmsQVWkntJzs/JKSKeEUkhhp9veQKMSMaz/vmGY7FCafbjPTOZzGSjdaxo11Ds7CipDXXGGOt2Tj8RzkrukTrpf0T+SciyTroIlD8IoYuM9ZpAob0NABcooGABMlwDQhPkPfAKBygBjCtwQOEseX5pgD05jQS0I8YCTAx8iMKcRxoLaDygooD6WJebAEUqZozL82XotwhFJFAP1a09b2iEAFFrcHmomiYQ69doinoLBMglrodTvRqgFUD+dh3eVwrrgDy/ffTbnqdYIG+qS18iASHa87FEAnnzdj0ckYBENZxqKBCG4lQiASEu/X5DsQRII9rdhmIRkGj36qa/AdBdBB5k9GOKfdHQUwV4skNP1+AFZ8uSCV/04Z8t8A8v/Kcj+uP39fcH8C0UfBMI38bCN+LwUoJFF0Pg5Rx4QQpeUsMXBbMRW9aEF2bhpeVQHBdh75GWSWIujsPK+91c3n84oFg4/YhP+vUUxC4fsbj5ECQWiT9iScdcCUhAAhLwm/gEQgomadCjBoIAAAAASUVORK5CYII=",
           "sha256": "53e09d3bd45f60666b17c6ecb637f98b600700029148bb7317abb9a78fa7f447",
@@ -1474,19 +1409,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "video",
-        "purposes": [
-          "video"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEULJTMIHSoXR1URN0YiZ3EcWGX5+/0bUlwmcnkoeYQshpAPMT3n6vEsWmfO2OYrSFYLLETa5PBMaHYxk5wzm6PFytO4xtE5pKytusZZd4iVpbByh5XO1dqJmqYAChlGWWlmeogmOkqps7ofYG56lKUADSIDNWuMmJyassOjrbM0UV2v1ewBER4HRYgNUpcsSWRTb4RYlcZrdHoAHkAMSHwsXok2a5RGWF5dgphBrbVwjqF5kZyBjJPFzuAiMD4naqtTcH5ciKxmanJ2q82QqsO+0N3Y8PkAL2gRWaAjLz9TfaFcoNNunsaasLyIuuCPweW/yuC/4vYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABL+6p2AAAAYHRSTlP//v//////////////////////////////////////////////////////////////////////////////////////////////////////////AAAAAAAAAAAAAAAAAAD6J1dwAAAGsUlEQVR42u2X53biSBCFq9V2mxl1QJpVj7IExgZ7cs47eXN8/5fZ6m4BAhMEeM7+mTo+VuR+XbdKJQDyjQO+A74D9tSE6wbAt89g3ZrhOoQBGl/A7cG1AcBqG12wu1bfHRwOgDVBWjt7AhY0NnGI+7cTZLPqKg5prWRapoYJM5tn3u4ce37sf5b+Ht9jQ+MRcmZj86zYV7w8g0FVj9I4jifpKKke0CfXB7lbQlVEzAbnbsuCePTsvI9x8OJLUl2gcDT+pAb2jD9Qn8axAQVfniOD9g+Sh7ecRbUiZVk2zjc1UHWMDPnx6SGIEgoWZAPUXln0QY3GBX/c69P9EIRkPKrulmTDSKuGiHh0jknsjiiVzKvy7rZFCHTqzvufd0+irFm2Td7GkxoL/uic7pYEIToalJ1u7ZMBJvHXvZ0IBPK07PogUXiSoU33aXebyI/B43KHfCkJGfv3l/OuBPJrUJU+7ESosJvud3XpR7mjfkO4c6+jSwNF/F2b2hL+7tpL+8xJSmrGfj+n9ODxt56QMvZ+pUm+P9vxDyD0+9KVYVnefnGz583O/gwKVfNIL6ijXv2nlkEQyLhIFPrvU3/hjum/DiZdsJ8WnzfjCdU8yPNcuneVLgSQOcL3cfILitBOiAFjn88XAZRkLHEXLx+nuWXU/SkC7Uskvs8SY0CXFIqlFBAA6m3WOI8leDE2DFnjzb4t+dC9gr96XWzyQWEV2gBKkUDMBlEYuGIIjeZXQcxJErMwZjJULCXdUohZ8LTVSLQdJh3jBHlhvkKMzH7IHqQs7hPCMkI7NLH5BHvWeoXSxYAstP1KHmPFdd+HN0HKLgihUWAbwsbGvqJ99cBJrQbk0p0iAyyFpvACZ6SoCsYHriYuWrs++AssXHtjxyqAT2WgoFkAVkID0bbE6fROpw8LCMeZeVTwyfmcsARQMgin5wgSJmdpnl1kirj7/QYSUn+2SruZZ2UalT2dm7TkkAGQqRJEHJ8QZeeIuVNR2wOYANd9Uyg3X/BPWLWmTRKsMm3zZ8vHo0TKdPQ6C60gKM4DbIuM+v06lgHHWSJAeRTG2GLqYRHnOGBe4hDVeHs4XSS20XPquVTbAPwqOJHyHy25nUrGKRTC7oxZX8nmGy8LIZBWg1bTU7RmyVkSsDvOFIKP2nP7ZdK29RxQyEBGWr+L4wjXxVkBNgUNminNig/VpVKXA5KY0qNGQqoc51YxDgWTOG1YwF6CSB4mD3H/828fk0TYFGb6X6IsFDSUMgR1GRb6HRdYt4hL7NcQpdLXD4WHC0wZx6wiNiGUs8pUYsgeYEayH6RnKWuFhjnAo5exqSyE72Ri5gaYfsWt5hLtCauhzgMzogREbMhZP2UT4YbvEWUxJsQUsBEZ48+H5vcDx9Y2AM+Vw/PTBDyPhpG0WxUHtbkmAz2Q/CURaZxmHwomac7EBStCNlEMh3ykache47OSlAXWhypPUYFHdsda5DVBVZTh0sMoSnyDFAovQRYEI1/ypJIFPtg5HRu3BEprlgp8us0vhgTdZ2mZINy1KeYjTIf4tjO9FmEioIqijNpDzAxCGUmP5jx5rHHGZqM44AgI8bWFdciYDkcTmSljS31hGmzWpmLem96cQFOZJXGUTAvvZTLCF42K+Bt0XmpsYDaknOPyMB2VmpUzFmPBre9Z8zmoWeCtAnjWoCG+Mc3BUVJoaQtCNXsD9G2O6wxS83Tjx9RFgp2JurwwrYz6wWxd2GeSrgQgwsvioY7wlyo+CzKPhsIWPlXUA1qFoZmD+H427oEHY56nAvA3Ftd1jUpTyXpY+2sApnviNI2jKNLYNUbKnARq86OUNsVxWzBXKEXjEnyDt1xZmA/eUqRRSC8Fhuf01ga1LMyPcekOZtE+uAJQolmt1y1w+vMUvKX31jwf8A4MGnNuHk2vsfHKAg4G4DARG9IF7+RAQMT1JjvhZB77AcYs3Qg4dnFycrwvJx91ARzPQDNOZ5LydgA4yvFhtm0FrEjn2wCugL4VYMm5jtLu5l0Aiwlt13aA01NxvFescO1kRcDRPE73ZGyMNsAwzL9rpSwBZiDMRhyLa2CsAexs3AppdwFu9Hq9o+1xetod1DoUAm646IZx3nUNfO8eHU0BDaQbZXsjWG0bcPPGQvR6nTFCbNFuAC5WUDpmI5AkjKxYkl4EXIHsls36aAM2UPYnwS0bmyFtzK4c+MHECsgqzI09KA4whdy8GmspXQG3TbQYnShbEmkZ2nOAOWM9ZBHTW6hKb4XyMuBKIlspvU4Br169un0VcqsLpBPgPwLntaHPyNxdAAAAAElFTkSuQmCC",
           "sha256": "fc5e387462764d41d9c4bf7b1ba0399d4cb611c8bea09b8ac6f9aea8935bc0f7",
@@ -1510,19 +1432,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "video",
-        "purposes": [
-          "video"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX+FDsBAAD+/v4E1ukwAQT4GkKVFirRGTnPKELtI0UFKDEgsLy4IzpPBAr/1t8x0+LgQl/T+ftpCxevGC/KIz0lqbQnuMMpydf+6PAesbz61eEWhI8BGyMGOkQMUVsTWGQlm6V2ER3TM0/9Djj1xc0AEhkCMjgJSVMUbHMYdXwgTFEv1N5Ps7yxDyjcRl3bRmHhSGbmYHnvlKbuqbP5t8cAIR8bb4EQfIYZk6MdrLgescAiHCQoJTEqjZpE1t9D2eNnHCVhs7yDDx6JDSK2K0G0SF20aHveH0PZVWveYnPYgY/ido3qgJbxsb0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC9GEjlAAAAYHRSTlP///////////////////////////////////////////////////////////////////////////////////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAEoWZuAAACaklEQVR42u2YWVfbMBCFJyTCMVg1jR3HCVBCEpYCLRS6QEsLXYC2wP//Oxhy6HGaGVsjj958X5HznXt1hRYAplZeLMzrfRvEhAJuPbeA9BCUU8D9CNw6uPPcAtIjcAuYtJVbwF/PLSD9DW4jklxlKODYcwtI/4ByCpiMwK2DY9EOzQPSd+DWwWQkawCOBrOAk1g9EZQU53Dwf0LCDt7OAgasVaYyn+pRRYDZOTjJ/tFNP5p+WfS1Up6BrgYvc1q4jpAxBEO90a1ynR9chM/a//b9CzJEEyvDX2wYaOmsmdMqNkS3KUDLBNDP/X7vFTZk04cqDpZzgGQJGdGKqgH65QkBVIko5yBkJWQBSLaxhAI5wOoWo0MWgHADG/CDMsAHEB1SYoBTVof462B/F/v7T18MkKyzOsSPaNhgdYjtIHyNGVikDYAfsRwwV9njfhDN7QdFgOEWr0MZALw4mNGvywIA2qGihKaMf3uyIqb9GdDDO8Q7YhQBumsIoMM8yRcBPpIJKRGASEKgaMDyB4GECgDoKivtEAPQ28ESYt8UaADaIX0DYoBPIgnhgD6VkI58MQddbLPUMYgAutSBi58QGRF64GoF/LsOFRGaUMfiRYFwEH4VSggHfG72NnjnISYgaSZrQgkRcxAOubs9s6Z4QrESAxygHbIxgAIae3tSHSIAqOwSYgDsEjIH2HWIAdCBcgvoWL5smgJsEzIG6ADGTgGbtm+/hgDrhEwB2vrl1BDQsTVgCLBPyBCQXSzHTgH2CZkBsoTGTgEWBzre3b9CQgAGL6k6qvR2HbfLFFcxYDRPUKtWrVq1apXrAUxaNozSuJ1dAAAAAElFTkSuQmCC",
           "sha256": "7cebfa5c7eee9d5650a04e3c8b92c0345c956b74a706dd88d828029c8d7cb4d3",
@@ -1569,19 +1478,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "video",
-        "purposes": [
-          "video"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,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",
           "sha256": "0a992ee9a2b5cd3d577ea23a9baf1ccdd152e85505e7442eb16ea4b4debaf26f",
@@ -1630,19 +1526,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "video",
-        "purposes": [
-          "video"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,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",
           "sha256": "49c35ae131a2795e61c1a719b798c409f8a9dc69d6cf0bef94b1ddb0ec51523a",
@@ -1669,19 +1552,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "video",
-        "purposes": [
-          "video"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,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",
           "sha256": "bd96a501ccbaf71d87495e4e34ceda1a2b3eb69cc81930dd7214d8e811384900",
@@ -1709,17 +1579,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "other",
-        "purposes": [],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-10T22:58:06Z"
-        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUD6GUDumT6/vsByVgGxGIB1VoH2WID8GcAu1UA4lvI9NuT6rnV9+Ss8spz6qZL545m5J0514Em5Hhr26Gr7Mkx2HpR15A544IqzHg3zoGa5sBk3JyN8Lib8cAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADapWEDAAAAYHRSTlP+/v///////f////////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAChBMWFAAADD0lEQVR42u3X63KrIBQFYCNoLShq4i3RvP9rng3iBUQM0WR6Zlw/2mlW3J+SKFPv58Px5E/PO3iuN47+AuB5nwHETPFbRL6+P8qgH6XwDspxk86cOfPX86vH2u4fr06xln8D2Bixf/43cp1nOnVj77g24vA6VVKLKcNiXLW6vs4OtSfggQlpypT0Q3j52+taex0PtSYM+3dd06x7JrM8O8YF2dYp6zqlzVJZhuFi5Bj+VzAALCHxLCQBYQRgfjLvSTKWQagNDdVIoM66xFcSJxTOUvSh4JU26bJ6ANSsASyJVcAXZzkAVKvjhDkBoQGAS5CCAPwFEO4ExCLVnwTGRQrLDwFikcqQA8zwGTgCzyXABQGEC4A8XYGsI0vAJ/xTCAWg1qTLXAFqAmAl4BL4Ej3JUj4EoBJIXgaCMS8AfFBaltvANNUVeLC0ytNMv5OdgXwFEE8keFQbgPwogGVZRj8HkIJSBvPJDgBZALgEEGixAiArEAwAsgFEbGGw2RgAhKYp6wCyAj5sXzyxbwTQNoA2AF/ukisA2g/4KzegC4DeA9ALQCCB0h0oJRDYAbQXQF8H0JTjgNnQrwJ4bPYAcJ54DcD4CGAa4wgYbmB3QFamG61/CMVbN9psigXASwAeo0WxeEzPAbwXKB6wERTkIKDVAbmVFeZLILTdCfC9sm1bRov3AWwFYLevIKwgLwD4DaCgVV6WVUs/CJQYl5V5jdyB20M700QAuLoZL4E8bq6AfqIANBitXUJcuAKsWGzrHBCLZxDigq0BWA28FEUC8M1AA4tkEAQAR0pgyhKIBHBbuQIuGL6q/RLxQ3cALQCRXCSyFyhb7R9V/jVtxCIYFymhbekE8HVIyCwFvfXAIMxLeNCyod0GxDI0OQx5TKEwPx+BO5Tz9gGt+IRe+pD7rxoI7W1KW1X3BkuAC0oLdd7g+dd0HcDDm5rmPk/TNLNSb+9qawXsMUzYyBrAF0MLspURcgMiY6xl5AJc3gEuZuCixQZYy6HVsgBkjBNsZbQyaA04LCdwAidwAifwXwD/AK3slyT6u5vgAAAAAElFTkSuQmCC",
           "sha256": "0c41fc8d3f76f773b51af66262b33a0245b43ef329649802adf211d32a35ff19",
@@ -1770,6 +1629,17 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "other",
+        "purposes": [],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": false,
+          "recurringPrice": false,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX/YgD//Pr/WgAAAAD/5dX/eSn/YQD/pnD/YgD/AAD/llX/yqn/t4n/YQD/fwD/WQD/cRn/gzb/3Mf/YQD/jET/ZQD/07j/TQD/YQD/7uP/XAD/YwD/wZr/nmL/OwD/XQD/XwD/sH3/XgD/kQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABosJHbAAAAYHRSTlP+//8A///U/64B////UQIM////jv8P//9p/ywr//8EUq7/bwcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/f/lEAAADMklEQVR42u1a23aqMBAdY0IghBDuoKC15///8UwCXlpprZdpX9gPVldh78yeCy4TWHuYqnKvm6QIA3gCQVgkG4NU/4wZmcG9RP5ttU1a5H9OABXaZFutT7SjQIrvq/2z7GeNfTqRegH/N920IbwMYbtJpxhgHRkTraskDOCFCN721cgMUYTZqJICXowiwRhMFIGJTITrh5cjRAUkhx36T8E/Kqx3gBW1JeFHhS2aD6lJ3wMageAdycGkyRsQ4S1JDaw3BZCh2KyBKMOnPMO2DegEgnYLSUEpUCRQEDqEHhUQBpQCQQgBrQAp+4IFCxYsWEAFNuEvBJ7VnXitENZ/JBBoGIhSaj2ooYTPZAylrb/sYQWRIXucd7yOYy0+ETFmlZSleFQAbyt1zldH5Or6AqVRWInHrMIFyhqJu64bFbS4ugQUX/FaZg8F4QXyWEt56OscBeKrLLDGxi62QybGjN9rkZLK3Ypp7tGqerBXWYCyRwWOyygficKViLXoRKadgLQzHGXsHOS1FneW7dRcmZQZOqFdDuYWOcWAPkmlSmjYXU0GYoh5LqERaDVX8808xbCqx4K6MVsu/2eFcs5wCQyLZRWLhn1Rzf1UyR2Px774gYBQw6F3tcPRXKFHnfn4XQz82C+5lkMmhPhIdyGHcweRKdnX/p5aCgYSq11n33U8tuQpCs7z+KAQ2B7Nkd7NHGGtnzsay56PS+LoKmtEveKH7Pt8+To7g8exS0l2gigH6aBr3vHzVb5HmepcF39TgL7ccGrUqw/AYPIT+IjuchXeFeYcytWt+sZEKCXPubgJPi3fpUXp2Rb7JODa8iIXN+hrNN/CqV4tsB81TsMyWX+wYZbdTbiMnar+h/0/FaPrHkww/3rtvZtw9nI23jUmWQPloNQhPib2aLmHW/v4/HjmOe6yYYUrTVeYvavY3tfoUAoxPWSfepZfNhc65uGaTEyN97LvOTOzl+ILFvG3tl8QWLBgwYIFfwbyH8fJf94n36Ag32Ih3yQi3+Yi36iLaLcaI0hN1ZJulu5ot3t3TqCi2rCunICJdnRb7mlk6A8NkB97oD+4QX/05BcOz1Ae//kP6HAwerz/rG8AAAAASUVORK5CYII=",
           "sha256": "a5a2a72725cd7d4c8936b6e049714888c39f4a2102cbee9a7ddbac3fdc70eefa",
@@ -1821,6 +1691,19 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "vpn",
+        "purposes": [
+          "vpn"
+        ],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": false,
+          "recurringPrice": false,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        },
         "icon": {
           "data": "data:image/png;base64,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",
           "sha256": "65f0327a3313e6cf7096243b8494836196a8df0fb6919446034610acf955641d",
@@ -1861,7 +1744,20 @@
         "officialHost": "www.expressvpn.com",
         "origin": "seed",
         "status": "verified_identity",
-        "purpose": "vpn"
+        "purpose": "vpn",
+        "purposes": [
+          "vpn"
+        ],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": true,
+          "recurringPrice": true,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        }
       },
       {
         "key": "protonvpn",
@@ -1878,6 +1774,19 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "vpn",
+        "purposes": [
+          "vpn"
+        ],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": false,
+          "recurringPrice": false,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX+/v5rSv622Pmo5vVmVvrGyP5ZZ/ROd+6Vd/6ql/60p/5Eh+iLaP45l+K7tP6iiv8uqNzCu/6cg/6a8vElt9fL1Pzq5/4Xx9BcXPed7fLR5/rU9vk7i+W2yvqw9PSBWf+M1+0auNQtxNdvYvpUlOpxd/eMpvXj3P80oOBJqONqhvJztuxpyOdx4eWUyPIL0ss8e+krmt851ddcS/pHteBwqe6Pm/nBrf9awuNQ2N5d0eN5mPOdvPQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD3XeOTAAAAYHRSTlP/////////////////////////////////////////////////////////////////////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACtygS2AAAC6ElEQVR42u2YaXOqMBSGIwTEpVC1sSi41KXafW/v9v9/180BlBMKJhqYfuH54gw4z5vzEsCRkJqampqamp/B+mq3v3qWtRlWot84lDObzbpdx/Fa7Z7FhmUmsRntZnH6XguSNiUkDbszbM6QBDGN8to0398HPM9LPnhOu3dSec7soD9yY9o8yLKYctIwv55U74nyFNeFoKFygCNfPpbvsYZqAfn6ouXH7l4MO5zgaekt4PAMPXFrStsRVm/FHB6hy2/jZIh07YXLd7PLVxihEUOjIEjJbMzWgXZixpI7oUEbGEqXycMiszEL9NZEEsAyATgoeliIG/ObXxpA+m/5CWkSBPFxonsrq+cB0psN6m/IiYJaVpYJkz/w3hQjAEfUM8NQeCItfUrVMvh3hBkMQ3oFADcJkEVEX3Gw3jCY0kN1vU8oTNmfXaN2DKWC4LXv20IEpflyjt9nSG+MFd87fd+2baqAv3RZqlcsCLaqHSPR20v/E/sN9Vfntb3Hz196fHK9u7hHFQQjrG0B36dxkM9Bx102MVKOefu7dtOW83myn5BbuymNuGVIf0xB0VblAUChnZ9zhYBjfyL9bSK+ueHYtZafsKaEW0OjoGirPncOBkzwAOYpP4Q7QKFfsyDg33MnIeOGIyvdgoBV2CkE3wAnFQRMCgPCD6w/1U/IR7jK96+w3hyfHMDCs4hQHCU8e0R6jQEIuTvLI7zDejPQCBjnBtwI/jHR4fElJ+AR6bUKAm7Ot9utoH+5M7E/0AyYn2e5QXb9AQh5zwbMzVL9xMj47wV/oB9Afp1fIP871pcxAN+qF5h56X5C7q/2+qt7rB8F5QQEqX8h+Kdl/cczv1okAVUUBCwugcXlnyoKAkaXcUI1BQGvUQAqaDQYlPpPngn+31g/CEoNIA9PT6+jnR78U1IyDw8m9g/K9pMA11N6QdFlSFdfQUEwwmi3+ioKAqaj6c4fkGoSKvbzlqZV9V9TU1NTU6PJf2KKYjGlyTuTAAAAAElFTkSuQmCC",
           "sha256": "9a1c9a6d9de57c385d7ceae65ab82a4b166e2bcb3671fab91d0bbedaa7edda96",
@@ -1907,6 +1816,19 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "office",
+        "purposes": [
+          "office"
+        ],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": true,
+          "recurringPrice": true,
+          "billingTerms": true,
+          "regionConfirmed": true,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUApO/yUCL/uQB/ugAAAAAAo+8Av/9/vwD/Pz//vwB+uQDxTyH/uAD/wwCFxADxTyIAqv+qqgD/qgAApO8At/9+ugCAugCFxQCO0AD/VQDzUCL/VST/VVX/ugD/wgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABXBUbdAAAAYHRSTlP+/v7+AMMEBAQEw8PD/v77AwMDlf+V+cP/A5XDA5XDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkTV3AAAAkUlEQVR42u3QOQ6DQBBE0R7T7JjNBu++/zEREuRUMAn6P289VVs4XhdqL3Kv2kTIAAAAAAAAAAAAAAAAAAAAzgR0QjswR1oQNuDZClkt9Hn7d/DpUQmZR84Kpdd6MuRKlin1KzCWSvFflCrdvB/992+ETOmeelZ6c1WSANuAixAAAAAAAAAAAAAAAAAAAACA0AKig1shF/c1KgAAAABJRU5ErkJggg==",
           "sha256": "ccfa7d269606e483d861e9878733c3516c7890c6ce273397ff745d10f3e3d1e7",
@@ -1930,7 +1852,20 @@
         "officialHost": "www.notion.com",
         "origin": "seed",
         "status": "verified_identity",
-        "purpose": "notes"
+        "purpose": "notes",
+        "purposes": [
+          "notes"
+        ],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": false,
+          "recurringPrice": false,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        }
       },
       {
         "key": "icloud",
@@ -1946,6 +1881,19 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "storage",
+        "purposes": [
+          "storage"
+        ],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": false,
+          "recurringPrice": false,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        },
         "icon": {
           "data": "data:image/png;base64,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",
           "sha256": "49c35ae131a2795e61c1a719b798c409f8a9dc69d6cf0bef94b1ddb0ec51523a",
@@ -1970,6 +1918,19 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "storage",
+        "purposes": [
+          "storage"
+        ],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": false,
+          "recurringPrice": false,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUfduEvnmxQd9b1NSftRyjsXyn4nAMalu3sTy4yplQnj5U4hPRva7OOYJHRSk4d4GkA////zAAxnFVRrVFBi/rqRy/1kBP9xAH+yQIkeeIxplcmiqX6PCH9xwAAAP8OY6oKX/QXceQ3tz/OTFLBUF0gnIMlg7szzDN/AABfar9McuV/qqpihLabVX+2UmmLZJ25oi6jo2/oPjP/VVX1mRDKh0TUqqoAAAAreu00qFP6uwTrQzU0g/j+xQMwe/IyplH//wAte+0Me/UAf38ddO01o0g/fz83tFcqee3xeBz8ugH6ugL6uwMyp1H6uwH6uwLqQzL9yAH/fwD+qgD4ugT/AAD5ugQdc+cyp1HzPS3oQTMyp1GvVW/qQjMA/wAlhq81Ylw2AAAAYHRSTlPV1t8NIeQSFoul0nTV3+EEARcXBPpQ15ruqm247FoBBgdmCnS7H18FAhgUBqgSY1YLJ0UDqbkGAP78/fz9/RCLAXgLAvkOBP6b3g2Q0CwvstEOAgZsAU941fhvUdGyAdDzU5YNAAADrUlEQVR42u3XCVPaQBQAYJRDqAjeV71r7/t8yWIkIjY1CTlISDnE/v9/0bdE0RwwQ9idqR13RkDHed++9za7SwomHi0nja+ZtW6/n+9m8HM6M+a/UxPHl1sAuUw3n+9blnVDtFoMASTUtX5lOPprmRa8YgbkVPzJW5V7w+pmoPWVDSDLAHYun61UgkIa0oyAHMDut1B8rFKaTQ9kLI+zu7Ge7YSFfIZRD2TH1fX1SgSwvjAAHBvA0CSyno0ClbWpgWYTCUMjmxSIju7UTc7g+jFMQiRyaXEAaHlsz5QkClTigPdTATh72Y8/Cng2Nw1Al6eh6TQ+D6CF4dXb+CMA68M0GTRB9kxyM2KB7PHHxICsyoBPF/HnHw/slIrzp8kAurmB6uoSGZNBZ2dhdf51QsCRQdXIXfzYDK5mT+bfJAGauHfKhrYpjQM6NP5JohLRLdg2AvOPywDjryYCZLUJtotP1zhgx1rA+ScCcHMDw9WD4SNAicZH4GxyABcQloeE4geBTql44o/JAXx8PY2E5x8AOtbVbfwkGaiGSWLGPaBEl4+QGFgypUh9AoBf/sSA6saFHwKdSqlI5y8kLpGnjQeuZoXh9BMBmj4G6ODqp/FvRxJAHwlk/af3LnwygIwYCFjWgoDV4QRsksvjYnD+rDP4XhSC4RP2ID68tOG+E05YAGZckyVJ3/38S4iMJIBrxq0i07PnGAF4zQ1v1BLRvB9QYwSAp0uh7uraEuzJrDLAwyywWWP5XTzi9uRTRkAObxN42vsHJn0zXbwAf3oLrACH3ieGfZaIaSzhIVc7jQeEyQH8uu0Y3oaJy5Xo5oaL8dkC/qmvep6raZqn0s94y2MK+Oeabduqrd7+yhag98a7L/gye2Bwd2nKjoMvXDKgt0cUmhi/xQsIj/8CqD144LEH/wCw9aCBxQM4OEvxBPZh/8UWR+D8J1wUZv6keAJH1XZEYJtBVRTFJ6l6EPhdYwuIwSQ4AOLM0xRfQJy5KxO+swcUBXst1Os0PBfgphEYvV7nBtAyDQihzgkYrNc6V4CuJq6AMlhNdY4ZiGKb5sATGPT6kCuA6/VwjiugiNvP+QJKtcE5g0fgEXgEmALL8VvFBcMM2jFAD9gA1+dQ7hWiKbRZAfSCjU1QwkChwQw4B+iFa6S0e8vMgDJAI5JC9WKxzApYhJUjKijDo0ARC9iBZWY9gBW4DuZQaJzDNbsm01gvG72bxdouVLcbZbhmCdAcsCS+0K72yv4fRo2/UVvg/fSgw2YAAAAASUVORK5CYII=",
           "sha256": "e057efbf2af72180cf9efe06feac77dbddd32d586cd69202888b8285c21aa2df",
@@ -1996,6 +1957,19 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "office",
+        "purposes": [
+          "office"
+        ],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": false,
+          "recurringPrice": false,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX/XzInj/X8WFsIq6H/oRPo0AT/aR6gyAMgevxexBUXmNj+TFHwzwMUxl/8qQn8SU/9Sk8qifTyywURulwQul7/VjXtywUIqaMN8AsA//8Gs2P/WDMOuWBjswdk1BMIp6L/pw7/qg0HqKBVqf5kcu41xDH8K2YstissvTj9ODeb0gQblNx/fwChxgMAA/9awReqtQAAfHwG4GNXwRiexQIAfwQuvTT/AP8GfLkuvjVavhWiYJmwXm9tZLT///8KwJ5VvxdDvyL/qlU5wSk6wDEZ0KFq/2oZwEx/AH9/AP9/f39Vqqp///+qAFW/P/+Nccb/AKrMZpkAAAAvh/3+SEj6zAb91AkMumcSu1kxlP3/AAAvhf0uhfz//wAvhfwuhfw43FBoAAAAYHRSTlPzGBP29ecQ9wf39eUc/xGhYGuk1aKhYhQHARReYQgWn59fXAMF+AcT6gUXnQKjAZ4HAhBeXAJhAQScYAkEBgH/odcDn1MFAloCAgIDAgMECQMFAPn69v369/4BjM0BT7Cj4gEOAAAJpklEQVR42rWah1/byBLHJQUrAhsFm2LJIIXi2LEBg2kBjvS7e72JFgQy//9/8absrrXSOvbl5c3lQznM76uZ2SmSsZK8ZS5ZKr/vdNz19aVVMMuybuCftGq1+gpsCcztyVd/cHrwXyfVJC3tu5T0e6741nGc9fX1VQEYyxNAEhxFcEDecXT9AkBgUvjnOoBylsz6ygUiAAJ006QkrgPSTP047Tnkyrq6/moRkCcAAq2XGS52DKBLFl/3enl1uPwqAUo+MEIxrpTWn1MDwHddP1OZyMfeqt7cWDdFACPykXKUVi5YBkCH9IW2Cr51UwKMQYQYE9IrEyDrELvnGvWnWFUQnA5efAmQujLBSp70KQTTpPk1yglgpOlfkZKmEpC6X76I/Mroy6ufCuA8VDlOnImOk2QfUii7D6kCuG4mw69FZ5YI8TWIdCOh48gqLQFSg/5sOSCMSoQGSKkEOqJNGPRnIshEGABuBulwKPy+WX9WQFUAOk76Lh0DfBcAHdL3zfqzEKoyRHxSUVsm2fUhOPCV7/tbW5tG/RkIFCHWd3opOqGOqc8HNCP9zbm5HyTQOYUAUaERQBYaA9ya0J9EUHVXLVVfNVfLHc5vCZDVAMD6kwirq690kxhRB3xE/2ECZBno18CBubkJBOqr2JSX1pekMUMCqlq3y881y/cznx2YmwQA9XUYbfBrOOQcFzPJDO4RN/L8YITwhIr8qmZXyweoDAB5UhcHkCcvMYQP8vpx3Dud3rvSRPMpw3NmwKrU1yehJLziJoT6IvwGACWgCODPLI+RKQ3bDsVJDk0VfiNACxArS32WV9M670NHpGJpSc9vCZDqAcpRQJ83MfeLYV9wRCrEZ7nylPci3zfpzwn9f2OZYDNPdSOEK9Mu1inT2pL5DLi9LQJIf7wo9Oh49liyc3XVxv89cJz/hPyKK+fql1/aIZhHBl8MBoPEqvm1NQDc3hUJm6vrOUDi9JgAKmjv216oXWnYfv+v9+22bXs2m+fttIFDgLXG7e3dnQ7Y3NzSk5uSPiiTeSCUJ4S2127vgCAqk8ELvJ2d9xZU2VqjDAB9XJQKO2v64T3otOHS8BLtUFgShrYS9hTA2wE/AbAmAXnC5taWj/KQIVjnTcd0RrPWwBoVBtzmAX4tIQCs87AtpeYzMhugAYA7AigEOFDjRQkBuBanP+5BQwByhE3pAAAwRGny4yFqoP7YA0YgwFeA5H8xAbjTAJuUYlyUUgkY8MvbtifP+XSDg9S2LdYXHtDHCuv7sEc6LgMGnigr/L1RvT6axYjgWahPDmgAPJ2J88XNGBAOvLYAjOqPu7u7j9MNLwMYFupLAH+qNLYYQC0uw80eav7vDBjVn58WFhaenp6fnyaY+MEzIyzUvxUhkoC1GqwC0EQTCYAesCMAj0/XDw8P1zPYM3gxGjFA1BkDGghIZZNOdED9GfQXphAe0K7ZB4v1EYDqmO/GGgB4CmRYXyUAhOhhurELdavCZ1NEiAE1BtQyWQJFAP3+VAC5YMnTzy5IQEbrai0zAa4fpiZBhEgD3GoA3odrfgkwep45yQh4nAiAw4PDtAygU3T9I4BckhEAK+tkwMNPAOwJQPrTAIUcZLjTZz8TcFtK8v8PIArN9ycB/kiSKypCSFCA7DuA61kBXMncKiRA9CLKAt7+QycCCi4hOcD1HwRUxoA7BcgS6qNESXDPkYBnJBi6tAlQNwIqGCPZJQTAVoD6I/b755KVEaKbNmS/lqUgAEgIkmTPR0A4HplAMBoizICGPhBgZDaI0E/iaC+LDw/3cCa3eerDxB/BTB5PZfFFvY6ECYDGBMBpFEV7UQ0B4AJHjHfn8mIxotCVAaOR3IsYQB8rTOgHcbwX7DFAmlyf7dz64vGqoQNwHNBQzgHEYoQ5achqTgqASWbbOoAHGg19sToqQKUA6EfRaRBMA7QB8GQA2LZcfnUAHST6zagfBd0jiFUwDaBHiACgb8v1Xe6OlYoksAtxP+p2u7/HUwAeFOB1EVAngLgBEYCKApyc9CPyoH96GsST8jD8WyBS8JzvUTySAUB3OHQLRW1OyVde7u+f9PuH/aJg6O144hbPs9vvErjp/ksbD9EjLwM6wLaTRNwEVhCQ038pCLkn9ket09ZR67dmU91F8rr6Doh1dkAHPGqACrZqFFYGhJP+oZQftI6OWmhNabbHzwz+Cfq7u2IZ08pgRADo+rW1hrxunXAcxyrYoN1lQovt3B7IEqijvrRxHTMAn+aYAS/3Dy7j2OMNGDpfAPUgDCvDO/dM+pIAERphC8aHIRyjkv7L+YOD4ziK47g79kRrGxSqOgdIGQeKHYAmzM+L1hr7L8v680g4Po6DCQCU397e1vUX1Fo6sr2BNxCAtf19EwAIB8e//toNTHXG8q9fvy7qE4CqDG7t+JEaEkz6hLg4Owu6QdeoD/IvwIoAEaCd8UPBQpDmc/b24uJsYwPO6FFLGp9Y0n8hTQdQgKhOrMNDeqxZy7kwr+m/fXuxsrLxJ2CMCWAbGxt5fY3wtIsOoP5waEG10oPZk5N9k/78GyCsoG0UbGVF09fitIttiOJ4bh1GvCX2T0Sedfk3AFgGWynb8vKLF2bC7i50Carzc48BOLhOiDBf0gf1b2zLObsnMxNAn9oQlaEAJFm/j4RyeEh+kQ0p98IWJwJYfwfu3gkQ9ZNgL6DGf3J88Cmv/xn1x/JkLC7shcGEvj0Im/gojEIU7J0mCVRrfHn56UB3gKKzOMnuDYDXrG8nod0EgG3FWQK9C4djFEfHlwcHuQQIwCRCOUYIYH0vCcMmeQDSQdQ9xY/ow/GYMAbk7L5gJf3X2yB/PoQB1QRAMhCAiN7MDOP4GAif5Ql6s1gCfPs+gPSbNKHOCZAwIIr4rcYACZ8+ff5M8gBQh2cmAHSm7W1xQId5wF4k17cgiI8vLw8+5fXziHtDiD5+zMnDKOU9PGw2hxIABDncA+j90eXl169fNcDiJP171P8oo4P6zaZcQMJQe8M6SE7pUxfiFZ+dXVxAEbD24uQU52LEl9+0KS7DMCy9I47LOm8pbhwHgjDtDCmACE+L0uud2+GwBMBM98UfDcA6eoYI6mjL42ZUBNDPUFyEp5WoJ4dlDyDTkZy8XTRAbMi2qRD333T1FWza29si+mKuDptNQ4ig36m5GwZICLrc9vOIe0J8E/o8J4S6ckDld+KfngyHuAT9HnRpbhWdGLduOYZA+7cjOJPD4Ht/GSLjBBfelRlqaQSTPgJaR1L4CKr4vPDOiA7IoB9FUXeQlAgTAJo+NtAm9aGc/RfRtUvmJR+QJwAAAABJRU5ErkJggg==",
           "sha256": "c2fb0583d299b42acb692680c7de362bec0ff07f11b57257081c65f731d27a00",
@@ -2021,6 +1995,19 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "storage",
+        "purposes": [
+          "storage"
+        ],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": true,
+          "recurringPrice": true,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        },
         "icon": {
           "data": "data:image/png;base64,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",
           "sha256": "f3a785cca52c6458e1b6f8139c2d88ef7f4a7d9bb81ee7d6c25e149b18a996f8",
@@ -2086,6 +2073,17 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "other",
+        "purposes": [],
+        "verification": {
+          "schemaVersion": 4,
+          "identity": true,
+          "priceObserved": true,
+          "recurringPrice": true,
+          "billingTerms": false,
+          "regionConfirmed": false,
+          "paidScope": false,
+          "checkedAt": "2026-12-11T07:52:03Z"
+        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUAAAD+Nzb+cjeHTv4Atv4jynCKUv35bDMm1ne1JyYBOFEhumh8SOoCqu8DFRABldABw/65VSnXPnUa1mMYhkpCo52qTCUwCwt9VPwAGiQSZjkCdacvFQrSLS0HKBYBZY9SJBJJLI90GRoAKDcMRScfrWBRERFxQtOCOhzGWCoXDSkCh7wAjMcbmVUqGE+FHR0KPSIPUS8UcD4Vd0MAdJsdoloyHWE4IGtCJ31YM6ethnTYYS4ASGYAU3QAXoRoLhdvNBpsOMqQIy+VQiCvRhoKOx8AQl8BotwaulwYx1wc52onaV83iIA+mJJaK6hZPMxAmJNJsKxgObV9P+hxTT6RbV2wMVyvc1mgfm//gz3/gUIAAAAAAAAAAAAAAAAAAAClSXviAAAAYHRSTlP/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////AAAAAABKsOyhAAACdUlEQVR42u2ZyXraMBRGPdsYW4ZWdQokQBgCBAiQkZCkzdR5nof3f5DaUBLZFqmjoZ8XOgsvvPiPJV3du7AkCQQCgeB/sDXKoRRv6fndOnX8aEOOYioIptnrrlF9fU6W7xKEDp9iFVsbMkYQXYOinBAb1jD5iRUEnKwT5ufkdALFJzM05LQC5SmR4DK9wGd1wqsEvTqzHcILTJI9Gt1H0M2ioJEpwXkWq0jKpRdccb7JZp1zL7ri3E176yz7tcmsW6/YpWDgBND36qWhEVcov4LQ3/N5HOKfU+WHisvvD1B83y/619fFH7PZ7Oe3r7Tx0vbh5gdHvcFQ52+BXeu7muYOanaJLn/nwlBRDCd8W6oE6X/xbJr8Y0c1AmKCU09DcCvk+Ztq9PsXAvtFARUUtBogzD8y4vmhoNSP5Ic8J9z/jqpiBPuJfK3fJNsgAyewvaRAOyMq0M9JgaE+Rgro9hgqJMV62MEKPA0DUa1OHRUncHEC94yoRu8heJJFwdQxUgu8U86HPCA55O1jzmUqTVNftEItm61iRbNrDhIGm3G79uLtmmbgGJiBY0cHzj7NSDvqYEfmQGM0MoNi3Xl/8WU+Nxc4y6Hvua7mehUbSJSAN28/Prrh07vl66Yd0CxRx0/gy4cIr19Rf3GEKtQtHcXKs81vR+NZC6pDi6sA7MXjGQtaeZ2vALMApoLxAWdBGbNDbAW6EPyDCe4M9CHDa4CrIh0yvMgQd5FbDC/aBHMEkGmvg4n8NssFhN06Lthl/Otg3Eb7tWXtAsYCqQXz1twRPg/Y5welVB4urkO+DZ9x+sUyLsMh3CtXJX4AACSBQCAQ3MUftr1IB8DrgRIAAAAASUVORK5CYII=",
           "sha256": "13569004393032d04122f30144479fa6d2045157d9c7cc59bf6ede2ed10c50cb",
@@ -3567,19 +3565,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "assistant",
-      "purposes": [
-        "assistant"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUApO/yUCL/uQB/ugAAAAAAo+8Av/9/vwD/Pz//vwB+uQDxTyH/uAD/wwCFxADxTyIAqv+qqgD/qgAApO8At/9+ugCAugCFxQCO0AD/VQDzUCL/VST/VVX/ugD/wgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABXBUbdAAAAYHRSTlP+/v7+AMMEBAQEw8PD/v77AwMDlf+V+cP/A5XDA5XDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkTV3AAAAkUlEQVR42u3QOQ6DQBBE0R7T7JjNBu++/zEREuRUMAn6P289VVs4XhdqL3Kv2kTIAAAAAAAAAAAAAAAAAAAAzgR0QjswR1oQNuDZClkt9Hn7d/DpUQmZR84Kpdd6MuRKlin1KzCWSvFflCrdvB/992+ETOmeelZ6c1WSANuAixAAAAAAAAAAAAAAAAAAAACA0AKig1shF/c1KgAAAABJRU5ErkJggg==",
         "sha256": "ccfa7d269606e483d861e9878733c3516c7890c6ce273397ff745d10f3e3d1e7",
@@ -3605,19 +3590,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "coding",
-      "purposes": [
-        "coding"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": true,
-        "recurringPrice": true,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUAAAAkKS4jKC0jKC0iKC0jKCwiKC0lJykiKC02ODceJiwbKyweHh4AVVUdHTMAAFUIOzsAAH8AADpVVVUrMTYAf38ZLBkxGDE/PwB/f38AOQA1GhofKCsA/wAA//8zADMkJEgkSCRVAFVVVQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAr9BfZAAAAYHRSTlMA/NGvTzBwDpEFJRIJAwwDBQIEA/8CDwoEAgQJWAEBBQcHAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACf4MXLAAAFv0lEQVR42u1a2ZLrKAwlrMbYZO2+2+zz//84SGBsA7bBqVs1UzU8dHWnEx1LaD0KIaWjlbU6/C64lB1jlF4Wh1LGOil5P33AWqXJmTOg/M7JTwAo6zrJuRjI6fNdCSE4B/GpfI8AEIAhzPcmwTro+imi8ER6xHAgzlK8V+tP1tmm55KVJadAAPFZK/eKP51x3NOzGvGAAFoIUfX44x93f7Nd3dPPTtX5+76rcR8hyr80HkCwR89/x5sC69BL84GrECqKKZ4HBpYTf0I+2KmTAiTcdjXoOTsl3t82hvZ9x0jKmf+0fDBTsFIxvu5gf8nekA86SEC4b7js2/IjQvl61fvyFwiPNcAd/ed9+R4hB3jXfyp86U3/2fUlTQr2aQq2JKNPVtILgGH9/JjpqzFcqmOrx3M62BWAMkLSJAGHSlmRSPHNawNQKYzyABoBkgtwqZGHekmPU5x7ay/4CsFfg5ftO4cu0VCYEBlz2fElEmw3KxbvU5lcBL4eAGRqwuAFtv8FehY4HRzpTxdec5pO9Zj0snTPHuCTr+sLncPd9mAoZwa0WTzwtwNyr8Ui08u1EMYHBNAZOAJ8iUX0ZkzfG5MmF3zVWl/DnwUAKnu8Yk0GlYaYU+8vogdV16xp9z59IyoFcHYeEAByXFJfpUHwa20nAhqYXIp3JOdCaQ5iqN2zvokqmSg6EhEy9XVnPhcm3+DZrtqd59OZIT3wqjuopXurLYnxJZp3m9lqYaPryl7X1HrPEkAnIGcbzgrh2dsE4PCmC8kYM5LNrhg16FUbQEkDFwouIbgeN/uHT1UtDXn5QRlMKIV8FkpSGwAxuY0gExKZAzgHNu0At7ykOwBJ8i4dMtit6QKmopsiQFkhSS3yN9zoQv58zRwJ5jjCMr2cgX4n436LuaFDFsyMkawqujBWczmtPdgsqjSkXIUi2YTHsF6rRoArfiAHoCQr6wyrWTMAzstZ1nEA+SzE0ZzNPoR5M08XpJAm/gf4mQB5wvuvAfwb7uDNOLjUAJyJ5HEopYoNAPuTAaTS7dn0Q5WyKQBQWqr4YzOAHr+VWiOap2voum5nSMRCawTpOi84U81vUAIf6M++AMDykjnNN7qBEUUezfAsjqFkdjlCnH6a2hZorzNjuKJfIBdd46V851h1F54FVIXmFNuWQuM1zWgPddPjoXh9A7f+VRV7XNfZlUbhSMmM1RoUqSB3mxyaX1aiZIKVTnd13hKuyTWiEH4eYcFmFy7jpvXfu/Jfock1+YQTWm9VEQ3jHlXm09ptkcTpzMtQz1coZfUuU487gA2qrOOP9RAIC4EFN+E5b7EzLX+ZWPQy/y/DlDmNsfjQy6dBCM63pgUnnu+Q9GGMXQziSKGvmWvqtxwipyrx2XcppTCIa2JjDFJkT1Y5y3M4YaTWSwqO7yxHppRmEWBBhgCCeph8kJA5wBEHOpEhoLuNoQAIlqRp5RQA42ZJSEVVUdaSAXsFaxZo6F0qT64Yr4VAZEJWJC1Y8+vxRFZkQlROCrp/GXIX8wpqJtgOJrJLkRTMaU1nEBvoQO9DEtc/Y9pDDHwHYKY18zk9aNdDDAEVGJLSWNMFbRGzK6+IhKHwbKBQmEs/6gFSajl4xawD4z+Q94NEpkrM3T7A1qJl9hxnwR/nGsV9LiVaCcoNZuorFHOV17Y9gMk+u3WPTqkaWOmQ6X6rA9ha4mRLIoo8MtC70odMnReBfL3dPK0QkJuGH/l+bxNgkq+rFnXUV9BpqPo4Bthd1GW+lAxVw3gIcMjFTcvSVZV61QLEZelRI5stw+sAcN2r6/pktV5YVwHQmoU1tGvTlzXiHmXXRK/Fyt0zfUcrdw8wqGin1+tCM4BrBHjNDZQlTcf0sUPKNVgSaBS/9tAy1WmfnonyFWEKtGUc3KcMj98Oib6v22bTm/HLIM43YseIsDtSj7Nfb7laW9wQFfZEjcSAGoYmdfWw9fWffwCi3kC4GDB2WgAAAABJRU5ErkJggg==",
         "sha256": "290d566f5422f4c305448c75286428707a4013f5adce300015d46f5acdea5dcc",
@@ -3681,19 +3653,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "music_creation",
-      "purposes": [
-        "music_creation"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": true,
-        "recurringPrice": true,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "11262e89c7ee6d24db951fed7a031782e24d302d89e220c602777d4496354130",
@@ -3717,19 +3676,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "video",
-      "purposes": [
-        "video"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX7/Pzo6erV2drlAwrd4eLFysyxtrnb3uDqREy9wsX3uLjcAgj0qq25vsHnKTTnMzrpOkXsaHD2yMfudnvxhIiorbDlERj41dPjGSXylJjznabxeIP1vcHrVVntVmP0wrr449zaEhneGyTeNkPwL0HzgnzeDiHfJiffMzveVVvdYWjyoZ//3uMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8Gbu4AAAAYHRSTlP///////////////////////////////////////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYeqVAAAAD6ElEQVR42u2aC3PjKAyARXBrYoifqV9J03b3bvdu9/7/7ztZxmA7trtNYeduJprOhBTQh4SADAKenh5RDvsHlB1JGARsRYBkrZaFYa9hh7r2h07v0xOQ/sf9XqsPw+BKqVU9Fls3kkAzLAGsAXr4S2PekjkimAEm+heG/3HC1IQJYOJ9+JiM3TQHGAOCG5XPGBMnDYCxfrhZpoQBYBz0WfUWMXISoH5tgAP1BmEJQEvgQTsInMjISfsDjB0E4JRAJsAQQcwxYHAS6D3IpX5CDLEK7h00dRLYCAW3BO0k6Pcg5t4C7SRwPsOWQLsemD3CPSAYAKEHgAlVMJucP4A+BcCPjwwAfABCDWC+AAEBAo+AEAGhPwAjgCcLKIzQR3fAfwEQetkp7oA74A5YBrAsFTnW9B+F6CWDij5T/FPQpvrfedfsResqUhFhdyFa/NKmSbYEYMC+c37EmpjzCCDlKJLzGKq+hOUCCt6LfIGES6UB2BaLGedp371YASSSWqQEEKReIiDnUvaIAo66xF+0VhJBPfI3zs+gJK+rFUAsqWEyADLVtq0CplSLwzqpJoc/ORdK/VQtmwFU/5GBkDyDNQAvu0o0hAAysjOG2nLyNpfZVOuo2KC9Ucn5yxYgZtYCNQEQ7sj5MqCrZTX/hqYK2AJgSwMYWYAzet4EUDGjAGhWAUlXnRmAxDlo8gGgLZD8j1NRNMuAqAuBmG1YgFK/DoCy+1pMASeKLQq2BQCkWHmCDQtKnGAlBhctA/gGAIOsrNZXcsLrYymFWQfp38+0Nn/ZRfDM7cwtz0GUyLpeiKLkvSiiIi7JN36BrTnI+73gRgB1rqtNQG4B8j2AWYl2HWyHaQeAeAZgqwDJG/Y6BmBlfNleaNiusC4S2bNILsNKXlhoX+I4TY7GRX/hbtxtvfnGJJ8hsgAK+Zhax9qCQhpAojfuy2BBhJtu1S2F0woAu5Q4zK98ch6k1PgSf6VxtUIcNeBHHddlWcrn4TzAGMVyM4xp0UXdtBX9pp2JrDg2Kso3zsTXKs+7Bk12OUNVU/d/Sh1Si4AaW1eNym86hKu89+IXbfX1oR+dKxenfZWr+++iO+AOuAM+Dvh/XufYCyn/V2reLwV3/q41Q783v8O9qZe768nVst/LcT/5CXO9r/MHgc8EhSG4TrHsdIpF52E9Jokc5wFH+gmwtyb4SdQd9u5NmKQaJ8lS5thBXbLUpHtd7UjMLIFO/+9IWPtLuRvA49WjgdsgpvP80YCLZw9s4dnD/updxS74/MONYPY0ZP70JFh5MPOL+oOx/oN927L1eGYNs9CoU3/9eGZmwjrjXdGjnz7/+RewID6GEfTlXwAAAABJRU5ErkJggg==",
         "sha256": "735b8b1213246645e0e2099c875146902e442b7abfa6c31c675c15611e66a306",
@@ -3756,19 +3702,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "video_platform",
-      "purposes": [
-        "video_platform"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX/ADIAAAD//P3/ADL/ADL/ADL/AAD/ADL/ADH/GUb/ADL/ADH/xdD/dI//JlH/5+z/M1z/prn/AFX/SG3/WHn/ZYT/hJ3/lav/AH//tsX/1N3/2+L/PmP/jqUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADxdHDoAAAAYHRSTlP9AP/QsZABDm7/Ty3///////8D//////8C//////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATwgmZAAAB1klEQVR42u3Z226DMAwGYAM5mIRCoZTSbnv/15xDuWgnpgXGr6lafFeJ+iMJJMShDByUgAQkIAH/BjDWTj+s984xawkVorgHfRvzBdPF4V/Mznk/J7PmsQVWkntJzs/JKSKeEUkhhp9veQKMSMaz/vmGY7FCafbjPTOZzGSjdaxo11Ds7CipDXXGGOt2Tj8RzkrukTrpf0T+SciyTroIlD8IoYuM9ZpAob0NABcooGABMlwDQhPkPfAKBygBjCtwQOEseX5pgD05jQS0I8YCTAx8iMKcRxoLaDygooD6WJebAEUqZozL82XotwhFJFAP1a09b2iEAFFrcHmomiYQ69doinoLBMglrodTvRqgFUD+dh3eVwrrgDy/ffTbnqdYIG+qS18iASHa87FEAnnzdj0ckYBENZxqKBCG4lQiASEu/X5DsQRII9rdhmIRkGj36qa/AdBdBB5k9GOKfdHQUwV4skNP1+AFZ8uSCV/04Z8t8A8v/Kcj+uP39fcH8C0UfBMI38bCN+LwUoJFF0Pg5Rx4QQpeUsMXBbMRW9aEF2bhpeVQHBdh75GWSWIujsPK+91c3n84oFg4/YhP+vUUxC4fsbj5ECQWiT9iScdcCUhAAhLwm/gEQgomadCjBoIAAAAASUVORK5CYII=",
         "sha256": "53e09d3bd45f60666b17c6ecb637f98b600700029148bb7317abb9a78fa7f447",
@@ -3795,19 +3728,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "video",
-      "purposes": [
-        "video"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEULJTMIHSoXR1URN0YiZ3EcWGX5+/0bUlwmcnkoeYQshpAPMT3n6vEsWmfO2OYrSFYLLETa5PBMaHYxk5wzm6PFytO4xtE5pKytusZZd4iVpbByh5XO1dqJmqYAChlGWWlmeogmOkqps7ofYG56lKUADSIDNWuMmJyassOjrbM0UV2v1ewBER4HRYgNUpcsSWRTb4RYlcZrdHoAHkAMSHwsXok2a5RGWF5dgphBrbVwjqF5kZyBjJPFzuAiMD4naqtTcH5ciKxmanJ2q82QqsO+0N3Y8PkAL2gRWaAjLz9TfaFcoNNunsaasLyIuuCPweW/yuC/4vYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABL+6p2AAAAYHRSTlP//v//////////////////////////////////////////////////////////////////////////////////////////////////////////AAAAAAAAAAAAAAAAAAD6J1dwAAAGsUlEQVR42u2X53biSBCFq9V2mxl1QJpVj7IExgZ7cs47eXN8/5fZ6m4BAhMEeM7+mTo+VuR+XbdKJQDyjQO+A74D9tSE6wbAt89g3ZrhOoQBGl/A7cG1AcBqG12wu1bfHRwOgDVBWjt7AhY0NnGI+7cTZLPqKg5prWRapoYJM5tn3u4ce37sf5b+Ht9jQ+MRcmZj86zYV7w8g0FVj9I4jifpKKke0CfXB7lbQlVEzAbnbsuCePTsvI9x8OJLUl2gcDT+pAb2jD9Qn8axAQVfniOD9g+Sh7ecRbUiZVk2zjc1UHWMDPnx6SGIEgoWZAPUXln0QY3GBX/c69P9EIRkPKrulmTDSKuGiHh0jknsjiiVzKvy7rZFCHTqzvufd0+irFm2Td7GkxoL/uic7pYEIToalJ1u7ZMBJvHXvZ0IBPK07PogUXiSoU33aXebyI/B43KHfCkJGfv3l/OuBPJrUJU+7ESosJvud3XpR7mjfkO4c6+jSwNF/F2b2hL+7tpL+8xJSmrGfj+n9ODxt56QMvZ+pUm+P9vxDyD0+9KVYVnefnGz583O/gwKVfNIL6ijXv2nlkEQyLhIFPrvU3/hjum/DiZdsJ8WnzfjCdU8yPNcuneVLgSQOcL3cfILitBOiAFjn88XAZRkLHEXLx+nuWXU/SkC7Uskvs8SY0CXFIqlFBAA6m3WOI8leDE2DFnjzb4t+dC9gr96XWzyQWEV2gBKkUDMBlEYuGIIjeZXQcxJErMwZjJULCXdUohZ8LTVSLQdJh3jBHlhvkKMzH7IHqQs7hPCMkI7NLH5BHvWeoXSxYAstP1KHmPFdd+HN0HKLgihUWAbwsbGvqJ99cBJrQbk0p0iAyyFpvACZ6SoCsYHriYuWrs++AssXHtjxyqAT2WgoFkAVkID0bbE6fROpw8LCMeZeVTwyfmcsARQMgin5wgSJmdpnl1kirj7/QYSUn+2SruZZ2UalT2dm7TkkAGQqRJEHJ8QZeeIuVNR2wOYANd9Uyg3X/BPWLWmTRKsMm3zZ8vHo0TKdPQ6C60gKM4DbIuM+v06lgHHWSJAeRTG2GLqYRHnOGBe4hDVeHs4XSS20XPquVTbAPwqOJHyHy25nUrGKRTC7oxZX8nmGy8LIZBWg1bTU7RmyVkSsDvOFIKP2nP7ZdK29RxQyEBGWr+L4wjXxVkBNgUNminNig/VpVKXA5KY0qNGQqoc51YxDgWTOG1YwF6CSB4mD3H/828fk0TYFGb6X6IsFDSUMgR1GRb6HRdYt4hL7NcQpdLXD4WHC0wZx6wiNiGUs8pUYsgeYEayH6RnKWuFhjnAo5exqSyE72Ri5gaYfsWt5hLtCauhzgMzogREbMhZP2UT4YbvEWUxJsQUsBEZ48+H5vcDx9Y2AM+Vw/PTBDyPhpG0WxUHtbkmAz2Q/CURaZxmHwomac7EBStCNlEMh3ykache47OSlAXWhypPUYFHdsda5DVBVZTh0sMoSnyDFAovQRYEI1/ypJIFPtg5HRu3BEprlgp8us0vhgTdZ2mZINy1KeYjTIf4tjO9FmEioIqijNpDzAxCGUmP5jx5rHHGZqM44AgI8bWFdciYDkcTmSljS31hGmzWpmLem96cQFOZJXGUTAvvZTLCF42K+Bt0XmpsYDaknOPyMB2VmpUzFmPBre9Z8zmoWeCtAnjWoCG+Mc3BUVJoaQtCNXsD9G2O6wxS83Tjx9RFgp2JurwwrYz6wWxd2GeSrgQgwsvioY7wlyo+CzKPhsIWPlXUA1qFoZmD+H427oEHY56nAvA3Ftd1jUpTyXpY+2sApnviNI2jKNLYNUbKnARq86OUNsVxWzBXKEXjEnyDt1xZmA/eUqRRSC8Fhuf01ga1LMyPcekOZtE+uAJQolmt1y1w+vMUvKX31jwf8A4MGnNuHk2vsfHKAg4G4DARG9IF7+RAQMT1JjvhZB77AcYs3Qg4dnFycrwvJx91ARzPQDNOZ5LydgA4yvFhtm0FrEjn2wCugL4VYMm5jtLu5l0Aiwlt13aA01NxvFescO1kRcDRPE73ZGyMNsAwzL9rpSwBZiDMRhyLa2CsAexs3AppdwFu9Hq9o+1xetod1DoUAm646IZx3nUNfO8eHU0BDaQbZXsjWG0bcPPGQvR6nTFCbNFuAC5WUDpmI5AkjKxYkl4EXIHsls36aAM2UPYnwS0bmyFtzK4c+MHECsgqzI09KA4whdy8GmspXQG3TbQYnShbEmkZ2nOAOWM9ZBHTW6hKb4XyMuBKIlspvU4Br169un0VcqsLpBPgPwLntaHPyNxdAAAAAElFTkSuQmCC",
         "sha256": "fc5e387462764d41d9c4bf7b1ba0399d4cb611c8bea09b8ac6f9aea8935bc0f7",
@@ -3831,19 +3751,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "video",
-      "purposes": [
-        "video"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX+FDsBAAD+/v4E1ukwAQT4GkKVFirRGTnPKELtI0UFKDEgsLy4IzpPBAr/1t8x0+LgQl/T+ftpCxevGC/KIz0lqbQnuMMpydf+6PAesbz61eEWhI8BGyMGOkQMUVsTWGQlm6V2ER3TM0/9Djj1xc0AEhkCMjgJSVMUbHMYdXwgTFEv1N5Ps7yxDyjcRl3bRmHhSGbmYHnvlKbuqbP5t8cAIR8bb4EQfIYZk6MdrLgescAiHCQoJTEqjZpE1t9D2eNnHCVhs7yDDx6JDSK2K0G0SF20aHveH0PZVWveYnPYgY/ido3qgJbxsb0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC9GEjlAAAAYHRSTlP///////////////////////////////////////////////////////////////////////////////////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAEoWZuAAACaklEQVR42u2YWVfbMBCFJyTCMVg1jR3HCVBCEpYCLRS6QEsLXYC2wP//Oxhy6HGaGVsjj958X5HznXt1hRYAplZeLMzrfRvEhAJuPbeA9BCUU8D9CNw6uPPcAtIjcAuYtJVbwF/PLSD9DW4jklxlKODYcwtI/4ByCpiMwK2DY9EOzQPSd+DWwWQkawCOBrOAk1g9EZQU53Dwf0LCDt7OAgasVaYyn+pRRYDZOTjJ/tFNP5p+WfS1Up6BrgYvc1q4jpAxBEO90a1ynR9chM/a//b9CzJEEyvDX2wYaOmsmdMqNkS3KUDLBNDP/X7vFTZk04cqDpZzgGQJGdGKqgH65QkBVIko5yBkJWQBSLaxhAI5wOoWo0MWgHADG/CDMsAHEB1SYoBTVof462B/F/v7T18MkKyzOsSPaNhgdYjtIHyNGVikDYAfsRwwV9njfhDN7QdFgOEWr0MZALw4mNGvywIA2qGihKaMf3uyIqb9GdDDO8Q7YhQBumsIoMM8yRcBPpIJKRGASEKgaMDyB4GECgDoKivtEAPQ28ESYt8UaADaIX0DYoBPIgnhgD6VkI58MQddbLPUMYgAutSBi58QGRF64GoF/LsOFRGaUMfiRYFwEH4VSggHfG72NnjnISYgaSZrQgkRcxAOubs9s6Z4QrESAxygHbIxgAIae3tSHSIAqOwSYgDsEjIH2HWIAdCBcgvoWL5smgJsEzIG6ADGTgGbtm+/hgDrhEwB2vrl1BDQsTVgCLBPyBCQXSzHTgH2CZkBsoTGTgEWBzre3b9CQgAGL6k6qvR2HbfLFFcxYDRPUKtWrVq1apXrAUxaNozSuJ1dAAAAAElFTkSuQmCC",
         "sha256": "7cebfa5c7eee9d5650a04e3c8b92c0345c956b74a706dd88d828029c8d7cb4d3",
@@ -3890,19 +3797,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "video",
-      "purposes": [
-        "video"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "0a992ee9a2b5cd3d577ea23a9baf1ccdd152e85505e7442eb16ea4b4debaf26f",
@@ -3951,19 +3845,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "video",
-      "purposes": [
-        "video"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "49c35ae131a2795e61c1a719b798c409f8a9dc69d6cf0bef94b1ddb0ec51523a",
@@ -3990,19 +3871,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "video",
-      "purposes": [
-        "video"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "bd96a501ccbaf71d87495e4e34ceda1a2b3eb69cc81930dd7214d8e811384900",
@@ -4030,17 +3898,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "other",
-      "purposes": [],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-10T22:58:06Z"
-      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUD6GUDumT6/vsByVgGxGIB1VoH2WID8GcAu1UA4lvI9NuT6rnV9+Ss8spz6qZL545m5J0514Em5Hhr26Gr7Mkx2HpR15A544IqzHg3zoGa5sBk3JyN8Lib8cAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADapWEDAAAAYHRSTlP+/v///////f////////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAChBMWFAAADD0lEQVR42u3X63KrIBQFYCNoLShq4i3RvP9rng3iBUQM0WR6Zlw/2mlW3J+SKFPv58Px5E/PO3iuN47+AuB5nwHETPFbRL6+P8qgH6XwDspxk86cOfPX86vH2u4fr06xln8D2Bixf/43cp1nOnVj77g24vA6VVKLKcNiXLW6vs4OtSfggQlpypT0Q3j52+taex0PtSYM+3dd06x7JrM8O8YF2dYp6zqlzVJZhuFi5Bj+VzAALCHxLCQBYQRgfjLvSTKWQagNDdVIoM66xFcSJxTOUvSh4JU26bJ6ANSsASyJVcAXZzkAVKvjhDkBoQGAS5CCAPwFEO4ExCLVnwTGRQrLDwFikcqQA8zwGTgCzyXABQGEC4A8XYGsI0vAJ/xTCAWg1qTLXAFqAmAl4BL4Ej3JUj4EoBJIXgaCMS8AfFBaltvANNUVeLC0ytNMv5OdgXwFEE8keFQbgPwogGVZRj8HkIJSBvPJDgBZALgEEGixAiArEAwAsgFEbGGw2RgAhKYp6wCyAj5sXzyxbwTQNoA2AF/ukisA2g/4KzegC4DeA9ALQCCB0h0oJRDYAbQXQF8H0JTjgNnQrwJ4bPYAcJ54DcD4CGAa4wgYbmB3QFamG61/CMVbN9psigXASwAeo0WxeEzPAbwXKB6wERTkIKDVAbmVFeZLILTdCfC9sm1bRov3AWwFYLevIKwgLwD4DaCgVV6WVUs/CJQYl5V5jdyB20M700QAuLoZL4E8bq6AfqIANBitXUJcuAKsWGzrHBCLZxDigq0BWA28FEUC8M1AA4tkEAQAR0pgyhKIBHBbuQIuGL6q/RLxQ3cALQCRXCSyFyhb7R9V/jVtxCIYFymhbekE8HVIyCwFvfXAIMxLeNCyod0GxDI0OQx5TKEwPx+BO5Tz9gGt+IRe+pD7rxoI7W1KW1X3BkuAC0oLdd7g+dd0HcDDm5rmPk/TNLNSb+9qawXsMUzYyBrAF0MLspURcgMiY6xl5AJc3gEuZuCixQZYy6HVsgBkjBNsZbQyaA04LCdwAidwAifwXwD/AK3slyT6u5vgAAAAAElFTkSuQmCC",
         "sha256": "0c41fc8d3f76f773b51af66262b33a0245b43ef329649802adf211d32a35ff19",
@@ -4091,6 +3948,17 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "other",
+      "purposes": [],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": false,
+        "recurringPrice": false,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX/YgD//Pr/WgAAAAD/5dX/eSn/YQD/pnD/YgD/AAD/llX/yqn/t4n/YQD/fwD/WQD/cRn/gzb/3Mf/YQD/jET/ZQD/07j/TQD/YQD/7uP/XAD/YwD/wZr/nmL/OwD/XQD/XwD/sH3/XgD/kQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABosJHbAAAAYHRSTlP+//8A///U/64B////UQIM////jv8P//9p/ywr//8EUq7/bwcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/f/lEAAADMklEQVR42u1a23aqMBAdY0IghBDuoKC15///8UwCXlpprZdpX9gPVldh78yeCy4TWHuYqnKvm6QIA3gCQVgkG4NU/4wZmcG9RP5ttU1a5H9OABXaZFutT7SjQIrvq/2z7GeNfTqRegH/N920IbwMYbtJpxhgHRkTraskDOCFCN721cgMUYTZqJICXowiwRhMFIGJTITrh5cjRAUkhx36T8E/Kqx3gBW1JeFHhS2aD6lJ3wMageAdycGkyRsQ4S1JDaw3BZCh2KyBKMOnPMO2DegEgnYLSUEpUCRQEDqEHhUQBpQCQQgBrQAp+4IFCxYsWEAFNuEvBJ7VnXitENZ/JBBoGIhSaj2ooYTPZAylrb/sYQWRIXucd7yOYy0+ETFmlZSleFQAbyt1zldH5Or6AqVRWInHrMIFyhqJu64bFbS4ugQUX/FaZg8F4QXyWEt56OscBeKrLLDGxi62QybGjN9rkZLK3Ypp7tGqerBXWYCyRwWOyygficKViLXoRKadgLQzHGXsHOS1FneW7dRcmZQZOqFdDuYWOcWAPkmlSmjYXU0GYoh5LqERaDVX8808xbCqx4K6MVsu/2eFcs5wCQyLZRWLhn1Rzf1UyR2Px774gYBQw6F3tcPRXKFHnfn4XQz82C+5lkMmhPhIdyGHcweRKdnX/p5aCgYSq11n33U8tuQpCs7z+KAQ2B7Nkd7NHGGtnzsay56PS+LoKmtEveKH7Pt8+To7g8exS0l2gigH6aBr3vHzVb5HmepcF39TgL7ccGrUqw/AYPIT+IjuchXeFeYcytWt+sZEKCXPubgJPi3fpUXp2Rb7JODa8iIXN+hrNN/CqV4tsB81TsMyWX+wYZbdTbiMnar+h/0/FaPrHkww/3rtvZtw9nI23jUmWQPloNQhPib2aLmHW/v4/HjmOe6yYYUrTVeYvavY3tfoUAoxPWSfepZfNhc65uGaTEyN97LvOTOzl+ILFvG3tl8QWLBgwYIFfwbyH8fJf94n36Ag32Ih3yQi3+Yi36iLaLcaI0hN1ZJulu5ot3t3TqCi2rCunICJdnRb7mlk6A8NkB97oD+4QX/05BcOz1Ae//kP6HAwerz/rG8AAAAASUVORK5CYII=",
         "sha256": "a5a2a72725cd7d4c8936b6e049714888c39f4a2102cbee9a7ddbac3fdc70eefa",
@@ -4142,6 +4010,19 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "vpn",
+      "purposes": [
+        "vpn"
+      ],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": false,
+        "recurringPrice": false,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "65f0327a3313e6cf7096243b8494836196a8df0fb6919446034610acf955641d",
@@ -4182,7 +4063,20 @@
       "officialHost": "www.expressvpn.com",
       "origin": "seed",
       "status": "verified_identity",
-      "purpose": "vpn"
+      "purpose": "vpn",
+      "purposes": [
+        "vpn"
+      ],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": true,
+        "recurringPrice": true,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      }
     },
     {
       "key": "protonvpn",
@@ -4199,6 +4093,19 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "vpn",
+      "purposes": [
+        "vpn"
+      ],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": false,
+        "recurringPrice": false,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEX+/v5rSv622Pmo5vVmVvrGyP5ZZ/ROd+6Vd/6ql/60p/5Eh+iLaP45l+K7tP6iiv8uqNzCu/6cg/6a8vElt9fL1Pzq5/4Xx9BcXPed7fLR5/rU9vk7i+W2yvqw9PSBWf+M1+0auNQtxNdvYvpUlOpxd/eMpvXj3P80oOBJqONqhvJztuxpyOdx4eWUyPIL0ss8e+krmt851ddcS/pHteBwqe6Pm/nBrf9awuNQ2N5d0eN5mPOdvPQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD3XeOTAAAAYHRSTlP/////////////////////////////////////////////////////////////////////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACtygS2AAAC6ElEQVR42u2YaXOqMBSGIwTEpVC1sSi41KXafW/v9v9/180BlBMKJhqYfuH54gw4z5vzEsCRkJqampqamp/B+mq3v3qWtRlWot84lDObzbpdx/Fa7Z7FhmUmsRntZnH6XguSNiUkDbszbM6QBDGN8to0398HPM9LPnhOu3dSec7soD9yY9o8yLKYctIwv55U74nyFNeFoKFygCNfPpbvsYZqAfn6ouXH7l4MO5zgaekt4PAMPXFrStsRVm/FHB6hy2/jZIh07YXLd7PLVxihEUOjIEjJbMzWgXZixpI7oUEbGEqXycMiszEL9NZEEsAyATgoeliIG/ObXxpA+m/5CWkSBPFxonsrq+cB0psN6m/IiYJaVpYJkz/w3hQjAEfUM8NQeCItfUrVMvh3hBkMQ3oFADcJkEVEX3Gw3jCY0kN1vU8oTNmfXaN2DKWC4LXv20IEpflyjt9nSG+MFd87fd+2baqAv3RZqlcsCLaqHSPR20v/E/sN9Vfntb3Hz196fHK9u7hHFQQjrG0B36dxkM9Bx102MVKOefu7dtOW83myn5BbuymNuGVIf0xB0VblAUChnZ9zhYBjfyL9bSK+ueHYtZafsKaEW0OjoGirPncOBkzwAOYpP4Q7QKFfsyDg33MnIeOGIyvdgoBV2CkE3wAnFQRMCgPCD6w/1U/IR7jK96+w3hyfHMDCs4hQHCU8e0R6jQEIuTvLI7zDejPQCBjnBtwI/jHR4fElJ+AR6bUKAm7Ot9utoH+5M7E/0AyYn2e5QXb9AQh5zwbMzVL9xMj47wV/oB9Afp1fIP871pcxAN+qF5h56X5C7q/2+qt7rB8F5QQEqX8h+Kdl/cczv1okAVUUBCwugcXlnyoKAkaXcUI1BQGvUQAqaDQYlPpPngn+31g/CEoNIA9PT6+jnR78U1IyDw8m9g/K9pMA11N6QdFlSFdfQUEwwmi3+ioKAqaj6c4fkGoSKvbzlqZV9V9TU1NTU6PJf2KKYjGlyTuTAAAAAElFTkSuQmCC",
         "sha256": "9a1c9a6d9de57c385d7ceae65ab82a4b166e2bcb3671fab91d0bbedaa7edda96",
@@ -4228,6 +4135,19 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "office",
+      "purposes": [
+        "office"
+      ],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": true,
+        "recurringPrice": true,
+        "billingTerms": true,
+        "regionConfirmed": true,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUApO/yUCL/uQB/ugAAAAAAo+8Av/9/vwD/Pz//vwB+uQDxTyH/uAD/wwCFxADxTyIAqv+qqgD/qgAApO8At/9+ugCAugCFxQCO0AD/VQDzUCL/VST/VVX/ugD/wgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABXBUbdAAAAYHRSTlP+/v7+AMMEBAQEw8PD/v77AwMDlf+V+cP/A5XDA5XDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkTV3AAAAkUlEQVR42u3QOQ6DQBBE0R7T7JjNBu++/zEREuRUMAn6P289VVs4XhdqL3Kv2kTIAAAAAAAAAAAAAAAAAAAAzgR0QjswR1oQNuDZClkt9Hn7d/DpUQmZR84Kpdd6MuRKlin1KzCWSvFflCrdvB/992+ETOmeelZ6c1WSANuAixAAAAAAAAAAAAAAAAAAAACA0AKig1shF/c1KgAAAABJRU5ErkJggg==",
         "sha256": "ccfa7d269606e483d861e9878733c3516c7890c6ce273397ff745d10f3e3d1e7",
@@ -4251,7 +4171,20 @@
       "officialHost": "www.notion.com",
       "origin": "seed",
       "status": "verified_identity",
-      "purpose": "notes"
+      "purpose": "notes",
+      "purposes": [
+        "notes"
+      ],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": false,
+        "recurringPrice": false,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      }
     },
     {
       "key": "icloud",
@@ -4267,6 +4200,19 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "storage",
+      "purposes": [
+        "storage"
+      ],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": false,
+        "recurringPrice": false,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "49c35ae131a2795e61c1a719b798c409f8a9dc69d6cf0bef94b1ddb0ec51523a",
@@ -4291,6 +4237,19 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "storage",
+      "purposes": [
+        "storage"
+      ],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": false,
+        "recurringPrice": false,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUfduEvnmxQd9b1NSftRyjsXyn4nAMalu3sTy4yplQnj5U4hPRva7OOYJHRSk4d4GkA////zAAxnFVRrVFBi/rqRy/1kBP9xAH+yQIkeeIxplcmiqX6PCH9xwAAAP8OY6oKX/QXceQ3tz/OTFLBUF0gnIMlg7szzDN/AABfar9McuV/qqpihLabVX+2UmmLZJ25oi6jo2/oPjP/VVX1mRDKh0TUqqoAAAAreu00qFP6uwTrQzU0g/j+xQMwe/IyplH//wAte+0Me/UAf38ddO01o0g/fz83tFcqee3xeBz8ugH6ugL6uwMyp1H6uwH6uwLqQzL9yAH/fwD+qgD4ugT/AAD5ugQdc+cyp1HzPS3oQTMyp1GvVW/qQjMA/wAlhq81Ylw2AAAAYHRSTlPV1t8NIeQSFoul0nTV3+EEARcXBPpQ15ruqm247FoBBgdmCnS7H18FAhgUBqgSY1YLJ0UDqbkGAP78/fz9/RCLAXgLAvkOBP6b3g2Q0CwvstEOAgZsAU941fhvUdGyAdDzU5YNAAADrUlEQVR42u3XCVPaQBQAYJRDqAjeV71r7/t8yWIkIjY1CTlISDnE/v9/0bdE0RwwQ9idqR13RkDHed++9za7SwomHi0nja+ZtW6/n+9m8HM6M+a/UxPHl1sAuUw3n+9blnVDtFoMASTUtX5lOPprmRa8YgbkVPzJW5V7w+pmoPWVDSDLAHYun61UgkIa0oyAHMDut1B8rFKaTQ9kLI+zu7Ge7YSFfIZRD2TH1fX1SgSwvjAAHBvA0CSyno0ClbWpgWYTCUMjmxSIju7UTc7g+jFMQiRyaXEAaHlsz5QkClTigPdTATh72Y8/Cng2Nw1Al6eh6TQ+D6CF4dXb+CMA68M0GTRB9kxyM2KB7PHHxICsyoBPF/HnHw/slIrzp8kAurmB6uoSGZNBZ2dhdf51QsCRQdXIXfzYDK5mT+bfJAGauHfKhrYpjQM6NP5JohLRLdg2AvOPywDjryYCZLUJtotP1zhgx1rA+ScCcHMDw9WD4SNAicZH4GxyABcQloeE4geBTql44o/JAXx8PY2E5x8AOtbVbfwkGaiGSWLGPaBEl4+QGFgypUh9AoBf/sSA6saFHwKdSqlI5y8kLpGnjQeuZoXh9BMBmj4G6ODqp/FvRxJAHwlk/af3LnwygIwYCFjWgoDV4QRsksvjYnD+rDP4XhSC4RP2ID68tOG+E05YAGZckyVJ3/38S4iMJIBrxq0i07PnGAF4zQ1v1BLRvB9QYwSAp0uh7uraEuzJrDLAwyywWWP5XTzi9uRTRkAObxN42vsHJn0zXbwAf3oLrACH3ieGfZaIaSzhIVc7jQeEyQH8uu0Y3oaJy5Xo5oaL8dkC/qmvep6raZqn0s94y2MK+Oeabduqrd7+yhag98a7L/gye2Bwd2nKjoMvXDKgt0cUmhi/xQsIj/8CqD144LEH/wCw9aCBxQM4OEvxBPZh/8UWR+D8J1wUZv6keAJH1XZEYJtBVRTFJ6l6EPhdYwuIwSQ4AOLM0xRfQJy5KxO+swcUBXst1Os0PBfgphEYvV7nBtAyDQihzgkYrNc6V4CuJq6AMlhNdY4ZiGKb5sATGPT6kCuA6/VwjiugiNvP+QJKtcE5g0fgEXgEmALL8VvFBcMM2jFAD9gA1+dQ7hWiKbRZAfSCjU1QwkChwQw4B+iFa6S0e8vMgDJAI5JC9WKxzApYhJUjKijDo0ARC9iBZWY9gBW4DuZQaJzDNbsm01gvG72bxdouVLcbZbhmCdAcsCS+0K72yv4fRo2/UVvg/fSgw2YAAAAASUVORK5CYII=",
         "sha256": "e057efbf2af72180cf9efe06feac77dbddd32d586cd69202888b8285c21aa2df",
@@ -4317,6 +4276,19 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "office",
+      "purposes": [
+        "office"
+      ],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": false,
+        "recurringPrice": false,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "c2fb0583d299b42acb692680c7de362bec0ff07f11b57257081c65f731d27a00",
@@ -4342,6 +4314,19 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "storage",
+      "purposes": [
+        "storage"
+      ],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": true,
+        "recurringPrice": true,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "f3a785cca52c6458e1b6f8139c2d88ef7f4a7d9bb81ee7d6c25e149b18a996f8",
@@ -4407,6 +4392,17 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "other",
+      "purposes": [],
+      "verification": {
+        "schemaVersion": 4,
+        "identity": true,
+        "priceObserved": true,
+        "recurringPrice": true,
+        "billingTerms": false,
+        "regionConfirmed": false,
+        "paidScope": false,
+        "checkedAt": "2026-12-11T07:52:03Z"
+      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUAAAD+Nzb+cjeHTv4Atv4jynCKUv35bDMm1ne1JyYBOFEhumh8SOoCqu8DFRABldABw/65VSnXPnUa1mMYhkpCo52qTCUwCwt9VPwAGiQSZjkCdacvFQrSLS0HKBYBZY9SJBJJLI90GRoAKDcMRScfrWBRERFxQtOCOhzGWCoXDSkCh7wAjMcbmVUqGE+FHR0KPSIPUS8UcD4Vd0MAdJsdoloyHWE4IGtCJ31YM6ethnTYYS4ASGYAU3QAXoRoLhdvNBpsOMqQIy+VQiCvRhoKOx8AQl8BotwaulwYx1wc52onaV83iIA+mJJaK6hZPMxAmJNJsKxgObV9P+hxTT6RbV2wMVyvc1mgfm//gz3/gUIAAAAAAAAAAAAAAAAAAAClSXviAAAAYHRSTlP/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////AAAAAABKsOyhAAACdUlEQVR42u2ZyXraMBRGPdsYW4ZWdQokQBgCBAiQkZCkzdR5nof3f5DaUBLZFqmjoZ8XOgsvvPiPJV3du7AkCQQCgeB/sDXKoRRv6fndOnX8aEOOYioIptnrrlF9fU6W7xKEDp9iFVsbMkYQXYOinBAb1jD5iRUEnKwT5ufkdALFJzM05LQC5SmR4DK9wGd1wqsEvTqzHcILTJI9Gt1H0M2ioJEpwXkWq0jKpRdccb7JZp1zL7ri3E176yz7tcmsW6/YpWDgBND36qWhEVcov4LQ3/N5HOKfU+WHisvvD1B83y/619fFH7PZ7Oe3r7Tx0vbh5gdHvcFQ52+BXeu7muYOanaJLn/nwlBRDCd8W6oE6X/xbJr8Y0c1AmKCU09DcCvk+Ztq9PsXAvtFARUUtBogzD8y4vmhoNSP5Ic8J9z/jqpiBPuJfK3fJNsgAyewvaRAOyMq0M9JgaE+Rgro9hgqJMV62MEKPA0DUa1OHRUncHEC94yoRu8heJJFwdQxUgu8U86HPCA55O1jzmUqTVNftEItm61iRbNrDhIGm3G79uLtmmbgGJiBY0cHzj7NSDvqYEfmQGM0MoNi3Xl/8WU+Nxc4y6Hvua7mehUbSJSAN28/Prrh07vl66Yd0CxRx0/gy4cIr19Rf3GEKtQtHcXKs81vR+NZC6pDi6sA7MXjGQtaeZ2vALMApoLxAWdBGbNDbAW6EPyDCe4M9CHDa4CrIh0yvMgQd5FbDC/aBHMEkGmvg4n8NssFhN06Lthl/Otg3Eb7tWXtAsYCqQXz1twRPg/Y5welVB4urkO+DZ9x+sUyLsMh3CtXJX4AACSBQCAQ3MUftr1IB8DrgRIAAAAASUVORK5CYII=",
         "sha256": "13569004393032d04122f30144479fa6d2045157d9c7cc59bf6ede2ed10c50cb",
@@ -6204,386 +6200,6 @@
         "price": true,
         "billingTerms": true,
         "region": true
-      }
-    },
-    {
-      "id": "7e25938563b056214586d97c",
-      "service": "expressvpn",
-      "name": "Basic",
-      "amount": 2.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "vpn",
-      "capabilities": {
-        "refundDays": 30
-      },
-      "source": "https://www.expressvpn.com/order",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Basic $ 2.99 / mo"
-        },
-        {
-          "field": "capability.refundDays",
-          "quote": "30-day money-back"
-        }
-      ],
-      "purposes": [
-        "vpn"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "d0909a65d7c014d83aa1071a",
-      "service": "expressvpn",
-      "name": "Advanced",
-      "amount": 4.49,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "vpn",
-      "capabilities": {
-        "refundDays": 30
-      },
-      "source": "https://www.expressvpn.com/order",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Advanced $ 4.49 / mo"
-        },
-        {
-          "field": "capability.refundDays",
-          "quote": "30-day money-back"
-        }
-      ],
-      "purposes": [
-        "vpn"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "91e29a92a0be5a92d074d118",
-      "service": "expressvpn",
-      "name": "Express Pro",
-      "amount": 7.49,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "vpn",
-      "capabilities": {
-        "refundDays": 30
-      },
-      "source": "https://www.expressvpn.com/order",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Express Pro $ 7.49 / mo"
-        },
-        {
-          "field": "capability.refundDays",
-          "quote": "30-day money-back"
-        }
-      ],
-      "purposes": [
-        "vpn"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "afaf14b1f252428b344da7e2",
-      "service": "microsoft365",
-      "name": "Microsoft 365 Personal",
-      "amount": 12500.0,
-      "currency": "KRW",
-      "interval": "monthly",
-      "region": "KR",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "office",
-      "capabilities": {},
-      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Microsoft 365 Personal ₩12,500/월"
-        }
-      ],
-      "purposes": [
-        "office"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": true
-      }
-    },
-    {
-      "id": "daa5b37d2799b0c6c908b4a6",
-      "service": "microsoft365",
-      "name": "Microsoft 365 Family",
-      "amount": 15500.0,
-      "currency": "KRW",
-      "interval": "monthly",
-      "region": "KR",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "office",
-      "capabilities": {},
-      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Microsoft 365 Family ₩15,500/월"
-        }
-      ],
-      "purposes": [
-        "office"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": true
-      }
-    },
-    {
-      "id": "01c52c3a758d88dbf4db749f",
-      "service": "microsoft365",
-      "name": "Microsoft 365 Premium",
-      "amount": 29000.0,
-      "currency": "KRW",
-      "interval": "monthly",
-      "region": "KR",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "office",
-      "capabilities": {},
-      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Microsoft 365 Premium ₩29,000/월"
-        }
-      ],
-      "purposes": [
-        "office"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": true
-      }
-    },
-    {
-      "id": "6f4e6e5855568c71ec90fe91",
-      "service": "microsoft365",
-      "name": "Microsoft 365 Personal",
-      "amount": 125000.0,
-      "currency": "KRW",
-      "interval": "yearly",
-      "region": "KR",
-      "taxBasis": "official_display",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "office",
-      "capabilities": {},
-      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Microsoft 365 Personal ₩125,000/년"
-        },
-        {
-          "field": "billing",
-          "quote": "₩125,000/년"
-        }
-      ],
-      "purposes": [
-        "office"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": true
-      }
-    },
-    {
-      "id": "10836e77c9291395f84e6310",
-      "service": "microsoft365",
-      "name": "Microsoft 365 Family",
-      "amount": 155000.0,
-      "currency": "KRW",
-      "interval": "yearly",
-      "region": "KR",
-      "taxBasis": "official_display",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "office",
-      "capabilities": {},
-      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Microsoft 365 Family ₩155,000/년"
-        },
-        {
-          "field": "billing",
-          "quote": "₩155,000/년"
-        }
-      ],
-      "purposes": [
-        "office"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": true
-      }
-    },
-    {
-      "id": "ab7a4dc47b64af8efc762938",
-      "service": "microsoft365",
-      "name": "Microsoft 365 Premium",
-      "amount": 290000.0,
-      "currency": "KRW",
-      "interval": "yearly",
-      "region": "KR",
-      "taxBasis": "official_display",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "office",
-      "capabilities": {},
-      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Microsoft 365 Premium ₩290,000/년"
-        },
-        {
-          "field": "billing",
-          "quote": "₩290,000/년"
-        }
-      ],
-      "purposes": [
-        "office"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": true
-      }
-    },
-    {
-      "id": "c056c5ba4e7948387070156c",
-      "service": "dropbox",
-      "name": "Standard",
-      "amount": 15.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "storage",
-      "capabilities": {},
-      "source": "https://www.dropbox.com/plans",
-      "verifiedAt": "2026-12-09T01:54:40Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Standard US$15/월"
-        }
-      ],
-      "purposes": [
-        "storage"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "f906934d632dd869ccf2805a",
-      "service": "figma",
-      "name": "Full seat",
-      "amount": 90.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {},
-      "source": "https://www.figma.com/pricing/",
-      "verifiedAt": "2026-12-09T14:59:56Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Full seat $90 /mo"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
       }
     },
     {
@@ -9450,6 +9066,386 @@
         "billingTerms": false,
         "region": false
       }
+    },
+    {
+      "id": "7e25938563b056214586d97c",
+      "service": "expressvpn",
+      "name": "Basic",
+      "amount": 2.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "vpn",
+      "capabilities": {
+        "refundDays": 30
+      },
+      "source": "https://www.expressvpn.com/order",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Basic $ 2.99 / mo"
+        },
+        {
+          "field": "capability.refundDays",
+          "quote": "30-day money-back"
+        }
+      ],
+      "purposes": [
+        "vpn"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "d0909a65d7c014d83aa1071a",
+      "service": "expressvpn",
+      "name": "Advanced",
+      "amount": 4.49,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "vpn",
+      "capabilities": {
+        "refundDays": 30
+      },
+      "source": "https://www.expressvpn.com/order",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Advanced $ 4.49 / mo"
+        },
+        {
+          "field": "capability.refundDays",
+          "quote": "30-day money-back"
+        }
+      ],
+      "purposes": [
+        "vpn"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "91e29a92a0be5a92d074d118",
+      "service": "expressvpn",
+      "name": "Express Pro",
+      "amount": 7.49,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "vpn",
+      "capabilities": {
+        "refundDays": 30
+      },
+      "source": "https://www.expressvpn.com/order",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Express Pro $ 7.49 / mo"
+        },
+        {
+          "field": "capability.refundDays",
+          "quote": "30-day money-back"
+        }
+      ],
+      "purposes": [
+        "vpn"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "afaf14b1f252428b344da7e2",
+      "service": "microsoft365",
+      "name": "Microsoft 365 Personal",
+      "amount": 12500.0,
+      "currency": "KRW",
+      "interval": "monthly",
+      "region": "KR",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "office",
+      "capabilities": {},
+      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Microsoft 365 Personal ₩12,500/월"
+        }
+      ],
+      "purposes": [
+        "office"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": true
+      }
+    },
+    {
+      "id": "daa5b37d2799b0c6c908b4a6",
+      "service": "microsoft365",
+      "name": "Microsoft 365 Family",
+      "amount": 15500.0,
+      "currency": "KRW",
+      "interval": "monthly",
+      "region": "KR",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "office",
+      "capabilities": {},
+      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Microsoft 365 Family ₩15,500/월"
+        }
+      ],
+      "purposes": [
+        "office"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": true
+      }
+    },
+    {
+      "id": "01c52c3a758d88dbf4db749f",
+      "service": "microsoft365",
+      "name": "Microsoft 365 Premium",
+      "amount": 29000.0,
+      "currency": "KRW",
+      "interval": "monthly",
+      "region": "KR",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "office",
+      "capabilities": {},
+      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Microsoft 365 Premium ₩29,000/월"
+        }
+      ],
+      "purposes": [
+        "office"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": true
+      }
+    },
+    {
+      "id": "6f4e6e5855568c71ec90fe91",
+      "service": "microsoft365",
+      "name": "Microsoft 365 Personal",
+      "amount": 125000.0,
+      "currency": "KRW",
+      "interval": "yearly",
+      "region": "KR",
+      "taxBasis": "official_display",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "office",
+      "capabilities": {},
+      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Microsoft 365 Personal ₩125,000/년"
+        },
+        {
+          "field": "billing",
+          "quote": "₩125,000/년"
+        }
+      ],
+      "purposes": [
+        "office"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": true
+      }
+    },
+    {
+      "id": "10836e77c9291395f84e6310",
+      "service": "microsoft365",
+      "name": "Microsoft 365 Family",
+      "amount": 155000.0,
+      "currency": "KRW",
+      "interval": "yearly",
+      "region": "KR",
+      "taxBasis": "official_display",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "office",
+      "capabilities": {},
+      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Microsoft 365 Family ₩155,000/년"
+        },
+        {
+          "field": "billing",
+          "quote": "₩155,000/년"
+        }
+      ],
+      "purposes": [
+        "office"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": true
+      }
+    },
+    {
+      "id": "ab7a4dc47b64af8efc762938",
+      "service": "microsoft365",
+      "name": "Microsoft 365 Premium",
+      "amount": 290000.0,
+      "currency": "KRW",
+      "interval": "yearly",
+      "region": "KR",
+      "taxBasis": "official_display",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "office",
+      "capabilities": {},
+      "source": "https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Microsoft 365 Premium ₩290,000/년"
+        },
+        {
+          "field": "billing",
+          "quote": "₩290,000/년"
+        }
+      ],
+      "purposes": [
+        "office"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": true
+      }
+    },
+    {
+      "id": "c056c5ba4e7948387070156c",
+      "service": "dropbox",
+      "name": "Standard",
+      "amount": 15.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "storage",
+      "capabilities": {},
+      "source": "https://www.dropbox.com/plans",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Standard US$15/월"
+        }
+      ],
+      "purposes": [
+        "storage"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "f906934d632dd869ccf2805a",
+      "service": "figma",
+      "name": "Full seat",
+      "amount": 90.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {},
+      "source": "https://www.figma.com/pricing/",
+      "verifiedAt": "2026-12-11T07:52:03Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Full seat $90 /mo"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
     }
   ],
   "tasteSuggestions": [],
@@ -9462,28 +9458,142 @@
     },
     "retrieval": {
       "outcomes": {
-        "captcha": 5,
-        "cross_site_redirect": 50,
-        "deferred_captcha": 2,
+        "captcha": 2,
+        "cross_site_redirect": 30,
+        "deferred_captcha": 1,
         "deferred_cross_site_redirect": 2,
-        "deferred_http_403": 12,
+        "deferred_http_403": 7,
         "deferred_http_404": 1,
-        "gzip": 4,
+        "deferred_render_budget_exhausted": 3,
+        "gzip": 3,
         "http_302": 2,
-        "http_403": 44,
-        "http_404": 28,
-        "http_429": 4,
-        "http_500": 3,
-        "ok": 282,
-        "render_budget_exhausted": 49,
+        "http_403": 38,
+        "http_404": 24,
+        "ok": 192,
+        "render_budget_exhausted": 38,
         "response_too_large": 2,
         "timeout": 3,
-        "tls_error": 6,
-        "unexpected_content_type": 2
+        "tls_error": 2,
+        "unexpected_content_type": 8
       },
-      "cacheHitsThisRun": 24,
+      "cacheHitsThisRun": 16,
       "renderAttemptsThisRun": 10,
       "recentFailures": [
+        {
+          "url": "https://www.tving.com/live/C05441",
+          "reason": "cross_site_redirect",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.tving.com/live/C52420",
+          "reason": "cross_site_redirect",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=ppomppu4",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-12T07:54:02Z"
+        },
+        {
+          "url": "https://quasarzone.com/bbs/qb_saleinfo",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-12T07:54:02Z"
+        },
+        {
+          "url": "https://help.hubhopper.com/hc/en-us/articles/360001723116-How-to-Migrate-Your-Podcast-to-Hubhopper-",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-12T07:54:02Z"
+        },
+        {
+          "url": "https://www.bls.gov/ooh/Computer-and-Information-Technology/Software-developers.htm",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-12T07:54:02Z"
+        },
+        {
+          "url": "https://www.lguplus.com/pogg/",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-12T07:54:02Z"
+        },
+        {
+          "url": "https://www.adobe.com/kr/creativecloud/plans.html",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-12T07:54:02Z"
+        },
+        {
+          "url": "https://www.zoom.com/en/products/virtual-meetings/",
+          "reason": "cross_site_redirect",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://webtoon.kakao.com/",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-11T09:54:02Z"
+        },
+        {
+          "url": "https://www.deezer.com/offers_sitemap/premium.xml",
+          "reason": "unexpected_content_type",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.deezer.com/offers_sitemap/student.xml",
+          "reason": "unexpected_content_type",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.tving.com/event/list?movePage=%2Fevent%2Flist",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://page.kakao.com/open/webview/event/?hash_uid=503969434c88db4a576fb829f873455a",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://page.kakao.com/open/webview/event/?hash_uid=68fa9e900737f17b32ce1c610a0c224f",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://page.kakao.com/open/webview/event/?hash_uid=e757ef4fcf3a4da9d0db063ca6116312",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.disneyplus.com/identity/sign-up?campaignId=5e7fdf61-85ad-4789-8d6f-a2574f1220a2&offerId=472cdeb7-167e-4caa-91af-8998dc877e27",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-11T15:54:02Z"
+        },
+        {
+          "url": "https://www.apple.com/kr/promo/pdf/KO_KR_ATV_Promo_TandCs.pdf",
+          "reason": "unexpected_content_type",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.apple.com/kr/promo/pdf/KO_KR_Arcade_Promo_TandCs.pdf",
+          "reason": "unexpected_content_type",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.apple.com/kr/promo/pdf/KO_KR_T_Apple_Music_Promo_Terms_3_month.pdf",
+          "reason": "unexpected_content_type",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.apple.com/kr/promo/pdf/KO_KR_Apple_Creator_Studio_Promo_TandCs.pdf",
+          "reason": "unexpected_content_type",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.apple.com/kr/promo/pdf/KO_KR_Apple_One_Bundle_Offer_TCs.pdf",
+          "reason": "unexpected_content_type",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
+        {
+          "url": "https://www.deezer.com/offers_sitemap/discount.xml",
+          "reason": "unexpected_content_type",
+          "nextCheckAt": "2026-12-11T19:54:02Z"
+        },
         {
           "url": "https://www.adobe.com/kr/offer-terms/cc-full-special-offer-intro.html",
           "reason": "http_403",
@@ -9518,121 +9628,6 @@
           "url": "https://www.tving.com/live/C01723",
           "reason": "cross_site_redirect",
           "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://www.tving.com/live/C00593",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://www.tving.com/live/C52348",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://1password.com/pricing",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T01:00:22Z"
-        },
-        {
-          "url": "https://bitwarden.com/pricing-all/",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://www.backblaze.com/cloud-storage/pricing",
-          "reason": "captcha",
-          "nextCheckAt": "2026-12-11T23:00:22Z"
-        },
-        {
-          "url": "https://runwayml.com/pricing",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://www.forbes.com/advisor/business/software/best-free-ecommerce-website-builder/",
-          "reason": "http_403",
-          "nextCheckAt": "2026-12-11T23:00:22Z"
-        },
-        {
-          "url": "https://event.sessions.us/kwhero/mastering-keyword-research-&-content-creation-with-kwhero-ai",
-          "reason": "tls_error",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://www.midjourney.com/",
-          "reason": "http_403",
-          "nextCheckAt": "2026-12-11T23:00:22Z"
-        },
-        {
-          "url": "https://cursor.com/pricing",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://www.wavve.com/",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T00:00:22Z"
-        },
-        {
-          "url": "https://www.coupangplay.com/",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://www.coupang.com/",
-          "reason": "http_403",
-          "nextCheckAt": "2026-12-11T23:00:22Z"
-        },
-        {
-          "url": "https://www.canva.com/",
-          "reason": "http_403",
-          "nextCheckAt": "2026-12-11T23:00:22Z"
-        },
-        {
-          "url": "https://www.duolingo.com/",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://drive.kakao.com/",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://webtoon.kakao.com/",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T00:00:22Z"
-        },
-        {
-          "url": "https://www.kakaocorp.com/",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://nordvpn.com/",
-          "reason": "http_403",
-          "nextCheckAt": "2026-12-11T23:00:22Z"
-        },
-        {
-          "url": "https://www.notion.com/",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://page.kakao.com/open/webview/event/?hash_uid=4842551a5c465a468fd16d91d2c30f7c",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T00:00:22Z"
-        },
-        {
-          "url": "https://page.kakao.com/open/webview/event/?hash_uid=5a47035d1d248206e23f5ef3f32ee2ff",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
-        },
-        {
-          "url": "https://page.kakao.com/open/webview/event/?hash_uid=7739e98e292ef2181d70dfc592e1844a",
-          "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-11T11:00:22Z"
         }
       ]
     },
@@ -9644,12 +9639,7 @@
       {
         "name": "AppSumo",
         "status": "ok",
-        "attempts": 2
-      },
-      {
-        "name": "Bing",
-        "status": "deferred",
-        "attempts": 9
+        "attempts": 1
       },
       {
         "name": "Bing",
@@ -9659,22 +9649,12 @@
       {
         "name": "Bing",
         "status": "ok",
-        "attempts": 5
-      },
-      {
-        "name": "Bing",
-        "status": "unavailable",
-        "attempts": 1
-      },
-      {
-        "name": "Bing RSS",
-        "status": "no_relevant_results",
-        "attempts": 1
+        "attempts": 9
       },
       {
         "name": "Bing RSS",
         "status": "ok",
-        "attempts": 8
+        "attempts": 6
       },
       {
         "name": "DealMirror",
@@ -9684,12 +9664,12 @@
       {
         "name": "Dealify",
         "status": "ok",
-        "attempts": 2
+        "attempts": 1
       },
       {
         "name": "Google",
         "status": "deferred",
-        "attempts": 16
+        "attempts": 10
       },
       {
         "name": "Google",
@@ -9704,17 +9684,12 @@
       {
         "name": "Google News",
         "status": "ok",
-        "attempts": 5
+        "attempts": 3
       },
       {
         "name": "Naver",
         "status": "ok",
-        "attempts": 18
-      },
-      {
-        "name": "Official links: apple-music",
-        "status": "ok",
-        "attempts": 1
+        "attempts": 12
       },
       {
         "name": "Official links: chatgpt",
@@ -9732,39 +9707,24 @@
         "attempts": 1
       },
       {
-        "name": "Official links: kakao",
-        "status": "unavailable",
-        "attempts": 1
-      },
-      {
-        "name": "Official links: kakao-webtoon",
+        "name": "Official links: grok",
         "status": "no_relevant_results",
         "attempts": 1
       },
       {
-        "name": "Official links: spotify",
+        "name": "Official links: krea",
         "status": "ok",
         "attempts": 1
       },
       {
-        "name": "Official links: tidal",
-        "status": "unavailable",
-        "attempts": 1
-      },
-      {
-        "name": "Official links: youtube-music",
-        "status": "no_relevant_results",
+        "name": "Official links: lovable",
+        "status": "ok",
         "attempts": 1
       },
       {
         "name": "Public tool directory",
         "status": "ok",
-        "attempts": 3
-      },
-      {
-        "name": "Sitemap: apple-music",
-        "status": "ok",
-        "attempts": 1
+        "attempts": 2
       },
       {
         "name": "Sitemap: chatgpt",
@@ -9782,27 +9742,22 @@
         "attempts": 1
       },
       {
-        "name": "Sitemap: kakao-webtoon",
-        "status": "no_relevant_results",
+        "name": "Sitemap: grok",
+        "status": "ok",
         "attempts": 1
       },
       {
-        "name": "Sitemap: spotify",
-        "status": "no_relevant_results",
+        "name": "Sitemap: krea",
+        "status": "ok",
         "attempts": 1
       },
       {
-        "name": "Sitemap: youtube-music",
-        "status": "unavailable",
+        "name": "Sitemap: lovable",
+        "status": "no_relevant_results",
         "attempts": 1
       },
       {
         "name": "Slickdeals",
-        "status": "ok",
-        "attempts": 2
-      },
-      {
-        "name": "StackSocial",
         "status": "ok",
         "attempts": 1
       },
@@ -9845,36 +9800,6 @@
       },
       {
         "name": "Sitemap: cursor",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Official links: grok",
-        "status": "no_relevant_results",
-        "nextCheckAt": "2026-12-05T18:08:23Z"
-      },
-      {
-        "name": "Sitemap: grok",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Official links: lovable",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Sitemap: lovable",
-        "status": "no_relevant_results",
-        "nextCheckAt": "2026-12-05T18:08:23Z"
-      },
-      {
-        "name": "Official links: krea",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Sitemap: krea",
         "status": "ok",
         "nextCheckAt": null
       },
@@ -10249,16 +10174,6 @@
         "nextCheckAt": "2026-12-10T11:45:22Z"
       },
       {
-        "name": "뽐뿌 해외뽐뿌",
-        "status": "unavailable",
-        "nextCheckAt": "2026-12-11T05:45:22Z"
-      },
-      {
-        "name": "퀘이사존 핫딜",
-        "status": "unavailable",
-        "nextCheckAt": "2026-12-11T05:45:22Z"
-      },
-      {
         "name": "Official links: youtube-music",
         "status": "no_relevant_results",
         "nextCheckAt": "2026-12-10T12:00:02Z"
@@ -10284,42 +10199,7 @@
         "nextCheckAt": "2026-12-11T06:00:02Z"
       },
       {
-        "name": "AppSumo",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Sumo 구독 할인",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
         "name": "StackSocial",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Google",
-        "status": "no_relevant_results",
-        "nextCheckAt": "2026-12-11T04:58:06Z"
-      },
-      {
-        "name": "Naver",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Bing",
-        "status": "no_relevant_results",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Bing RSS",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Public tool directory",
         "status": "ok",
         "nextCheckAt": null
       },
@@ -10354,11 +10234,6 @@
         "nextCheckAt": "2026-12-11T04:58:06Z"
       },
       {
-        "name": "Google News",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
         "name": "Slickdeals",
         "status": "ok",
         "nextCheckAt": null
@@ -10372,34 +10247,113 @@
         "name": "Dealify",
         "status": "ok",
         "nextCheckAt": null
+      },
+      {
+        "name": "Google",
+        "status": "no_relevant_results",
+        "nextCheckAt": "2026-12-11T13:52:03Z"
+      },
+      {
+        "name": "Naver",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Bing",
+        "status": "no_relevant_results",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Bing RSS",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Public tool directory",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Official links: grok",
+        "status": "no_relevant_results",
+        "nextCheckAt": "2026-12-11T13:52:03Z"
+      },
+      {
+        "name": "Sitemap: grok",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Official links: lovable",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Sitemap: lovable",
+        "status": "no_relevant_results",
+        "nextCheckAt": "2026-12-11T13:52:03Z"
+      },
+      {
+        "name": "Official links: krea",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Sitemap: krea",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Google News",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "뽐뿌 해외뽐뿌",
+        "status": "unavailable",
+        "nextCheckAt": "2026-12-12T07:52:03Z"
+      },
+      {
+        "name": "퀘이사존 핫딜",
+        "status": "unavailable",
+        "nextCheckAt": "2026-12-12T07:52:03Z"
+      },
+      {
+        "name": "AppSumo",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Sumo 구독 할인",
+        "status": "ok",
+        "nextCheckAt": null
       }
     ],
-    "candidateCount": 5193,
-    "rawCandidateCount": 6050,
+    "candidateCount": 5213,
+    "rawCandidateCount": 6070,
     "factChecks": 1505,
     "verifiedCatalogCount": 12,
     "catalogCount": 77,
     "metrics": {
       "candidateOutcomes": {
         "catalog_verified": 24,
-        "needs_dates": 189,
+        "needs_dates": 190,
         "needs_official": 16,
         "needs_service": 1389,
         "needs_verification": 1005,
         "official_verified": 7,
         "partial_match": 32,
-        "pending": 2501,
+        "pending": 2520,
         "rejected": 857,
         "unavailable": 30
       },
       "catalogOutcomes": {
-        "discovered_links": 521,
-        "known": 546,
-        "needs_identity": 2163,
-        "needs_price": 221,
-        "pending": 9,
+        "discovered_links": 526,
+        "known": 547,
+        "needs_identity": 2175,
+        "needs_price": 223,
         "rejected": 848,
-        "unavailable": 741,
+        "unavailable": 742,
         "verified": 24
       },
       "factCheckOutcomes": {
@@ -10410,7 +10364,7 @@
       "newServiceCount": 24,
       "verifiedPlanCount": 51,
       "candidatePlanCount": 59,
-      "rejectedLinkCount": 4363,
+      "rejectedLinkCount": 2801,
       "featureCoverage": {
         "adfree": 1,
         "android": 4,
@@ -10432,7 +10386,7 @@
       }
     },
     "latestRun": {
-      "startedAt": "2026-12-10T22:58:06Z",
+      "startedAt": "2026-12-11T07:52:03Z",
       "searchAttempts": 34,
       "newServices": 0,
       "factChecks": {
