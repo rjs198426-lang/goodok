@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:37:44Z",
+  "generatedAt": "2026-12-15T12:20:20Z",
   "pipelineVersion": 5,
   "benefitChanges": {
     "new": 0,
@@ -10,15 +10,15 @@
   "catalogueServices": 78,
   "newServicesCumulative": 25,
   "newServicesThisRun": 0,
-  "candidatesRetained": 5428,
-  "candidatesIncludingRejected": 6285,
+  "candidatesRetained": 5447,
+  "candidatesIncludingRejected": 6304,
   "factCheckOutcomes": {
     "needs_verification": 1467,
     "official_verified": 7,
     "partial_match": 34
   },
   "latestRun": {
-    "startedAt": "2026-12-14T17:35:37Z",
+    "startedAt": "2026-12-15T12:18:29Z",
     "searchAttempts": 34,
     "newServices": 0,
     "factChecks": {
@@ -34,8 +34,8 @@
       "waitingOfficial": 0
     },
     "icons": {
-      "attempted": 9,
-      "updated": 0,
+      "attempted": 10,
+      "updated": 1,
       "available": 69,
       "failures": [
         {
@@ -96,12 +96,12 @@
       "audience": {
         "student": true
       },
-      "checked": "2026-12-14",
-      "verifiedAt": "2026-12-14T17:37:44Z",
+      "checked": "2026-12-15",
+      "verifiedAt": "2026-12-15T12:20:20Z",
       "firstSeen": "2026-11-11T08:37:25Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-14T17:37:44Z",
+        "checkedAt": "2026-12-15T12:20:20Z",
         "officialSource": "https://lovable.dev/students"
       }
     },
@@ -123,12 +123,12 @@
       "audience": {
         "student": true
       },
-      "checked": "2026-12-14",
-      "verifiedAt": "2026-12-14T17:37:44Z",
+      "checked": "2026-12-15",
+      "verifiedAt": "2026-12-15T12:20:20Z",
       "firstSeen": "2026-10-27T15:02:51Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-14T17:37:44Z",
+        "checkedAt": "2026-12-15T12:20:20Z",
         "officialSource": "https://www.spotify.com/kr/premium/"
       }
     },
@@ -151,12 +151,12 @@
         "device": true,
         "newCustomer": true
       },
-      "checked": "2026-12-14",
-      "verifiedAt": "2026-12-14T17:37:44Z",
+      "checked": "2026-12-15",
+      "verifiedAt": "2026-12-15T12:20:20Z",
       "firstSeen": "2026-10-27T14:55:54Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-14T17:37:44Z",
+        "checkedAt": "2026-12-15T12:20:20Z",
         "officialSource": "https://www.apple.com/kr/apple-music/"
       }
     },
@@ -173,12 +173,12 @@
       "offerType": "introductory",
       "endsKnown": false,
       "audience": {},
-      "checked": "2026-12-14",
-      "verifiedAt": "2026-12-14T17:37:44Z",
+      "checked": "2026-12-15",
+      "verifiedAt": "2026-12-15T12:20:20Z",
       "firstSeen": "2026-10-25T09:41:23Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-14T17:37:44Z",
+        "checkedAt": "2026-12-15T12:20:20Z",
         "officialSource": "https://surfshark.com/pricing"
       }
     }
@@ -997,7 +997,7 @@
         "sha256": "8ea02c70c802e0979c5c23338062dc235f0e0651d81b4db928b5a472b1625ab7",
         "source": "https://www.lorka.ai/apple-icon.png",
         "method": "official_site_icon",
-        "checkedAt": "2026-11-14T20:13:38Z",
+        "checkedAt": "2026-12-15T12:18:29Z",
         "width": 96,
         "height": 96
       }
@@ -1308,36 +1308,6 @@
       "name": "Sitemap: cursor",
       "status": "ok",
       "nextCheckAt": null
-    },
-    {
-      "name": "Official links: icloud",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Sitemap: icloud",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Official links: google-one",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Sitemap: google-one",
-      "status": "unavailable",
-      "nextCheckAt": "2026-12-09T04:42:23Z"
-    },
-    {
-      "name": "Official links: google-workspace",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Sitemap: google-workspace",
-      "status": "no_relevant_results",
-      "nextCheckAt": "2026-12-08T21:40:17Z"
     },
     {
       "name": "Official links: dropbox",
@@ -1665,11 +1635,6 @@
       "nextCheckAt": "2026-12-14T06:08:59Z"
     },
     {
-      "name": "뽐뿌 해외뽐뿌",
-      "status": "unavailable",
-      "nextCheckAt": "2026-12-14T06:08:59Z"
-    },
-    {
       "name": "Official links: apple-tv",
       "status": "ok",
       "nextCheckAt": null
@@ -1720,11 +1685,6 @@
       "nextCheckAt": "2026-12-15T01:58:47Z"
     },
     {
-      "name": "Dealify",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
       "name": "Official links: surfshark",
       "status": "ok",
       "nextCheckAt": null
@@ -1750,37 +1710,7 @@
       "nextCheckAt": "2026-12-15T05:58:20Z"
     },
     {
-      "name": "퀘이사존 핫딜",
-      "status": "unavailable",
-      "nextCheckAt": "2026-12-15T05:58:20Z"
-    },
-    {
       "name": "AppSumo",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Google",
-      "status": "no_relevant_results",
-      "nextCheckAt": "2026-12-14T23:35:37Z"
-    },
-    {
-      "name": "Naver",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Bing",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Bing RSS",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Public tool directory",
       "status": "ok",
       "nextCheckAt": null
     },
@@ -1815,11 +1745,6 @@
       "nextCheckAt": "2026-12-14T23:35:37Z"
     },
     {
-      "name": "Google News",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
       "name": "Sumo 구독 할인",
       "status": "ok",
       "nextCheckAt": null
@@ -1835,184 +1760,257 @@
       "nextCheckAt": null
     },
     {
+      "name": "Google",
+      "status": "no_relevant_results",
+      "nextCheckAt": "2026-12-15T18:18:29Z"
+    },
+    {
+      "name": "Naver",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Bing",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Bing RSS",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Public tool directory",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Official links: icloud",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Sitemap: icloud",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Official links: google-one",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Sitemap: google-one",
+      "status": "unavailable",
+      "nextCheckAt": "2026-12-16T12:18:29Z"
+    },
+    {
+      "name": "Official links: google-workspace",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Sitemap: google-workspace",
+      "status": "no_relevant_results",
+      "nextCheckAt": "2026-12-15T18:18:29Z"
+    },
+    {
+      "name": "Google News",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
       "name": "DealMirror",
       "status": "ok",
       "nextCheckAt": null
+    },
+    {
+      "name": "Dealify",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "뽐뿌 해외뽐뿌",
+      "status": "unavailable",
+      "nextCheckAt": "2026-12-16T12:18:29Z"
+    },
+    {
+      "name": "퀘이사존 핫딜",
+      "status": "unavailable",
+      "nextCheckAt": "2026-12-16T12:18:29Z"
     }
   ],
   "retrieval": {
     "outcomes": {
-      "captcha": 4,
-      "cross_site_redirect": 38,
-      "deferred_captcha": 2,
-      "deferred_cross_site_redirect": 2,
-      "deferred_http_403": 9,
-      "deferred_http_404": 1,
-      "deferred_render_http_403": 1,
-      "gzip": 6,
-      "http_403": 42,
-      "http_404": 27,
-      "http_500": 7,
-      "non_public_url": 1,
-      "ok": 303,
-      "render_budget_exhausted": 49,
+      "captcha": 2,
+      "cross_site_redirect": 40,
+      "deferred_captcha": 1,
+      "deferred_http_403": 6,
+      "gzip": 5,
+      "http_403": 40,
+      "http_404": 26,
+      "http_429": 2,
+      "http_500": 9,
+      "ok": 185,
+      "render_budget_exhausted": 39,
       "render_http_403": 4,
-      "timeout": 7,
+      "response_too_large": 1,
+      "timeout": 3,
       "tls_error": 4,
-      "unexpected_content_type": 10
+      "unexpected_content_type": 1
     },
-    "cacheHitsThisRun": 21,
+    "cacheHitsThisRun": 17,
     "renderAttemptsThisRun": 10,
     "recentFailures": [
       {
-        "url": "https://nordvpn.com/pricing/",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
-      },
-      {
-        "url": "https://www.spotify.com/signup",
-        "reason": "captcha",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
-      },
-      {
         "url": "https://www.adobe.com/kr/offer-terms/cc-full-special-offer-intro.html",
         "reason": "render_http_403",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
-      },
-      {
-        "url": "https://www.lguplus.com/pogg/evet",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
+        "nextCheckAt": "2026-12-16T00:20:20Z"
       },
       {
         "url": "https://www.tving.com/event",
         "reason": "http_404",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
-      },
-      {
-        "url": "https://www.canva.com/pricing/",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
-      },
-      {
-        "url": "https://www.tving.com/live/C00593",
-        "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-16T00:20:20Z"
       },
       {
         "url": "https://www.tving.com/live/C00551",
         "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-16T00:20:20Z"
       },
       {
-        "url": "https://www.tving.com/live/C52381",
+        "url": "https://www.tving.com/live/C51258",
         "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-15T14:20:20Z"
       },
       {
-        "url": "https://1password.com/pricing",
-        "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
-      },
-      {
-        "url": "https://bitwarden.com/pricing-all/",
-        "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
-      },
-      {
-        "url": "https://www.backblaze.com/cloud-storage/pricing",
-        "reason": "captcha",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
-      },
-      {
-        "url": "https://runwayml.com/pricing",
+        "url": "https://www.tving.com/live/C00710",
         "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-16T00:20:20Z"
       },
       {
-        "url": "https://www.forbes.com/advisor/business/software/best-free-ecommerce-website-builder/",
+        "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=ppomppu4",
         "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
+        "nextCheckAt": "2026-12-16T12:20:20Z"
       },
       {
-        "url": "https://event.sessions.us/kwhero/mastering-keyword-research-&-content-creation-with-kwhero-ai",
-        "reason": "tls_error",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
-      },
-      {
-        "url": "https://help.hubhopper.com/hc/en-us/articles/360001723116-How-to-Migrate-Your-Podcast-to-Hubhopper-",
+        "url": "https://quasarzone.com/bbs/qb_saleinfo",
         "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
+        "nextCheckAt": "2026-12-16T12:20:20Z"
       },
       {
-        "url": "https://www.retailmenot.com/view/protonvpn.com",
+        "url": "https://www.halincoupon.com/store/microsoft.com",
         "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
+        "nextCheckAt": "2026-12-16T12:20:20Z"
       },
       {
-        "url": "https://www.perplexity.ai/pro",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
-      },
-      {
-        "url": "https://www.midjourney.com/",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
-      },
-      {
-        "url": "https://cursor.com/pricing",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=55797472586&cat_id=50002589&query=Notion+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxnk0get&h=81d2a3ff58a2f174170b54c456e3b6970742ebd4&frm=NVSCPRO",
         "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-15T13:20:20Z"
       },
       {
-        "url": "https://www.wavve.com/",
-        "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-12-14T18:37:44Z"
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=62449611371&cat_id=50015681&query=Notion+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxnk0get&h=b960a6efe85fb95ca82b29d6827f3c5a5f9b64dd&frm=NVSCPRO",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-15T13:20:20Z"
       },
       {
-        "url": "https://www.coupangplay.com/",
-        "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=62732384930&cat_id=50015681&query=Notion+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxnk0get&h=a7c82b7235a2138f99a4739808b193c2cde593f3&frm=NVSCPRO",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-15T13:20:20Z"
       },
       {
-        "url": "https://www.canva.com/",
+        "url": "https://www.extrabux.co.kr/ko/coupons/notion",
         "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
+        "nextCheckAt": "2026-12-16T12:20:20Z"
+      },
+      {
+        "url": "https://mantawork.com/ko/ai-tools/notion",
+        "reason": "http_429",
+        "nextCheckAt": "2026-12-15T13:20:20Z"
+      },
+      {
+        "url": "https://www.coupang.com/",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-16T12:20:20Z"
+      },
+      {
+        "url": "https://www.lguplus.com/pogg/",
+        "reason": "http_403",
+        "nextCheckAt": "2026-12-16T12:20:20Z"
       },
       {
         "url": "https://www.duolingo.com/super",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-16T00:20:20Z"
       },
       {
         "url": "https://www.duolingo.com/",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-16T00:20:20Z"
       },
       {
         "url": "https://drive.kakao.com/",
         "reason": "cross_site_redirect",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-16T00:20:20Z"
       },
       {
         "url": "https://webtoon.kakao.com/",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
-      },
-      {
-        "url": "https://nordvpn.com/",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-15T17:37:44Z"
-      },
-      {
-        "url": "https://www.kakaocorp.com/",
-        "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-16T00:20:20Z"
       },
       {
         "url": "https://www.notion.com/",
         "reason": "render_budget_exhausted",
-        "nextCheckAt": "2026-12-15T05:37:44Z"
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://www.kakaocorp.com/",
+        "reason": "render_budget_exhausted",
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://www.spotify.com/kr-ko/purchase/offer/2026-q4-tentpole-global-campaign-intro?country=KR&ref=spotifycom_premium_plans",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://www.spotify.com/kr-ko/purchase/offer/default-duo-master?country=KR&ref=spotifycom_premium_plans",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://www.deezer.com/offers_sitemap/free.xml",
+        "reason": "unexpected_content_type",
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://webtoon.kakao.com/event?event_id=9737495731",
+        "reason": "http_500",
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://page.kakao.com/open/webview/event/?hash_uid=5de0c44b91486884affb476426d44f5e",
+        "reason": "render_budget_exhausted",
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://page.kakao.com/open/webview/event/?hash_uid=865b67a38f30190a6b14edc48b81570f",
+        "reason": "render_budget_exhausted",
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://page.kakao.com/landing/event/0/",
+        "reason": "render_budget_exhausted",
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://www.spotify.com/kr-ko/purchase/offer/2026-q4-tentpole-global-campaign-intro?country=KR&ref=spotifycom_premium_hero",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-16T00:20:20Z"
+      },
+      {
+        "url": "https://www.museum.go.kr/MUSEUM/contents/M0102020000.do?schM=view&curatorId=204690&curatorIsCurrent=false&weekEnd=true",
+        "reason": "tls_error",
+        "nextCheckAt": "2026-12-15T13:20:20Z"
       }
     ]
   },
