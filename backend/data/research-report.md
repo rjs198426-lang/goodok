@@ -1,16 +1,16 @@
 # 달핏 백그라운드 조사 결과
-기준 UTC: 2026-12-15T14:04:30Z · 파이프라인 5
+기준 UTC: 2026-12-16T07:02:12Z · 파이프라인 5
 
-- 이번 실행 혜택: 신규 0개 · 내용 변경 0개 · 재확인 4개
+- 이번 실행 혜택: 신규 0개 · 내용 변경 1개 · 재확인 3개
 - 공개 중인 혜택: 4개 (기존 혜택 재확인은 신규 발굴과 별도)
 - 외부 후보 대조 확정 기록: 7개 / 대조 기록 1508개
 - 서비스 목록: 78개 · 신규 편입 누적 25개 · 이번 실행 신규 0개
-- 유효 후보 URL: 5463개 · 제외 이력 포함 6320개
+- 유효 후보 URL: 5499개 · 제외 이력 포함 6356개
 - 요금제: 검증 53개 / 미확정 58개
 - 공식 기간 확인 취향 정보: 0개
 
 ## 조회 진단
-{"outcomes": {"captcha": 2, "cross_site_redirect": 58, "deferred_captcha": 2, "deferred_cross_site_redirect": 2, "deferred_http_403": 9, "deferred_http_404": 1, "deferred_render_budget_exhausted": 2, "deferred_render_http_403": 1, "gzip": 6, "http_403": 44, "http_404": 28, "http_429": 4, "http_500": 9, "ok": 286, "render_budget_exhausted": 51, "render_http_403": 4, "response_too_large": 1, "timeout": 3, "tls_error": 4, "unexpected_content_type": 2}, "cacheHitsThisRun": 15, "renderAttemptsThisRun": 10, "recentFailures": [{"url": "https://www.tving.com/live/C01582", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://www.tving.com/live/C00593", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://www.capterra.com/p/122957/QuickFill/", "reason": "http_403", "nextCheckAt": "2026-12-16T14:04:30Z"}, {"url": "https://en.m.wikipedia.org/wiki/Canva", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-15T15:04:30Z"}, {"url": "https://www.zoom.com/en/products/virtual-meetings/", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://emoticon.kakao.com/", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://music.youtube.com/music_premium", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-15T18:04:30Z"}, {"url": "https://tidal.com/", "reason": "http_403", "nextCheckAt": "2026-12-16T14:04:30Z"}, {"url": "https://www.spotify.com/kr-ko/purchase/offer/default-intro-discounted?country=KR&ref=spotifycom_premium_plans", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://www.disneyplus.com/commerce/billing?offers=7559b585-a960-444a-b3f7-2c061c0d3c52:da03db4a-fcb2-3f5d-aeaf-b1c9eac5cdd2,b5bcb820-5686-3d4f-9728-4baf4cd8ef6a:da03db4a-fcb2-3f5d-aeaf-b1c9eac5cdd2", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-15T16:04:30Z"}, {"url": "https://www.disneyplus.com/commerce/billing?offers=9126a2a4-d330-41a5-9005-e308dc5459d4:da03db4a-fcb2-3f5d-aeaf-b1c9eac5cdd2,b5bcb820-5686-3d4f-9728-4baf4cd8ef6a:da03db4a-fcb2-3f5d-aeaf-b1c9eac5cdd2", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-15T16:04:30Z"}, {"url": "https://slack.com/intl/ko-kr/events", "reason": "http_429", "nextCheckAt": "2026-12-15T15:04:30Z"}, {"url": "https://page.kakao.com/open/webview/event/?hash_uid=035344c40d2d2c787fda2b1d2068951f", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://page.kakao.com/open/webview/event/?hash_uid=8260db7b519a655c4dfa970bc96ad15f", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://page.kakao.com/open/webview/event/?hash_uid=9c9b9fb1a15ec1e7d7b25ee36f7501af", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://www.evernote.com/billy/subscriptions?onboarding=true&promoCode=starter_LATEST_7_day_ft&offer=ft_perm_generic_button_mktgweb_cp-starter-top&hash=starter-1year", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://www.evernote.com/billy/subscriptions?onboarding=true&promoCode=advanced_LATEST_7_day_ft&offer=ft_perm_generic_button_mktgweb_cp-advanced-top&hash=advanced-1year", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T02:04:30Z"}, {"url": "https://www.museum.go.kr/crosseditor/binary/files/000001/20261127102325429_M7WPGK8Y.pdf", "reason": "unexpected_content_type", "nextCheckAt": "2026-12-15T16:04:30Z"}, {"url": "https://www.adobe.com/kr/offer-terms/cc-full-special-offer-intro.html", "reason": "render_http_403", "nextCheckAt": "2026-12-16T00:20:20Z"}, {"url": "https://www.tving.com/event", "reason": "http_404", "nextCheckAt": "2026-12-16T00:20:20Z"}, {"url": "https://www.tving.com/live/C00551", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T00:20:20Z"}, {"url": "https://www.tving.com/live/C51258", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-15T14:20:20Z"}, {"url": "https://www.tving.com/live/C00710", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T00:20:20Z"}, {"url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=ppomppu4", "reason": "http_403", "nextCheckAt": "2026-12-16T12:20:20Z"}, {"url": "https://quasarzone.com/bbs/qb_saleinfo", "reason": "http_403", "nextCheckAt": "2026-12-16T12:20:20Z"}, {"url": "https://www.halincoupon.com/store/microsoft.com", "reason": "http_403", "nextCheckAt": "2026-12-16T12:20:20Z"}, {"url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=55797472586&cat_id=50002589&query=Notion+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxnk0get&h=81d2a3ff58a2f174170b54c456e3b6970742ebd4&frm=NVSCPRO", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-15T13:20:20Z"}, {"url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=62449611371&cat_id=50015681&query=Notion+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxnk0get&h=b960a6efe85fb95ca82b29d6827f3c5a5f9b64dd&frm=NVSCPRO", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-15T13:20:20Z"}, {"url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=62732384930&cat_id=50015681&query=Notion+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxnk0get&h=a7c82b7235a2138f99a4739808b193c2cde593f3&frm=NVSCPRO", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-15T13:20:20Z"}]}
+{"outcomes": {"captcha": 2, "cross_site_redirect": 60, "deferred_captcha": 2, "deferred_cross_site_redirect": 2, "deferred_http_403": 9, "deferred_http_404": 1, "deferred_render_budget_exhausted": 2, "deferred_render_http_403": 1, "gzip": 4, "http_403": 40, "http_404": 28, "http_429": 5, "http_500": 6, "non_public_url": 1, "ok": 295, "render_budget_exhausted": 44, "render_http_403": 4, "response_too_large": 1, "timeout": 3, "tls_error": 2, "unexpected_content_type": 2}, "cacheHitsThisRun": 16, "renderAttemptsThisRun": 10, "recentFailures": [{"url": "https://nordvpn.com/pricing/", "reason": "http_403", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://www.adobe.com/kr/offer-terms/cc-full-special-offer-intro.html", "reason": "render_http_403", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.spotify.com/signup", "reason": "captcha", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://www.lguplus.com/pogg/evet", "reason": "http_403", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://www.tving.com/event", "reason": "http_404", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.canva.com/pricing/", "reason": "http_403", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://www.tving.com/live/C00593", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.tving.com/live/C52420", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.tving.com/live/C01723", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.zoom.com/en/products/virtual-meetings/", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.backblaze.com/cloud-storage/pricing", "reason": "captcha", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://runwayml.com/pricing", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.forbes.com/advisor/business/software/best-free-ecommerce-website-builder/", "reason": "http_403", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://event.sessions.us/kwhero/mastering-keyword-research-&-content-creation-with-kwhero-ai", "reason": "non_public_url", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://help.hubhopper.com/hc/en-us/articles/360001723116-How-to-Migrate-Your-Podcast-to-Hubhopper-", "reason": "http_403", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://www.duolingo.com/super", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.canva.com/", "reason": "http_403", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://www.duolingo.com/", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://webtoon.kakao.com/", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://drive.kakao.com/", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.kakaocorp.com/", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.midjourney.com/", "reason": "http_403", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://nordvpn.com/", "reason": "http_403", "nextCheckAt": "2026-12-17T07:02:12Z"}, {"url": "https://www.notion.com/", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.spotify.com/kr-ko/purchase/offer/default-intro?country=KR&ref=spotifycom_premium_hero", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://www.spotify.com/kr-ko/purchase/offer/default-intro?country=KR&ref=spotifycom_premium_plans", "reason": "cross_site_redirect", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://webtoon.kakao.com/event?event_id=3921408393", "reason": "http_500", "nextCheckAt": "2026-12-16T15:02:12Z"}, {"url": "https://page.kakao.com/open/webview/event/?hash_uid=2d0e4c348bc10d5a6e27e1e306e090f2", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://page.kakao.com/open/webview/event/?hash_uid=dca100c9633d34a1e27fad2785b77f89", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T19:02:12Z"}, {"url": "https://page.kakao.com/open/webview/event/?hash_uid=0897477c48b66b659e09dd057eac98d7", "reason": "render_budget_exhausted", "nextCheckAt": "2026-12-16T19:02:12Z"}]}
 
 ## 통화별 비교 요금
 {"KRW": 7, "USD": 46}
@@ -18,10 +18,10 @@
 ## 현재 혜택
 | 서비스 | 혜택 | 조건 | 최초 발견 | 마지막 확인 | 출처 |
 | --- | --- | --- | --- | --- | --- |
-| lovable | 학생 인증 시 최대 12개월 50% 할인 | 학교 이메일·재학 인증 및 무료 플랜 이용자 대상. Pro 100크레딧 월간 플랜 할인, 취소하면 할인 재활성화 불가. 기간 후 정상 요금 적용. | 2026-11-11T08:37:25Z | 2026-12-15T14:04:30Z | https://lovable.dev/students |
-| spotify | 학생 요금제 첫 1개월 ₩0 | 승인된 대학 교육 기관 재학생 등 이용 자격 제한. 이후 월 ₩6,600(부가세 포함). 이전 체험 이력 확인. | 2026-10-27T15:02:51Z | 2026-12-15T14:04:30Z | https://www.spotify.com/kr/premium/ |
-| apple-music | 대상 기기 구매 시 3개월 무료 | 적용 대상 기기 구매 및 체험 자격 확인. 일반 신규 체험과 중복 여부·이후 자동 갱신 요금 확인. | 2026-10-27T14:55:54Z | 2026-12-15T14:04:30Z | https://www.apple.com/kr/apple-music/ |
-| surfshark | 첫 27개월 $64.53 | 세금·갱신 가격 별도. 표시 통화와 지역별 적용 조건 확인. | 2026-10-25T09:41:23Z | 2026-12-15T14:04:30Z | https://surfshark.com/pricing |
+| lovable | 학생 인증 시 최대 12개월 50% 할인 | 학교 이메일·재학 인증 및 무료 플랜 이용자 대상. Pro 100크레딧 월간 플랜 할인, 취소하면 할인 재활성화 불가. 기간 후 정상 요금 적용. | 2026-11-11T08:37:25Z | 2026-12-16T07:02:12Z | https://lovable.dev/students |
+| spotify | 학생 요금제 첫 1개월 ₩0 | 승인된 대학 교육 기관 재학생 등 이용 자격 제한. 이후 월 ₩6,600(부가세 포함). 이전 체험 이력 확인. | 2026-10-27T15:02:51Z | 2026-12-16T07:02:12Z | https://www.spotify.com/kr/premium/ |
+| apple-music | 대상 기기 구매 시 3개월 무료 | 적용 대상 기기 구매 및 체험 자격 확인. 일반 신규 체험과 중복 여부·이후 자동 갱신 요금 확인. | 2026-10-27T14:55:54Z | 2026-12-16T07:02:12Z | https://www.apple.com/kr/apple-music/ |
+| surfshark | 첫 27개월 CA$88.83 | 세금·갱신 가격 별도. 표시 통화와 지역별 적용 조건 확인. | 2026-10-25T09:41:23Z | 2026-12-16T07:02:12Z | https://surfshark.com/pricing |
 
 ## 기능 검증 범위
 {"android": 4, "familyMembers": 1, "images": 3, "ios": 0, "killSwitch": 0, "refundDays": 0, "storageGB": 0, "windows": 1}
@@ -64,11 +64,6 @@
 | --- | --- | --- |
 | Sitemap: kakao | unavailable | 2026-11-29T13:09:43Z |
 | Sitemap: cursor | ok | 제한 없음 |
-| Official links: figma | ok | 제한 없음 |
-| Sitemap: figma | no_relevant_results | 2026-12-09T07:30:10Z |
-| Official links: zoom | unavailable | 2026-12-10T01:30:10Z |
-| Official links: slack | ok | 제한 없음 |
-| Sitemap: slack | no_relevant_results | 2026-12-09T07:54:40Z |
 | Official links: onedrive | ok | 제한 없음 |
 | Sitemap: onedrive | unavailable | 2026-12-10T01:54:40Z |
 | Official links: evernote | ok | 제한 없음 |
@@ -146,30 +141,35 @@
 | Sitemap: microsoft365 | unavailable | 2026-12-15T17:35:37Z |
 | Official links: notion | ok | 제한 없음 |
 | Sitemap: notion | no_relevant_results | 2026-12-14T23:35:37Z |
-| Slickdeals | ok | 제한 없음 |
-| Google | no_relevant_results | 2026-12-15T18:18:29Z |
 | Official links: icloud | ok | 제한 없음 |
 | Sitemap: icloud | ok | 제한 없음 |
 | Official links: google-one | ok | 제한 없음 |
 | Sitemap: google-one | unavailable | 2026-12-16T12:18:29Z |
 | Official links: google-workspace | ok | 제한 없음 |
 | Sitemap: google-workspace | no_relevant_results | 2026-12-15T18:18:29Z |
-| DealMirror | ok | 제한 없음 |
-| Dealify | ok | 제한 없음 |
 | 뽐뿌 해외뽐뿌 | unavailable | 2026-12-16T12:18:29Z |
 | 퀘이사존 핫딜 | unavailable | 2026-12-16T12:18:29Z |
-| Naver | ok | 제한 없음 |
-| Bing | no_relevant_results | 제한 없음 |
-| Bing RSS | no_relevant_results | 제한 없음 |
-| Public tool directory | ok | 제한 없음 |
 | Official links: dropbox | ok | 제한 없음 |
 | Sitemap: dropbox | unavailable | 2026-12-16T14:02:59Z |
 | Official links: adobe | ok | 제한 없음 |
 | Sitemap: adobe | unavailable | 2026-12-16T14:02:59Z |
 | Official links: canva | unavailable | 2026-12-16T14:02:59Z |
-| Google News | ok | 제한 없음 |
 | AppSumo | ok | 제한 없음 |
 | Sumo 구독 할인 | ok | 제한 없음 |
+| Google | no_relevant_results | 2026-12-16T13:00:03Z |
+| Naver | ok | 제한 없음 |
+| Bing | no_relevant_results | 제한 없음 |
+| Bing RSS | no_relevant_results | 제한 없음 |
+| Public tool directory | ok | 제한 없음 |
+| Official links: figma | ok | 제한 없음 |
+| Sitemap: figma | no_relevant_results | 2026-12-16T13:00:03Z |
+| Official links: zoom | unavailable | 2026-12-17T07:00:03Z |
+| Official links: slack | ok | 제한 없음 |
+| Sitemap: slack | no_relevant_results | 2026-12-16T13:00:03Z |
+| Google News | unavailable | 2026-12-16T09:00:03Z |
 | StackSocial | ok | 제한 없음 |
+| Slickdeals | ok | 제한 없음 |
+| DealMirror | ok | 제한 없음 |
+| Dealify | ok | 제한 없음 |
 
 작업 성공은 모든 사이트의 조회 성공을 의미하지 않습니다. 검색 결과와 할인 주장은 공식 정보로 대조하기 전까지 확정하지 않습니다. 차단된 사이트의 제한을 우회하지 않습니다. 취향 정보의 표시 가격은 실제 지출로 자동 등록하지 않습니다.
