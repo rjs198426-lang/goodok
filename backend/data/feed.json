@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:09:41Z",
-  "lastSuccessAt": "2026-12-17T06:09:41Z",
+  "generatedAt": "2026-12-17T13:21:43Z",
+  "lastSuccessAt": "2026-12-17T13:21:43Z",
   "offers": [
     {
       "id": "df37fa02e9e610ce3b5fbf87",
@@ -22,11 +22,11 @@
         "student": true
       },
       "checked": "2026-12-17",
-      "verifiedAt": "2026-12-17T06:09:41Z",
+      "verifiedAt": "2026-12-17T13:21:43Z",
       "firstSeen": "2026-11-11T08:37:25Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-17T06:09:41Z",
+        "checkedAt": "2026-12-17T13:21:43Z",
         "officialSource": "https://lovable.dev/students"
       }
     },
@@ -49,11 +49,11 @@
         "student": true
       },
       "checked": "2026-12-17",
-      "verifiedAt": "2026-12-17T06:09:41Z",
+      "verifiedAt": "2026-12-17T13:21:43Z",
       "firstSeen": "2026-10-27T15:02:51Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-17T06:09:41Z",
+        "checkedAt": "2026-12-17T13:21:43Z",
         "officialSource": "https://www.spotify.com/kr/premium/"
       }
     },
@@ -77,11 +77,11 @@
         "newCustomer": true
       },
       "checked": "2026-12-17",
-      "verifiedAt": "2026-12-17T06:09:41Z",
+      "verifiedAt": "2026-12-17T13:21:43Z",
       "firstSeen": "2026-10-27T14:55:54Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-17T06:09:41Z",
+        "checkedAt": "2026-12-17T13:21:43Z",
         "officialSource": "https://www.apple.com/kr/apple-music/"
       }
     },
@@ -99,11 +99,11 @@
       "endsKnown": false,
       "audience": {},
       "checked": "2026-12-17",
-      "verifiedAt": "2026-12-17T06:09:41Z",
+      "verifiedAt": "2026-12-17T13:21:43Z",
       "firstSeen": "2026-10-25T09:41:23Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-17T06:09:41Z",
+        "checkedAt": "2026-12-17T13:21:43Z",
         "officialSource": "https://surfshark.com/pricing"
       }
     }
@@ -823,7 +823,7 @@
       "id": "adobe",
       "name": "Adobe 한국",
       "status": "unavailable",
-      "errorCode": "deferred_render_http_403",
+      "errorCode": "render_http_403",
       "verifiedOffers": 0,
       "parseDiagnostics": null
     },
@@ -831,7 +831,7 @@
       "id": "nordvpn",
       "name": "NordVPN",
       "status": "unavailable",
-      "errorCode": "deferred_http_403",
+      "errorCode": "http_403",
       "verifiedOffers": 0,
       "parseDiagnostics": null
     },
@@ -884,7 +884,7 @@
       "id": "yodok",
       "name": "LG U+ 유독",
       "status": "unavailable",
-      "errorCode": "deferred_http_403",
+      "errorCode": "http_403",
       "verifiedOffers": 0,
       "parseDiagnostics": null
     },
@@ -908,7 +908,7 @@
       "id": "canva",
       "name": "Canva",
       "status": "unavailable",
-      "errorCode": "deferred_http_403",
+      "errorCode": "http_403",
       "verifiedOffers": 0,
       "parseDiagnostics": null
     },
@@ -947,9 +947,9 @@
   ],
   "catalogUpdate": {
     "version": "2026-12-17",
-    "revision": 4,
-    "signature": "07cff4906e8e1b8731a34fceb9ef6e650aadd2727bdcd372fa7d18055be837a6",
-    "publishedAt": "2026-12-17T06:09:41Z",
+    "revision": 5,
+    "signature": "14ec3006b4d2a91d05a810466d8b1d745a214b1fea9eedd1e278ade1eb3e9f5e",
+    "publishedAt": "2026-12-17T13:21:43Z",
     "timezone": "Asia/Seoul",
     "scheduledTime": "01:00",
     "incremental": true,
@@ -2159,19 +2159,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "music",
-        "purposes": [
-          "music"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-17T06:07:51Z"
-        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUe12D+/v4W1Vol2GWQ67Br5Ja08crK9dlX4Yja+ORF3XtN3oF756Ki7r2n78AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACfIeZaAAAAYHRSTlP///////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB60ErgAAADaUlEQVR42u1Z25arIAwVQsJF7f9/7gSwrTc0oH05xzx0Os6abEjCZid23WOPPfZfGQBsvt3oW6+suxEkeQcIvWPD+BHSo5swoGPvzpBamB3RMcgNCLxQN3q1Z9YwxMXV8xqHfe/ZqI+RuhB7GNSJRQhoXj5adW4cKGjzDy8lMo8tmwDtvJJayyb0oCrM1iJobVSV+b4KQXeV/tlcDYKu91+DAE3+lQpSBI1N/pUHLVt/rxqNRAAabCuAMoIgtSYg23mx8gG+4F9Rp38YoGio6yvIkzEGke9K/uCvZC9U0nID7NpFBbG57qFHU4AZjrMw2wAN4eNyxVPZ4kXtd7ZwnGL7rbioJOBYamjAcZuFg3/SYRbLhXeYbKOWOkBanTaQnAFaeJ5nYQGU/xRISEmzFFv9jcPkNIT04/NknpWeJDFasJB7ZxLNSNZaz/n0nr/QyDUblslnVPdZ2+sgQvNDgMBlYkv3Mldwn+XjO+VBcBRqaYgw6cppdXSahBaaGBHyLkC/TulCg29gHzukYp2tzujTU7BxQmyjIdrNiY8QYE4pdRfAGuxTSX5oCNwwbkI5Gr8QSTIAdv5tbBY0xBSxbhgEjLq+jCk3NqWGqgtYwhACuOx9QRXdmyfSMwjmCkDQX99vrps3gLl1M+0AmJ0Fh4OJVcQswXfbgH0manj3b0YOsEoyQtjNJdNEyv6nyyJpkkPN+TIpQrlT8WstfwNALLOpkV1LqaJ20VBNE5guPk0rfXejJrKxFFCsjXa7Pm8py6LeRV1Em2SQtFGAjeqyWRitZZEzh1stXjgbXYpfHvqqivwoDEUuooMbbZmEUc9dzmgv6xVnqrXdqt7GGQHFQQ66PkzckTlklyeOJPw6Ri6x/2t5y3DGw8Szem8YcNjmzKRjTrItHeN0xmCvnz5UvyDv7/OwCLaH81i/V937iY36yjatbkQxgLNVG2iVLgIeKp/mOmoS9OKaLgAI5hVQT9p1jfiVIFnpsKK11xePW7rXrxLwSUNLolE+8mpCwJqRWgMC1k2xocD194wEp6E+VtVny+g3WDmttkyvJbP3LPBa3yLES2s8n4yDvvIC4WQEH91ffM8StUOhZP0LL79jmQLlhs3oKXeI3R3vobI+gdTpZGOBBKUO8cKbtB++qXtvpPDLY4899s/bHzxEH50cjlX6AAAAAElFTkSuQmCC",
           "sha256": "a45ea797cca00106771ecee72f59337437bcdfdc71c4967008a69b7a37f91540",
@@ -2220,19 +2207,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "music",
-        "purposes": [
-          "music"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-17T06:07:51Z"
-        },
         "icon": {
           "data": "data:image/png;base64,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",
           "sha256": "49c35ae131a2795e61c1a719b798c409f8a9dc69d6cf0bef94b1ddb0ec51523a",
@@ -2281,19 +2255,6 @@
         "origin": "seed",
         "status": "verified_identity",
         "purpose": "music",
-        "purposes": [
-          "music"
-        ],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-17T06:07:51Z"
-        },
         "icon": {
           "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEWiOP8AAAD/AP+hN/+hOP+hN/+hN/+iOP+iOP9/AP8AAP+pOP+qVf+aNv+eN/+eOP+oRv90Of+qAP+mLf//f/9/f/+RSP////9VVf+TKf/MM/9/Kv+eN//UKv/UVf//Vf8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABhQ7cLAAAAYHRSTlP+AAHRcY+sTiwCARIDDy1KDQQDDAICCQEDDgUGbwYGAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD0fyVFAAAFRUlEQVR42rVZ52LrKgwGscEjTdqecdf7v+VlGmzjgE8cfnQYwSehgZAQrozfghp8cpi/56H2He2+ANwYQkRi6N8d8EQQYgagBwBTZAf/Bbp3fw0P7tZQ3AGgsCHoiPpQAOGXkMkufwKgBsvzEASw1Lf4FdTRxsvULfBkmbJ60J+qDgDhxxiJ0ayT1g7OKn0etIhLiEm7VCWQ04jvOBEjhn+6r4LJOgJgyYT74ydmaY3Adz1OpiYBuLOnScWendEeGpZ+GVT3t1MSDyoLHTdIgmwAmKf/4CizM+jR/curXjH4qW97kIvQiP/2sGwPENmgBTdeZWFtxSmCAJ6LLLTjnYZfagMQtyL3zA3iVsksqkNt1KDVMhVESVIDSbBrAB3pZebGKSHK49SxdZdfy5TJQiMqIyysASCZMi24sScjszo2ClgOPhN5qenKXguAKRIU3NhtaWEdGwnyVHGqiEQGpx1ASZW1nORhsPYFjXWyfV7oOI+5ANCAS/MvBltOt7TsjcOTkVV5c7vqKIGKXrAdXBbq2ADc8hSv8WZJIEqgjFtQoyK0UEcIMkrB9kgpqfHm6EcHYA/HXi4DrlERvhY5R7LySHl1qd1SEqoAOSPjf+mxRoVIwZE/SkmpDC7BK0TlSqNd0JH2iKi/HyV6Pqw/WWMQdjPiT+ubNxbYLYkTHCnuT3hqARj86Zd4dj5X3nsA4LTE78iEGDej5gJlItf8AU2Jo5MSg2QwKtEGyDT2mpnaAN7wJRLH3rhZYHgRZpsMxSgwBwDSBqDlqcge+hC3EQ0ArL2AlX7aBGA/PAANAMg0AVjpKcS0AUIsSQBjG2ClVtmmN+ikBCue6fUAnB//1wYgQ3PB2cGHqORoptcDJDONjsauBmCBZxFCxfsAJIoJ3RsAYrD74DkyXQvgw/XoL5ye2HJ2hNhlLxx3E/DbOwBMvDKtCwjcDr/nAeye/I6Rxkbi4XoAl81KgzWKmaa8GiAmHy7xsk/FNwG4JA1tU82LxpLMLtn11QC79J1fHeu2AOxqR94C0KvdoOeF85IbbAEuttP9G+1aO7XJ+BpAg75Uy0ynctb2pf+ytfKDl34sdNGXjYke1Cog1BLk6wCT9wIN23KOdu8X1n6I9LwLyJSf7WXFaxIP/bK1TvoxT4c1O91+e7WGccwf1OwAQA8vApD/7C5wXDddB71OMFILcgcAqoxJvNMpSjqxrVyheiUucNPp3CWdbEiASy2LXgBR3pTN4jg78RCLvpWZYs3iuCorv6Lft45UUAGQZLmUpt7Yv9SupyYA/kzsENkPMJEUpb+aOhiSHTHdeQm5FIglGxqaAFrfWRSgqE48dQOTbI+NGtpWpIMWBP6xMNawUrCkIvCkO3o4ztk4mb/UUp5upkCWVM2EV/tKqNp5wB9B312OQC2hHR9Qbfqgem/D03a+GsL9C7jeVEJPmktfOTCRnT3lLxJ/PdkEPe1e/Zt24TttsGRh5J+n/bBnADhreZ9tLF8YVvjPAZIS5p02hDgMP/0AOXhPu2RAmiVJxC8AxHcJh20yQAzwXHP+Y4D0bBC7qMEf8fhaLc/nALH55XpEbBcfHmSdJP7REYUeGV31ypYeG611j04CgB4ZYQY+tk4tbGj4tlOV+HlOyRqD8W91udKyDZwqtDg0fg0g5ZRKrauOoHyG2G6atwG0V6JZK4Fin5+oKwCSPc3rNpnqXNgLAKu8O7/xLgMoM7JafvU6AKz7B/AGgDF3QMY3ANhrS5xX8RkAvQQ8ftP6DQBOC6mPBvgdAFaG2XUCZ6zxewBc35xSc4Z/jP8HGEsq2dPiPlEAAAAASUVORK5CYII=",
           "sha256": "b33368a7074205835f9aaf3073fe4a9b4d1830c301592bd1373b9aae7c4cbfbe",
@@ -2317,18 +2278,7 @@
         "officialHost": "www.duolingo.com",
         "origin": "seed",
         "status": "verified_identity",
-        "purpose": "other",
-        "purposes": [],
-        "verification": {
-          "schemaVersion": 4,
-          "identity": true,
-          "priceObserved": false,
-          "recurringPrice": false,
-          "billingTerms": false,
-          "regionConfirmed": false,
-          "paidScope": false,
-          "checkedAt": "2026-12-17T06:07:51Z"
-        }
+        "purpose": "other"
       },
       {
         "key": "discovered-3da74ddb9a73",
@@ -2702,7 +2652,7 @@
           "billingTerms": true,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:00:03Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-10-29T15:10:25Z",
         "icon": {
@@ -2743,7 +2693,7 @@
           "billingTerms": false,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:00:03Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-10-29T18:00:57Z",
         "icon": {
@@ -2786,7 +2736,7 @@
           "billingTerms": true,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:00:03Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-10-30T05:02:07Z",
         "icon": {
@@ -2827,7 +2777,7 @@
           "billingTerms": true,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:00:03Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-10-30T06:36:06Z",
         "icon": {
@@ -2868,7 +2818,7 @@
           "billingTerms": true,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:00:03Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-10-30T17:00:21Z",
         "icon": {
@@ -2911,7 +2861,7 @@
           "billingTerms": false,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-11-04T16:09:46Z",
         "icon": {
@@ -2949,9 +2899,9 @@
         "purposeEvidence": [
           {
             "purpose": "image",
-            "quote": "ll AI Tools Access to AI image generation Access to AI video generation (limited) Get Standard No ",
+            "quote": "ll AI Tools Access to AI image generation Access to AI video generation (limited) No setup fees  ·",
             "source": "https://www.lorka.ai/pricing",
-            "checkedAt": "2026-12-16T07:33:38Z"
+            "checkedAt": "2026-12-17T13:19:38Z"
           }
         ],
         "verification": {
@@ -2962,7 +2912,7 @@
           "billingTerms": true,
           "regionConfirmed": false,
           "paidScope": true,
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-11-14T20:13:38Z",
         "icon": {
@@ -3003,7 +2953,7 @@
           "billingTerms": false,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-11-16T11:35:00Z",
         "icon": {
@@ -3044,7 +2994,7 @@
           "billingTerms": true,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-11-16T23:54:31Z",
         "icon": {
@@ -3085,7 +3035,7 @@
           "billingTerms": true,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-11-19T22:13:41Z",
         "icon": {
@@ -3128,7 +3078,7 @@
           "billingTerms": true,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-11-25T00:13:35Z",
         "icon": {
@@ -3169,7 +3119,7 @@
           "billingTerms": false,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-11-25T23:51:42Z",
         "icon": {
@@ -3210,7 +3160,7 @@
           "billingTerms": false,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-12-01T21:22:25Z",
         "icon": {
@@ -3251,7 +3201,7 @@
           "billingTerms": true,
           "regionConfirmed": false,
           "paidScope": false,
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         },
         "verifiedAt": "2026-12-14T01:58:47Z",
         "icon": {
@@ -4420,19 +4370,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "music",
-      "purposes": [
-        "music"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-17T06:07:51Z"
-      },
       "icon": {
         "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABIFBMVEUe12D+/v4W1Vol2GWQ67Br5Ja08crK9dlX4Yja+ORF3XtN3oF756Ki7r2n78AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACfIeZaAAAAYHRSTlP///////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB60ErgAAADaUlEQVR42u1Z25arIAwVQsJF7f9/7gSwrTc0oH05xzx0Os6abEjCZid23WOPPfZfGQBsvt3oW6+suxEkeQcIvWPD+BHSo5swoGPvzpBamB3RMcgNCLxQN3q1Z9YwxMXV8xqHfe/ZqI+RuhB7GNSJRQhoXj5adW4cKGjzDy8lMo8tmwDtvJJayyb0oCrM1iJobVSV+b4KQXeV/tlcDYKu91+DAE3+lQpSBI1N/pUHLVt/rxqNRAAabCuAMoIgtSYg23mx8gG+4F9Rp38YoGio6yvIkzEGke9K/uCvZC9U0nID7NpFBbG57qFHU4AZjrMw2wAN4eNyxVPZ4kXtd7ZwnGL7rbioJOBYamjAcZuFg3/SYRbLhXeYbKOWOkBanTaQnAFaeJ5nYQGU/xRISEmzFFv9jcPkNIT04/NknpWeJDFasJB7ZxLNSNZaz/n0nr/QyDUblslnVPdZ2+sgQvNDgMBlYkv3Mldwn+XjO+VBcBRqaYgw6cppdXSahBaaGBHyLkC/TulCg29gHzukYp2tzujTU7BxQmyjIdrNiY8QYE4pdRfAGuxTSX5oCNwwbkI5Gr8QSTIAdv5tbBY0xBSxbhgEjLq+jCk3NqWGqgtYwhACuOx9QRXdmyfSMwjmCkDQX99vrps3gLl1M+0AmJ0Fh4OJVcQswXfbgH0manj3b0YOsEoyQtjNJdNEyv6nyyJpkkPN+TIpQrlT8WstfwNALLOpkV1LqaJ20VBNE5guPk0rfXejJrKxFFCsjXa7Pm8py6LeRV1Em2SQtFGAjeqyWRitZZEzh1stXjgbXYpfHvqqivwoDEUuooMbbZmEUc9dzmgv6xVnqrXdqt7GGQHFQQ66PkzckTlklyeOJPw6Ri6x/2t5y3DGw8Szem8YcNjmzKRjTrItHeN0xmCvnz5UvyDv7/OwCLaH81i/V937iY36yjatbkQxgLNVG2iVLgIeKp/mOmoS9OKaLgAI5hVQT9p1jfiVIFnpsKK11xePW7rXrxLwSUNLolE+8mpCwJqRWgMC1k2xocD194wEp6E+VtVny+g3WDmttkyvJbP3LPBa3yLES2s8n4yDvvIC4WQEH91ffM8StUOhZP0LL79jmQLlhs3oKXeI3R3vobI+gdTpZGOBBKUO8cKbtB++qXtvpPDLY4899s/bHzxEH50cjlX6AAAAAElFTkSuQmCC",
         "sha256": "a45ea797cca00106771ecee72f59337437bcdfdc71c4967008a69b7a37f91540",
@@ -4481,19 +4418,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "music",
-      "purposes": [
-        "music"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-17T06:07:51Z"
-      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "49c35ae131a2795e61c1a719b798c409f8a9dc69d6cf0bef94b1ddb0ec51523a",
@@ -4542,19 +4466,6 @@
       "origin": "seed",
       "status": "verified_identity",
       "purpose": "music",
-      "purposes": [
-        "music"
-      ],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-17T06:07:51Z"
-      },
       "icon": {
         "data": "data:image/png;base64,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",
         "sha256": "b33368a7074205835f9aaf3073fe4a9b4d1830c301592bd1373b9aae7c4cbfbe",
@@ -4578,18 +4489,7 @@
       "officialHost": "www.duolingo.com",
       "origin": "seed",
       "status": "verified_identity",
-      "purpose": "other",
-      "purposes": [],
-      "verification": {
-        "schemaVersion": 4,
-        "identity": true,
-        "priceObserved": false,
-        "recurringPrice": false,
-        "billingTerms": false,
-        "regionConfirmed": false,
-        "paidScope": false,
-        "checkedAt": "2026-12-17T06:07:51Z"
-      }
+      "purpose": "other"
     },
     {
       "key": "discovered-f6d59d44d511",
@@ -5043,7 +4943,7 @@
         "billingTerms": true,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:00:03Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-10-29T15:10:25Z",
       "icon": {
@@ -5084,7 +4984,7 @@
         "billingTerms": false,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:00:03Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-10-29T18:00:57Z",
       "icon": {
@@ -5125,7 +5025,7 @@
         "billingTerms": false,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:00:03Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-10-29T20:00:35Z",
       "icon": {
@@ -5169,7 +5069,7 @@
         "billingTerms": true,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:00:03Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-10-30T05:02:07Z",
       "icon": {
@@ -5210,7 +5110,7 @@
         "billingTerms": true,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:00:03Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-10-30T06:36:06Z",
       "icon": {
@@ -5251,7 +5151,7 @@
         "billingTerms": true,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:00:03Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-10-30T17:00:21Z",
       "icon": {
@@ -5294,7 +5194,7 @@
         "billingTerms": false,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-11-04T16:09:46Z",
       "icon": {
@@ -5334,7 +5234,7 @@
           "purpose": "appbuilder",
           "quote": "\t\t\t \n\t\t\t\t\t\t\t\t\t\t\t\t Guided website builder (usage limits apply) \n\t\t\t\t\t\t Guided website builder (usage ",
           "source": "https://wordpress.com/pricing/",
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         }
       ],
       "verification": {
@@ -5345,7 +5245,7 @@
         "billingTerms": false,
         "regionConfirmed": false,
         "paidScope": true,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-11-04T16:41:01Z",
       "icon": {
@@ -5383,9 +5283,9 @@
       "purposeEvidence": [
         {
           "purpose": "image",
-          "quote": "ll AI Tools Access to AI image generation Access to AI video generation (limited) Get Standard No ",
+          "quote": "ll AI Tools Access to AI image generation Access to AI video generation (limited) No setup fees  ·",
           "source": "https://www.lorka.ai/pricing",
-          "checkedAt": "2026-12-16T07:33:38Z"
+          "checkedAt": "2026-12-17T13:19:38Z"
         }
       ],
       "verification": {
@@ -5396,7 +5296,7 @@
         "billingTerms": true,
         "regionConfirmed": false,
         "paidScope": true,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-11-14T20:13:38Z",
       "icon": {
@@ -5437,7 +5337,7 @@
         "billingTerms": false,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-11-16T11:35:00Z",
       "icon": {
@@ -5478,7 +5378,7 @@
         "billingTerms": true,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-11-16T23:54:31Z",
       "icon": {
@@ -5519,7 +5419,7 @@
         "billingTerms": true,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-11-19T22:13:41Z",
       "icon": {
@@ -5562,7 +5462,7 @@
         "billingTerms": true,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-11-25T00:13:35Z",
       "icon": {
@@ -5603,7 +5503,7 @@
         "billingTerms": false,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-11-25T23:51:42Z",
       "icon": {
@@ -5644,7 +5544,7 @@
         "billingTerms": false,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-12-01T21:22:25Z",
       "icon": {
@@ -5685,7 +5585,7 @@
         "billingTerms": true,
         "regionConfirmed": false,
         "paidScope": false,
-        "checkedAt": "2026-12-16T07:33:38Z"
+        "checkedAt": "2026-12-17T13:19:38Z"
       },
       "verifiedAt": "2026-12-14T01:58:47Z",
       "icon": {
@@ -5770,1752 +5670,6 @@
       "verification": {
         "price": true,
         "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "403f58f139c785e15a37363b",
-      "service": "discovered-47abea84f21d",
-      "name": "대사 (monthly)",
-      "amount": 0.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "music_creation",
-      "capabilities": {},
-      "source": "https://mubert.com/ko/render/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"대사 (monthly)\",\"description\":\"Non-commercial\",\"price\":\"0.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecificatio"
-        }
-      ],
-      "purposes": [
-        "music_creation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "deaeb09202bb88af37eee0b8",
-      "service": "discovered-47abea84f21d",
-      "name": "Creator (monthly)",
-      "amount": 14.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "music_creation",
-      "capabilities": {},
-      "source": "https://mubert.com/ko/render/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Creator (monthly)\",\"description\":\"Non-commercial\",\"price\":\"14.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecif"
-        }
-      ],
-      "purposes": [
-        "music_creation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "12e8f997ddf1e39808c8a4b0",
-      "service": "discovered-47abea84f21d",
-      "name": "Creator (yearly)",
-      "amount": 140.0,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "music_creation",
-      "capabilities": {},
-      "source": "https://mubert.com/ko/render/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Creator (yearly)\",\"description\":\"Non-commercial\",\"price\":\"140.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecif"
-        }
-      ],
-      "purposes": [
-        "music_creation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "39a42f0a502c8d0ae8c8ada6",
-      "service": "discovered-47abea84f21d",
-      "name": "찬성 (monthly)",
-      "amount": 39.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "music_creation",
-      "capabilities": {},
-      "source": "https://mubert.com/ko/render/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"찬성 (monthly)\",\"description\":\"Monetized content & ads\",\"price\":\"39.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSp"
-        }
-      ],
-      "purposes": [
-        "music_creation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "63582fdf63e9478dd8bc4423",
-      "service": "discovered-47abea84f21d",
-      "name": "찬성 (yearly)",
-      "amount": 390.0,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "music_creation",
-      "capabilities": {},
-      "source": "https://mubert.com/ko/render/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"찬성 (yearly)\",\"description\":\"Monetized content & ads\",\"price\":\"390.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSp"
-        }
-      ],
-      "purposes": [
-        "music_creation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "d3bde30f568beb71850979e3",
-      "service": "discovered-47abea84f21d",
-      "name": "Ultra (monthly)",
-      "amount": 89.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "music_creation",
-      "capabilities": {},
-      "source": "https://mubert.com/ko/render/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (monthly)\",\"description\":\"Clients, apps & games\",\"price\":\"89.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceS"
-        }
-      ],
-      "purposes": [
-        "music_creation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "411456746e803cce57266e17",
-      "service": "discovered-47abea84f21d",
-      "name": "Ultra (yearly)",
-      "amount": 750.0,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "music_creation",
-      "capabilities": {},
-      "source": "https://mubert.com/ko/render/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (yearly)\",\"description\":\"Clients, apps & games\",\"price\":\"750.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceS"
-        }
-      ],
-      "purposes": [
-        "music_creation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "dc9ede25c7cfc04ac85ee0cb",
-      "service": "discovered-50d3a0fa6f29",
-      "name": "Pro (Monthly)",
-      "amount": 17.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://www.sourcely.net/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro (Monthly)\",\"price\":\"17\",\"priceCurrency\":\"USD\",\"description\":\"Unlimited sources, 10 deep searches/month, source summaries\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InS"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "73b2bca7245166e53339174b",
-      "service": "discovered-50d3a0fa6f29",
-      "name": "Ultra (Monthly)",
-      "amount": 37.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://www.sourcely.net/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (Monthly)\",\"price\":\"37\",\"priceCurrency\":\"USD\",\"description\":\"Smarter AI model, 30 deep searches/month, chat with sources\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/I"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "e1821b1ca0c8b8166395dedf",
-      "service": "discovered-50d3a0fa6f29",
-      "name": "Pro (Quarterly)",
-      "amount": 12.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://www.sourcely.net/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro (Quarterly)\",\"price\":\"12\",\"priceCurrency\":\"USD\",\"description\":\"Pro plan billed every 3 months ($12/month equivalent)\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InStock"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "3ac231dffd507d7f988ac4ca",
-      "service": "discovered-50d3a0fa6f29",
-      "name": "Ultra (Quarterly)",
-      "amount": 26.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://www.sourcely.net/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (Quarterly)\",\"price\":\"26\",\"priceCurrency\":\"USD\",\"description\":\"Ultra plan billed every 3 months ($26/month equivalent)\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InS"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "f88708c3ec5616185b500dbc",
-      "service": "discovered-50d3a0fa6f29",
-      "name": "Pro (Yearly)",
-      "amount": 9.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://www.sourcely.net/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro (Yearly)\",\"price\":\"9\",\"priceCurrency\":\"USD\",\"description\":\"Pro plan billed annually ($9/month equivalent)\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InStock\",\"priceSpe"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "5d4235d7d6b71ccbe182da94",
-      "service": "discovered-50d3a0fa6f29",
-      "name": "Ultra (Yearly)",
-      "amount": 19.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://www.sourcely.net/pricing",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (Yearly)\",\"price\":\"19\",\"priceCurrency\":\"USD\",\"description\":\"Ultra plan billed annually ($19/month equivalent)\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InStock\",\"pr"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "fad10be363a7b0e8a9accba6",
-      "service": "discovered-4289eaf39dfa",
-      "name": "Pro",
-      "amount": 10.0,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "automation",
-      "capabilities": {},
-      "source": "https://www.taskade.com/",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro\",\"price\":\"10\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"10\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"billingIncrement\":12,\"billingDuration\":\"P1Y\",\"referenceQu"
-        }
-      ],
-      "purposes": [
-        "automation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "7c05b222fd8e67acc661fb4b",
-      "service": "discovered-4289eaf39dfa",
-      "name": "Business",
-      "amount": 25.0,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "automation",
-      "capabilities": {},
-      "source": "https://www.taskade.com/",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Business\",\"price\":\"25\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"25\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"billingIncrement\":12,\"billingDuration\":\"P1Y\",\"refere"
-        }
-      ],
-      "purposes": [
-        "automation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "e4bba3e25447f2cb8cb68e01",
-      "service": "discovered-4289eaf39dfa",
-      "name": "Max",
-      "amount": 100.0,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "automation",
-      "capabilities": {},
-      "source": "https://www.taskade.com/",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Max\",\"price\":\"100\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"100\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"billingIncrement\":12,\"billingDuration\":\"P1Y\",\"reference"
-        }
-      ],
-      "purposes": [
-        "automation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "be10b337bf8af7e3a7714ad7",
-      "service": "discovered-4289eaf39dfa",
-      "name": "Enterprise",
-      "amount": 250.0,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "automation",
-      "capabilities": {},
-      "source": "https://www.taskade.com/",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Enterprise\",\"price\":\"250\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"250\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"billingIncrement\":12,\"billingDuration\":\"P1Y\",\"re"
-        }
-      ],
-      "purposes": [
-        "automation"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "8b2fa4610c2764ce39ffa0fb",
-      "service": "discovered-1cf54549cc79",
-      "name": "Starter",
-      "amount": 29.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://sitespeak.ai/",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Starter\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"unitText\":\"MONTH\"}}"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "e3eab64fe81dfa00bdf8301f",
-      "service": "discovered-1cf54549cc79",
-      "name": "Pro",
-      "amount": 79.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://sitespeak.ai/",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro\",\"price\":\"79\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"79\",\"priceCurrency\":\"USD\",\"unitText\":\"MONTH\"}}"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "a8afc9caaa09942635087c88",
-      "service": "discovered-1cf54549cc79",
-      "name": "Growth",
-      "amount": 249.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://sitespeak.ai/",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Growth\",\"price\":\"249\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"249\",\"priceCurrency\":\"USD\",\"unitText\":\"MONTH\"}}"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "39529ef215d5d4fe34df8320",
-      "service": "discovered-1cf54549cc79",
-      "name": "Business",
-      "amount": 499.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://sitespeak.ai/",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Business\",\"price\":\"499\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"499\",\"priceCurrency\":\"USD\",\"unitText\":\"MONTH\"}}"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "80ab7cff486cf0ddac880d24",
-      "service": "discovered-f22df8286ea6",
-      "name": "Twig",
-      "amount": 49.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://www.twig.so/",
-      "verifiedAt": "2026-12-16T07:00:03Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"price\":\"49\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"49\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"referenceQuantity\":{\"@type\":\"QuantitativeValue\",\"value\":1,\"unitCode\":\""
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "64df763578d6a780fd585190",
-      "service": "discovered-47d79128640f",
-      "name": "Solo",
-      "amount": 15.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "productivity",
-      "capabilities": {
-        "android": true,
-        "ios": true
-      },
-      "source": "https://ninjapipe.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Solo\",\"description\":\"Perfect for solopreneurs or if you are just starting out.\",\"price\":15,\"priceCurrency\":\"USD\",\"url\":\"https://ninjapipe.com/pricing\",\"availability\":\"https://schema.org/InStock\",\"priceSpec"
-        },
-        {
-          "field": "capability.android",
-          "quote": "s (10x) Mobile Apps (iOS/Android) Customize Branding Booking Pages "
-        },
-        {
-          "field": "capability.ios",
-          "quote": "flows (10x) Mobile Apps (iOS/Android) Customize Branding Bookin"
-        }
-      ],
-      "purposes": [
-        "productivity"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "69bd945b192c81e74210a025",
-      "service": "discovered-47d79128640f",
-      "name": "Growth+",
-      "amount": 63.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "productivity",
-      "capabilities": {
-        "android": true,
-        "ios": true
-      },
-      "source": "https://ninjapipe.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Growth+\",\"description\":\"Businesses that are actively scaling and growing every single day.\",\"price\":63,\"priceCurrency\":\"USD\",\"url\":\"https://ninjapipe.com/pricing\",\"availability\":\"https://schema.org/InStock"
-        },
-        {
-          "field": "capability.android",
-          "quote": "s (50x) Mobile Apps (iOS/Android) Customize Branding Unlimited Book"
-        },
-        {
-          "field": "capability.ios",
-          "quote": "flows (50x) Mobile Apps (iOS/Android) Customize Branding Unlimi"
-        }
-      ],
-      "purposes": [
-        "productivity"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "52bec57d8ce2daacc33ff232",
-      "service": "discovered-47d79128640f",
-      "name": "Business+",
-      "amount": 159.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "productivity",
-      "capabilities": {
-        "android": true,
-        "ios": true
-      },
-      "source": "https://ninjapipe.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Business+\",\"description\":\"Business that require limitless usage aiming for the stars.\",\"price\":159,\"priceCurrency\":\"USD\",\"url\":\"https://ninjapipe.com/pricing\",\"availability\":\"https://schema.org/InStock\",\"p"
-        },
-        {
-          "field": "capability.android",
-          "quote": " (200x) Mobile Apps (iOS/Android) Customize Branding Unlimited Book"
-        },
-        {
-          "field": "capability.ios",
-          "quote": "lows (200x) Mobile Apps (iOS/Android) Customize Branding Unlimi"
-        }
-      ],
-      "purposes": [
-        "productivity"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "c9cf34a9c8ee4f48b3033ecc",
-      "service": "discovered-1a10c01b61b0",
-      "name": "Standard — Monthly",
-      "amount": 29.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "image",
-      "capabilities": {},
-      "source": "https://www.lorka.ai/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Standard — Monthly\",\"url\":\"https://www.lorka.ai/pricing\",\"price\":\"29.99\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"29.99\",\"priceCurrency\":\"USD\",\"billingDuration\""
-        }
-      ],
-      "purposes": [
-        "image"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "d1cf8e55cab7d7f408d77835",
-      "service": "discovered-1a10c01b61b0",
-      "name": "Standard — Annual",
-      "amount": 119.99,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "image",
-      "capabilities": {},
-      "source": "https://www.lorka.ai/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Standard — Annual\",\"url\":\"https://www.lorka.ai/pricing\",\"price\":\"119.99\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"119.99\",\"priceCurrency\":\"USD\",\"billingDuration"
-        }
-      ],
-      "purposes": [
-        "image"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "fe67ae64a86730313ff0b57e",
-      "service": "discovered-1a10c01b61b0",
-      "name": "Max — Monthly",
-      "amount": 39.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "image",
-      "capabilities": {},
-      "source": "https://www.lorka.ai/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Max — Monthly\",\"url\":\"https://www.lorka.ai/pricing\",\"price\":\"39.99\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"39.99\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M"
-        }
-      ],
-      "purposes": [
-        "image"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "7f697113925c3cb0b7189432",
-      "service": "discovered-1a10c01b61b0",
-      "name": "Max — Annual",
-      "amount": 249.99,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "image",
-      "capabilities": {},
-      "source": "https://www.lorka.ai/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Max — Annual\",\"url\":\"https://www.lorka.ai/pricing\",\"price\":\"249.99\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"249.99\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1"
-        }
-      ],
-      "purposes": [
-        "image"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "d159ce90f1ac4efa93256807",
-      "service": "discovered-6d8714cc35ed",
-      "name": "Pro Plan",
-      "amount": 20.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://krater.ai/",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro Plan\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\",\"u"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "c407eee759513934e9202b0b",
-      "service": "discovered-6d8714cc35ed",
-      "name": "Ultra Plan",
-      "amount": 49.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://krater.ai/",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra Plan\",\"price\":\"49\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"49\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\","
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "f1f1de79123d43d358de038b",
-      "service": "discovered-6d8714cc35ed",
-      "name": "Max Plan",
-      "amount": 119.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://krater.ai/",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Max Plan\",\"price\":\"119\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"119\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\","
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "4c838dfc784ca6d06d2834e5",
-      "service": "discovered-b3a03f5db859",
-      "name": "daily.dev Plus, monthly",
-      "amount": 9.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {},
-      "source": "https://daily.dev/pricing/",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"daily.dev Plus, monthly\",\"price\":\"9.99\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"url\":\"https://daily.dev/plus\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"9.99"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "26875d30dec89d55f0a59519",
-      "service": "discovered-b3a03f5db859",
-      "name": "daily.dev Plus, annual",
-      "amount": 89.99,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {},
-      "source": "https://daily.dev/pricing/",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"daily.dev Plus, annual\",\"price\":\"89.99\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"url\":\"https://daily.dev/plus\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"89.9"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "b7ccad4ae98481af49360e91",
-      "service": "discovered-b3a03f5db859",
-      "name": "And if you want to go further, there is Plus.",
-      "amount": 9.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {},
-      "source": "https://daily.dev/pricing/",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "And if you want to go further, there is Plus. $9.99 / month"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "776096e3494858955016d19c",
-      "service": "discovered-b3a03f5db859",
-      "name": "And if you want to go further, there is Plus.",
-      "amount": 89.99,
-      "currency": "USD",
-      "interval": "yearly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": 12,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {},
-      "source": "https://daily.dev/pricing/",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "And if you want to go further, there is Plus. $89.99 / year"
-        },
-        {
-          "field": "billing",
-          "quote": "$89.99 / year"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "ab28537f6163349beadb7282",
-      "service": "discovered-d0dcc92b4ad6",
-      "name": "Pro Plan",
-      "amount": 4.9,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://www.readless.app/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro Plan\",\"price\":\"4.90\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"url\":\"https://www.readless.app/pricing\",\"description\":\"Pro includes newsletter and accessible Substack/RSS summar"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "8c52550e8514cbe2b89e1ee5",
-      "service": "discovered-d0dcc92b4ad6",
-      "name": "Max Plan",
-      "amount": 9.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://www.readless.app/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Max Plan\",\"price\":\"9.00\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"url\":\"https://www.readless.app/pricing\",\"description\":\"Max adds up to 8 schedules, the optional Synthesis themati"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "0f1b4292f84c54483408bf5c",
-      "service": "discovered-db33973c53e3",
-      "name": "Basic plan",
-      "amount": 5.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "speech",
-      "capabilities": {},
-      "source": "https://lyrewave.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Basic plan\",\"price\":\"5\",\"priceCurrency\":\"USD\",\"url\":\"https://lyrewave.com/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"5\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"}}"
-        }
-      ],
-      "purposes": [
-        "speech"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "d46b5d496c9337bff8f523c0",
-      "service": "discovered-db33973c53e3",
-      "name": "Lite plan",
-      "amount": 9.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "speech",
-      "capabilities": {},
-      "source": "https://lyrewave.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Lite plan\",\"price\":\"9\",\"priceCurrency\":\"USD\",\"url\":\"https://lyrewave.com/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"9\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"}}"
-        }
-      ],
-      "purposes": [
-        "speech"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "f85ff642a518e91b4895ecc3",
-      "service": "discovered-db33973c53e3",
-      "name": "Plus plan",
-      "amount": 29.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "speech",
-      "capabilities": {},
-      "source": "https://lyrewave.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Plus plan\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://lyrewave.com/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"}}"
-        }
-      ],
-      "purposes": [
-        "speech"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "90a7a0af64aa89a06f161c8b",
-      "service": "discovered-db33973c53e3",
-      "name": "Studio plan",
-      "amount": 99.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "speech",
-      "capabilities": {},
-      "source": "https://lyrewave.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Studio plan\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://lyrewave.com/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"}}"
-        }
-      ],
-      "purposes": [
-        "speech"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "15fc733876a141a06b194ffd",
-      "service": "discovered-db33973c53e3",
-      "name": "Basic",
-      "amount": 5.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "speech",
-      "capabilities": {},
-      "source": "https://lyrewave.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Basic $ 5 / month"
-        }
-      ],
-      "purposes": [
-        "speech"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "0b0352a0633a7c80072faeee",
-      "service": "discovered-db33973c53e3",
-      "name": "Lite",
-      "amount": 9.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "speech",
-      "capabilities": {},
-      "source": "https://lyrewave.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Lite $ 9 / month"
-        }
-      ],
-      "purposes": [
-        "speech"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "4233ffd040e94ff3da177a15",
-      "service": "discovered-db33973c53e3",
-      "name": "Plus",
-      "amount": 29.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "speech",
-      "capabilities": {},
-      "source": "https://lyrewave.com/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Plus $ 29 / month"
-        }
-      ],
-      "purposes": [
-        "speech"
-      ],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "428e73a796db2f9f32d1838f",
-      "service": "discovered-a259c2b50d78",
-      "name": "Drive Plus",
-      "amount": 3.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {},
-      "source": "https://proton.me/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Drive Plus $3.99 /month"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "6ce5cc40d46bf0492d68b2e3",
-      "service": "discovered-a259c2b50d78",
-      "name": "Unlimited",
-      "amount": 9.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {
-        "storageGB": 500.0
-      },
-      "source": "https://proton.me/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Unlimited $9.99 /month"
-        },
-        {
-          "field": "capability.storageGB",
-          "quote": "500 GB storage"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "a56f1fd5fca6752d770fe44c",
-      "service": "discovered-a259c2b50d78",
-      "name": "Lumo Basic",
-      "amount": 9.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {
-        "images": true,
-        "refundDays": 30
-      },
-      "source": "https://proton.me/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Lumo Basic $9.99 /month"
-        },
-        {
-          "field": "capability.images",
-          "quote": "ee, and: More usage More image generation More skills, projects, and schedul"
-        },
-        {
-          "field": "capability.refundDays",
-          "quote": "30-day money-back"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "d0fb3f4044e82da39a0ff3ad",
-      "service": "discovered-a259c2b50d78",
-      "name": "Lumo Plus",
-      "amount": 19.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {
-        "images": true,
-        "refundDays": 30
-      },
-      "source": "https://proton.me/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Lumo Plus $19.99 /month"
-        },
-        {
-          "field": "capability.images",
-          "quote": " 2x Basic usage Extended image generation Maximum skills and projects Billed"
-        },
-        {
-          "field": "capability.refundDays",
-          "quote": "30-day money-back"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "5d784577db6c6b5cff053d26",
-      "service": "discovered-a259c2b50d78",
-      "name": "Lumo Ultra",
-      "amount": 39.99,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "official_display",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {
-        "images": true,
-        "refundDays": 30
-      },
-      "source": "https://proton.me/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "Lumo Ultra $39.99 /month"
-        },
-        {
-          "field": "capability.images",
-          "quote": "d: 5x Plus usage Maximum image generation API access with $50 a month credit"
-        },
-        {
-          "field": "capability.refundDays",
-          "quote": "30-day money-back"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "81369f9e2af89258d7e6fb9f",
-      "service": "discovered-938437db20b6",
-      "name": "Premium",
-      "amount": 29.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": null,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "ai_unspecified",
-      "capabilities": {},
-      "source": "https://about.gitlab.com/pricing/",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "candidate",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"availability\":\"https://schema.org/InStock\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"29.00\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"unitText\":\"per user per month\"},\"url\":\"https://about.gitla"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": false,
-        "region": false
-      }
-    },
-    {
-      "id": "8382537fdcf77fa1d967f954",
-      "service": "discovered-5cb2fa9200ff",
-      "name": "Starter",
-      "amount": 1495.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {},
-      "source": "https://designpal.io/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Starter\",\"price\":\"1495\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"1495\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"},\"description\":\"One active request at a tim"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "b3d160766a4a86ce94fa4401",
-      "service": "discovered-5cb2fa9200ff",
-      "name": "Growth",
-      "amount": 2495.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {},
-      "source": "https://designpal.io/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Growth\",\"price\":\"2495\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"2495\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"},\"description\":\"Two active requests at a tim"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
-        "region": false
-      }
-    },
-    {
-      "id": "be7114a5a3ca86aa8a0d04a4",
-      "service": "discovered-5cb2fa9200ff",
-      "name": "Scale",
-      "amount": 3495.0,
-      "currency": "USD",
-      "interval": "monthly",
-      "region": "unspecified",
-      "taxBasis": "unknown",
-      "commitmentMonths": 1,
-      "introductory": false,
-      "eligibility": "general",
-      "purpose": "other",
-      "capabilities": {},
-      "source": "https://designpal.io/pricing",
-      "verifiedAt": "2026-12-16T07:33:38Z",
-      "status": "verified",
-      "evidence": [
-        {
-          "field": "structured_offer",
-          "quote": "{\"@type\":\"Offer\",\"name\":\"Scale\",\"price\":\"3495\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"3495\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"},\"description\":\"Three active requests at a ti"
-        }
-      ],
-      "purposes": [],
-      "verification": {
-        "price": true,
-        "billingTerms": true,
         "region": false
       }
     },
@@ -9593,6 +7747,1752 @@
         "billingTerms": true,
         "region": false
       }
+    },
+    {
+      "id": "403f58f139c785e15a37363b",
+      "service": "discovered-47abea84f21d",
+      "name": "대사 (monthly)",
+      "amount": 0.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "music_creation",
+      "capabilities": {},
+      "source": "https://mubert.com/ko/render/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"대사 (monthly)\",\"description\":\"Non-commercial\",\"price\":\"0.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecificatio"
+        }
+      ],
+      "purposes": [
+        "music_creation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "deaeb09202bb88af37eee0b8",
+      "service": "discovered-47abea84f21d",
+      "name": "Creator (monthly)",
+      "amount": 14.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "music_creation",
+      "capabilities": {},
+      "source": "https://mubert.com/ko/render/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Creator (monthly)\",\"description\":\"Non-commercial\",\"price\":\"14.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecif"
+        }
+      ],
+      "purposes": [
+        "music_creation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "12e8f997ddf1e39808c8a4b0",
+      "service": "discovered-47abea84f21d",
+      "name": "Creator (yearly)",
+      "amount": 140.0,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "music_creation",
+      "capabilities": {},
+      "source": "https://mubert.com/ko/render/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Creator (yearly)\",\"description\":\"Non-commercial\",\"price\":\"140.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecif"
+        }
+      ],
+      "purposes": [
+        "music_creation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "39a42f0a502c8d0ae8c8ada6",
+      "service": "discovered-47abea84f21d",
+      "name": "찬성 (monthly)",
+      "amount": 39.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "music_creation",
+      "capabilities": {},
+      "source": "https://mubert.com/ko/render/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"찬성 (monthly)\",\"description\":\"Monetized content & ads\",\"price\":\"39.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSp"
+        }
+      ],
+      "purposes": [
+        "music_creation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "63582fdf63e9478dd8bc4423",
+      "service": "discovered-47abea84f21d",
+      "name": "찬성 (yearly)",
+      "amount": 390.0,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "music_creation",
+      "capabilities": {},
+      "source": "https://mubert.com/ko/render/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"찬성 (yearly)\",\"description\":\"Monetized content & ads\",\"price\":\"390.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSp"
+        }
+      ],
+      "purposes": [
+        "music_creation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "d3bde30f568beb71850979e3",
+      "service": "discovered-47abea84f21d",
+      "name": "Ultra (monthly)",
+      "amount": 89.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "music_creation",
+      "capabilities": {},
+      "source": "https://mubert.com/ko/render/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (monthly)\",\"description\":\"Clients, apps & games\",\"price\":\"89.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceS"
+        }
+      ],
+      "purposes": [
+        "music_creation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "411456746e803cce57266e17",
+      "service": "discovered-47abea84f21d",
+      "name": "Ultra (yearly)",
+      "amount": 750.0,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "music_creation",
+      "capabilities": {},
+      "source": "https://mubert.com/ko/render/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (yearly)\",\"description\":\"Clients, apps & games\",\"price\":\"750.00\",\"priceCurrency\":\"USD\",\"category\":\"subscription\",\"url\":\"https://mubert.com/ko/render/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceS"
+        }
+      ],
+      "purposes": [
+        "music_creation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "dc9ede25c7cfc04ac85ee0cb",
+      "service": "discovered-50d3a0fa6f29",
+      "name": "Pro (Monthly)",
+      "amount": 17.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://www.sourcely.net/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro (Monthly)\",\"price\":\"17\",\"priceCurrency\":\"USD\",\"description\":\"Unlimited sources, 10 deep searches/month, source summaries\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InS"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "73b2bca7245166e53339174b",
+      "service": "discovered-50d3a0fa6f29",
+      "name": "Ultra (Monthly)",
+      "amount": 37.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://www.sourcely.net/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (Monthly)\",\"price\":\"37\",\"priceCurrency\":\"USD\",\"description\":\"Smarter AI model, 30 deep searches/month, chat with sources\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/I"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "e1821b1ca0c8b8166395dedf",
+      "service": "discovered-50d3a0fa6f29",
+      "name": "Pro (Quarterly)",
+      "amount": 12.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://www.sourcely.net/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro (Quarterly)\",\"price\":\"12\",\"priceCurrency\":\"USD\",\"description\":\"Pro plan billed every 3 months ($12/month equivalent)\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InStock"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "3ac231dffd507d7f988ac4ca",
+      "service": "discovered-50d3a0fa6f29",
+      "name": "Ultra (Quarterly)",
+      "amount": 26.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://www.sourcely.net/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (Quarterly)\",\"price\":\"26\",\"priceCurrency\":\"USD\",\"description\":\"Ultra plan billed every 3 months ($26/month equivalent)\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InS"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "f88708c3ec5616185b500dbc",
+      "service": "discovered-50d3a0fa6f29",
+      "name": "Pro (Yearly)",
+      "amount": 9.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://www.sourcely.net/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro (Yearly)\",\"price\":\"9\",\"priceCurrency\":\"USD\",\"description\":\"Pro plan billed annually ($9/month equivalent)\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InStock\",\"priceSpe"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "5d4235d7d6b71ccbe182da94",
+      "service": "discovered-50d3a0fa6f29",
+      "name": "Ultra (Yearly)",
+      "amount": 19.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://www.sourcely.net/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra (Yearly)\",\"price\":\"19\",\"priceCurrency\":\"USD\",\"description\":\"Ultra plan billed annually ($19/month equivalent)\",\"url\":\"https://www.sourcely.net/pricing\",\"availability\":\"https://schema.org/InStock\",\"pr"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "fad10be363a7b0e8a9accba6",
+      "service": "discovered-4289eaf39dfa",
+      "name": "Pro",
+      "amount": 10.0,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "automation",
+      "capabilities": {},
+      "source": "https://www.taskade.com/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro\",\"price\":\"10\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"10\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"billingIncrement\":12,\"billingDuration\":\"P1Y\",\"referenceQu"
+        }
+      ],
+      "purposes": [
+        "automation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "7c05b222fd8e67acc661fb4b",
+      "service": "discovered-4289eaf39dfa",
+      "name": "Business",
+      "amount": 25.0,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "automation",
+      "capabilities": {},
+      "source": "https://www.taskade.com/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Business\",\"price\":\"25\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"25\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"billingIncrement\":12,\"billingDuration\":\"P1Y\",\"refere"
+        }
+      ],
+      "purposes": [
+        "automation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "e4bba3e25447f2cb8cb68e01",
+      "service": "discovered-4289eaf39dfa",
+      "name": "Max",
+      "amount": 100.0,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "automation",
+      "capabilities": {},
+      "source": "https://www.taskade.com/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Max\",\"price\":\"100\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"100\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"billingIncrement\":12,\"billingDuration\":\"P1Y\",\"reference"
+        }
+      ],
+      "purposes": [
+        "automation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "be10b337bf8af7e3a7714ad7",
+      "service": "discovered-4289eaf39dfa",
+      "name": "Enterprise",
+      "amount": 250.0,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "automation",
+      "capabilities": {},
+      "source": "https://www.taskade.com/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Enterprise\",\"price\":\"250\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"250\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"billingIncrement\":12,\"billingDuration\":\"P1Y\",\"re"
+        }
+      ],
+      "purposes": [
+        "automation"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "8b2fa4610c2764ce39ffa0fb",
+      "service": "discovered-1cf54549cc79",
+      "name": "Starter",
+      "amount": 29.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://sitespeak.ai/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Starter\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"unitText\":\"MONTH\"}}"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "e3eab64fe81dfa00bdf8301f",
+      "service": "discovered-1cf54549cc79",
+      "name": "Pro",
+      "amount": 79.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://sitespeak.ai/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro\",\"price\":\"79\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"79\",\"priceCurrency\":\"USD\",\"unitText\":\"MONTH\"}}"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "a8afc9caaa09942635087c88",
+      "service": "discovered-1cf54549cc79",
+      "name": "Growth",
+      "amount": 249.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://sitespeak.ai/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Growth\",\"price\":\"249\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"249\",\"priceCurrency\":\"USD\",\"unitText\":\"MONTH\"}}"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "39529ef215d5d4fe34df8320",
+      "service": "discovered-1cf54549cc79",
+      "name": "Business",
+      "amount": 499.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://sitespeak.ai/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Business\",\"price\":\"499\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"499\",\"priceCurrency\":\"USD\",\"unitText\":\"MONTH\"}}"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "80ab7cff486cf0ddac880d24",
+      "service": "discovered-f22df8286ea6",
+      "name": "Twig",
+      "amount": 49.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://www.twig.so/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"price\":\"49\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"49\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"referenceQuantity\":{\"@type\":\"QuantitativeValue\",\"value\":1,\"unitCode\":\""
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "64df763578d6a780fd585190",
+      "service": "discovered-47d79128640f",
+      "name": "Solo",
+      "amount": 15.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "productivity",
+      "capabilities": {
+        "android": true,
+        "ios": true
+      },
+      "source": "https://ninjapipe.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Solo\",\"description\":\"Perfect for solopreneurs or if you are just starting out.\",\"price\":15,\"priceCurrency\":\"USD\",\"url\":\"https://ninjapipe.com/pricing\",\"availability\":\"https://schema.org/InStock\",\"priceSpec"
+        },
+        {
+          "field": "capability.android",
+          "quote": "s (10x) Mobile Apps (iOS/Android) Customize Branding Booking Pages "
+        },
+        {
+          "field": "capability.ios",
+          "quote": "flows (10x) Mobile Apps (iOS/Android) Customize Branding Bookin"
+        }
+      ],
+      "purposes": [
+        "productivity"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "69bd945b192c81e74210a025",
+      "service": "discovered-47d79128640f",
+      "name": "Growth+",
+      "amount": 63.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "productivity",
+      "capabilities": {
+        "android": true,
+        "ios": true
+      },
+      "source": "https://ninjapipe.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Growth+\",\"description\":\"Businesses that are actively scaling and growing every single day.\",\"price\":63,\"priceCurrency\":\"USD\",\"url\":\"https://ninjapipe.com/pricing\",\"availability\":\"https://schema.org/InStock"
+        },
+        {
+          "field": "capability.android",
+          "quote": "s (50x) Mobile Apps (iOS/Android) Customize Branding Unlimited Book"
+        },
+        {
+          "field": "capability.ios",
+          "quote": "flows (50x) Mobile Apps (iOS/Android) Customize Branding Unlimi"
+        }
+      ],
+      "purposes": [
+        "productivity"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "52bec57d8ce2daacc33ff232",
+      "service": "discovered-47d79128640f",
+      "name": "Business+",
+      "amount": 159.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "productivity",
+      "capabilities": {
+        "android": true,
+        "ios": true
+      },
+      "source": "https://ninjapipe.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Business+\",\"description\":\"Business that require limitless usage aiming for the stars.\",\"price\":159,\"priceCurrency\":\"USD\",\"url\":\"https://ninjapipe.com/pricing\",\"availability\":\"https://schema.org/InStock\",\"p"
+        },
+        {
+          "field": "capability.android",
+          "quote": " (200x) Mobile Apps (iOS/Android) Customize Branding Unlimited Book"
+        },
+        {
+          "field": "capability.ios",
+          "quote": "lows (200x) Mobile Apps (iOS/Android) Customize Branding Unlimi"
+        }
+      ],
+      "purposes": [
+        "productivity"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "c9cf34a9c8ee4f48b3033ecc",
+      "service": "discovered-1a10c01b61b0",
+      "name": "Standard — Monthly",
+      "amount": 29.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "image",
+      "capabilities": {},
+      "source": "https://www.lorka.ai/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Standard — Monthly\",\"url\":\"https://www.lorka.ai/pricing\",\"price\":\"29.99\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"29.99\",\"priceCurrency\":\"USD\",\"billingDuration\""
+        }
+      ],
+      "purposes": [
+        "image"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "d1cf8e55cab7d7f408d77835",
+      "service": "discovered-1a10c01b61b0",
+      "name": "Standard — Annual",
+      "amount": 119.99,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "image",
+      "capabilities": {},
+      "source": "https://www.lorka.ai/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Standard — Annual\",\"url\":\"https://www.lorka.ai/pricing\",\"price\":\"119.99\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"119.99\",\"priceCurrency\":\"USD\",\"billingDuration"
+        }
+      ],
+      "purposes": [
+        "image"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "fe67ae64a86730313ff0b57e",
+      "service": "discovered-1a10c01b61b0",
+      "name": "Max — Monthly",
+      "amount": 39.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "image",
+      "capabilities": {},
+      "source": "https://www.lorka.ai/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Max — Monthly\",\"url\":\"https://www.lorka.ai/pricing\",\"price\":\"39.99\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"39.99\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M"
+        }
+      ],
+      "purposes": [
+        "image"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "7f697113925c3cb0b7189432",
+      "service": "discovered-1a10c01b61b0",
+      "name": "Max — Annual",
+      "amount": 249.99,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "image",
+      "capabilities": {},
+      "source": "https://www.lorka.ai/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Max — Annual\",\"url\":\"https://www.lorka.ai/pricing\",\"price\":\"249.99\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"249.99\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1"
+        }
+      ],
+      "purposes": [
+        "image"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "d159ce90f1ac4efa93256807",
+      "service": "discovered-6d8714cc35ed",
+      "name": "Pro Plan",
+      "amount": 20.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://krater.ai/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro Plan\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"20\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\",\"u"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "c407eee759513934e9202b0b",
+      "service": "discovered-6d8714cc35ed",
+      "name": "Ultra Plan",
+      "amount": 49.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://krater.ai/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Ultra Plan\",\"price\":\"49\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"49\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\","
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "f1f1de79123d43d358de038b",
+      "service": "discovered-6d8714cc35ed",
+      "name": "Max Plan",
+      "amount": 119.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://krater.ai/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Max Plan\",\"price\":\"119\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"119\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\","
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "4c838dfc784ca6d06d2834e5",
+      "service": "discovered-b3a03f5db859",
+      "name": "daily.dev Plus, monthly",
+      "amount": 9.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {},
+      "source": "https://daily.dev/pricing/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"daily.dev Plus, monthly\",\"price\":\"9.99\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"url\":\"https://daily.dev/plus\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"9.99"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "26875d30dec89d55f0a59519",
+      "service": "discovered-b3a03f5db859",
+      "name": "daily.dev Plus, annual",
+      "amount": 89.99,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {},
+      "source": "https://daily.dev/pricing/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"daily.dev Plus, annual\",\"price\":\"89.99\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"url\":\"https://daily.dev/plus\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"89.9"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "b7ccad4ae98481af49360e91",
+      "service": "discovered-b3a03f5db859",
+      "name": "And if you want to go further, there is Plus.",
+      "amount": 9.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {},
+      "source": "https://daily.dev/pricing/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "And if you want to go further, there is Plus. $9.99 / month"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "776096e3494858955016d19c",
+      "service": "discovered-b3a03f5db859",
+      "name": "And if you want to go further, there is Plus.",
+      "amount": 89.99,
+      "currency": "USD",
+      "interval": "yearly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": 12,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {},
+      "source": "https://daily.dev/pricing/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "And if you want to go further, there is Plus. $89.99 / year"
+        },
+        {
+          "field": "billing",
+          "quote": "$89.99 / year"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "ab28537f6163349beadb7282",
+      "service": "discovered-d0dcc92b4ad6",
+      "name": "Pro Plan",
+      "amount": 4.9,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://www.readless.app/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Pro Plan\",\"price\":\"4.90\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"url\":\"https://www.readless.app/pricing\",\"description\":\"Pro includes newsletter and accessible Substack/RSS summar"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "8c52550e8514cbe2b89e1ee5",
+      "service": "discovered-d0dcc92b4ad6",
+      "name": "Max Plan",
+      "amount": 9.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://www.readless.app/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Max Plan\",\"price\":\"9.00\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"url\":\"https://www.readless.app/pricing\",\"description\":\"Max adds up to 8 schedules, the optional Synthesis themati"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "0f1b4292f84c54483408bf5c",
+      "service": "discovered-db33973c53e3",
+      "name": "Basic plan",
+      "amount": 5.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "speech",
+      "capabilities": {},
+      "source": "https://lyrewave.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Basic plan\",\"price\":\"5\",\"priceCurrency\":\"USD\",\"url\":\"https://lyrewave.com/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"5\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"}}"
+        }
+      ],
+      "purposes": [
+        "speech"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "d46b5d496c9337bff8f523c0",
+      "service": "discovered-db33973c53e3",
+      "name": "Lite plan",
+      "amount": 9.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "speech",
+      "capabilities": {},
+      "source": "https://lyrewave.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Lite plan\",\"price\":\"9\",\"priceCurrency\":\"USD\",\"url\":\"https://lyrewave.com/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"9\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"}}"
+        }
+      ],
+      "purposes": [
+        "speech"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "f85ff642a518e91b4895ecc3",
+      "service": "discovered-db33973c53e3",
+      "name": "Plus plan",
+      "amount": 29.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "speech",
+      "capabilities": {},
+      "source": "https://lyrewave.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Plus plan\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://lyrewave.com/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"}}"
+        }
+      ],
+      "purposes": [
+        "speech"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "90a7a0af64aa89a06f161c8b",
+      "service": "discovered-db33973c53e3",
+      "name": "Studio plan",
+      "amount": 99.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "speech",
+      "capabilities": {},
+      "source": "https://lyrewave.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Studio plan\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://lyrewave.com/pricing\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"}}"
+        }
+      ],
+      "purposes": [
+        "speech"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "15fc733876a141a06b194ffd",
+      "service": "discovered-db33973c53e3",
+      "name": "Basic",
+      "amount": 5.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "speech",
+      "capabilities": {},
+      "source": "https://lyrewave.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Basic $ 5 / month"
+        }
+      ],
+      "purposes": [
+        "speech"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "0b0352a0633a7c80072faeee",
+      "service": "discovered-db33973c53e3",
+      "name": "Lite",
+      "amount": 9.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "speech",
+      "capabilities": {},
+      "source": "https://lyrewave.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Lite $ 9 / month"
+        }
+      ],
+      "purposes": [
+        "speech"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "4233ffd040e94ff3da177a15",
+      "service": "discovered-db33973c53e3",
+      "name": "Plus",
+      "amount": 29.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "speech",
+      "capabilities": {},
+      "source": "https://lyrewave.com/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Plus $ 29 / month"
+        }
+      ],
+      "purposes": [
+        "speech"
+      ],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "428e73a796db2f9f32d1838f",
+      "service": "discovered-a259c2b50d78",
+      "name": "Drive Plus",
+      "amount": 3.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {},
+      "source": "https://proton.me/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Drive Plus $3.99 /month"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "6ce5cc40d46bf0492d68b2e3",
+      "service": "discovered-a259c2b50d78",
+      "name": "Unlimited",
+      "amount": 9.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {
+        "storageGB": 500.0
+      },
+      "source": "https://proton.me/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Unlimited $9.99 /month"
+        },
+        {
+          "field": "capability.storageGB",
+          "quote": "500 GB storage"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "a56f1fd5fca6752d770fe44c",
+      "service": "discovered-a259c2b50d78",
+      "name": "Lumo Basic",
+      "amount": 9.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {
+        "images": true,
+        "refundDays": 30
+      },
+      "source": "https://proton.me/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Lumo Basic $9.99 /month"
+        },
+        {
+          "field": "capability.images",
+          "quote": "ee, and: More usage More image generation More skills, projects, and schedul"
+        },
+        {
+          "field": "capability.refundDays",
+          "quote": "30-day money-back"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "d0fb3f4044e82da39a0ff3ad",
+      "service": "discovered-a259c2b50d78",
+      "name": "Lumo Plus",
+      "amount": 19.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {
+        "images": true,
+        "refundDays": 30
+      },
+      "source": "https://proton.me/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Lumo Plus $19.99 /month"
+        },
+        {
+          "field": "capability.images",
+          "quote": " 2x Basic usage Extended image generation Maximum skills and projects Billed"
+        },
+        {
+          "field": "capability.refundDays",
+          "quote": "30-day money-back"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "5d784577db6c6b5cff053d26",
+      "service": "discovered-a259c2b50d78",
+      "name": "Lumo Ultra",
+      "amount": 39.99,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "official_display",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {
+        "images": true,
+        "refundDays": 30
+      },
+      "source": "https://proton.me/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Lumo Ultra $39.99 /month"
+        },
+        {
+          "field": "capability.images",
+          "quote": "d: 5x Plus usage Maximum image generation API access with $50 a month credit"
+        },
+        {
+          "field": "capability.refundDays",
+          "quote": "30-day money-back"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "81369f9e2af89258d7e6fb9f",
+      "service": "discovered-938437db20b6",
+      "name": "Premium",
+      "amount": 29.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": null,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "ai_unspecified",
+      "capabilities": {},
+      "source": "https://about.gitlab.com/pricing/",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "candidate",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"availability\":\"https://schema.org/InStock\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"29.00\",\"priceCurrency\":\"USD\",\"unitCode\":\"MON\",\"unitText\":\"per user per month\"},\"url\":\"https://about.gitla"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": false,
+        "region": false
+      }
+    },
+    {
+      "id": "8382537fdcf77fa1d967f954",
+      "service": "discovered-5cb2fa9200ff",
+      "name": "Starter",
+      "amount": 1495.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {},
+      "source": "https://designpal.io/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Starter\",\"price\":\"1495\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"1495\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"},\"description\":\"One active request at a tim"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "b3d160766a4a86ce94fa4401",
+      "service": "discovered-5cb2fa9200ff",
+      "name": "Growth",
+      "amount": 2495.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {},
+      "source": "https://designpal.io/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Growth\",\"price\":\"2495\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"2495\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"},\"description\":\"Two active requests at a tim"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
+    },
+    {
+      "id": "be7114a5a3ca86aa8a0d04a4",
+      "service": "discovered-5cb2fa9200ff",
+      "name": "Scale",
+      "amount": 3495.0,
+      "currency": "USD",
+      "interval": "monthly",
+      "region": "unspecified",
+      "taxBasis": "unknown",
+      "commitmentMonths": 1,
+      "introductory": false,
+      "eligibility": "general",
+      "purpose": "other",
+      "capabilities": {},
+      "source": "https://designpal.io/pricing",
+      "verifiedAt": "2026-12-17T13:19:38Z",
+      "status": "verified",
+      "evidence": [
+        {
+          "field": "structured_offer",
+          "quote": "{\"@type\":\"Offer\",\"name\":\"Scale\",\"price\":\"3495\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"3495\",\"priceCurrency\":\"USD\",\"billingDuration\":\"P1M\"},\"description\":\"Three active requests at a ti"
+        }
+      ],
+      "purposes": [],
+      "verification": {
+        "price": true,
+        "billingTerms": true,
+        "region": false
+      }
     }
   ],
   "tasteSuggestions": [],
@@ -9600,186 +9500,186 @@
     "pipelineVersion": 5,
     "benefitChanges": {
       "new": 0,
-      "changed": 1,
-      "reconfirmed": 3
+      "changed": 0,
+      "reconfirmed": 4
     },
     "retrieval": {
       "outcomes": {
-        "captcha": 5,
-        "cross_site_redirect": 85,
-        "deferred_captcha": 5,
-        "deferred_cross_site_redirect": 6,
-        "deferred_http_403": 23,
-        "deferred_http_404": 4,
+        "captcha": 4,
+        "cross_site_redirect": 83,
+        "deferred_captcha": 4,
+        "deferred_cross_site_redirect": 4,
+        "deferred_http_403": 20,
+        "deferred_http_404": 3,
         "deferred_render_budget_exhausted": 8,
-        "deferred_render_http_403": 4,
-        "gzip": 9,
+        "deferred_render_http_403": 3,
+        "gzip": 8,
         "http_302": 2,
         "http_402": 2,
-        "http_403": 72,
+        "http_403": 56,
         "http_404": 40,
-        "http_429": 5,
-        "http_500": 12,
+        "http_429": 6,
+        "http_500": 9,
         "non_public_url": 1,
-        "ok": 559,
-        "render_budget_exhausted": 66,
+        "ok": 463,
+        "render_budget_exhausted": 58,
         "render_http_403": 4,
         "timeout": 6,
         "tls_error": 4,
-        "unexpected_content_type": 12
+        "unexpected_content_type": 11
       },
-      "cacheHitsThisRun": 8,
+      "cacheHitsThisRun": 19,
       "renderAttemptsThisRun": 10,
       "recentFailures": [
         {
-          "url": "https://www.tving.com/live/C05441",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T18:09:41Z"
+          "url": "https://nordvpn.com/pricing/",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-18T13:21:43Z"
         },
         {
-          "url": "https://www.tving.com/live/C52381",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T18:09:41Z"
+          "url": "https://www.adobe.com/kr/offer-terms/cc-full-special-offer-intro.html",
+          "reason": "render_http_403",
+          "nextCheckAt": "2026-12-18T01:21:43Z"
         },
         {
-          "url": "https://www.glbgpt.com/hub/kr/%EC%B1%97gpt-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EB%AC%B4%EB%A3%8C-%EC%B2%B4%ED%97%98/",
-          "reason": "timeout",
-          "nextCheckAt": "2026-12-17T07:09:41Z"
+          "url": "https://www.spotify.com/signup",
+          "reason": "captcha",
+          "nextCheckAt": "2026-12-18T13:21:43Z"
         },
         {
-          "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=55797472586&cat_id=50002589&query=ChatGPT+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxr5rez5&h=199b1f2f2fc17c8807124ebb09306f3005b35a7b&frm=NVSCPRO",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T07:09:41Z"
+          "url": "https://www.lguplus.com/pogg/evet",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-18T13:21:43Z"
         },
         {
-          "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=62449611371&cat_id=50015681&query=ChatGPT+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxr5rez5&h=4fe920384b8d27dadcdd9a9786c8ca110f2e496b&frm=NVSCPRO",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T07:09:41Z"
-        },
-        {
-          "url": "https://app.slack.com/client/*/*",
+          "url": "https://www.tving.com/event",
           "reason": "http_404",
-          "nextCheckAt": "2026-12-17T08:09:41Z"
+          "nextCheckAt": "2026-12-18T01:21:43Z"
         },
         {
-          "url": "https://page.kakao.com/open/webview/event/?hash_uid=efe7568c894661b5162233d88a047ec2",
+          "url": "https://www.canva.com/pricing/",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-18T13:21:43Z"
+        },
+        {
+          "url": "https://www.tving.com/live/C00551",
+          "reason": "cross_site_redirect",
+          "nextCheckAt": "2026-12-18T01:21:43Z"
+        },
+        {
+          "url": "https://www.tving.com/live/C01581",
+          "reason": "cross_site_redirect",
+          "nextCheckAt": "2026-12-17T21:21:43Z"
+        },
+        {
+          "url": "https://www.tving.com/live/C01582",
+          "reason": "cross_site_redirect",
+          "nextCheckAt": "2026-12-18T01:21:43Z"
+        },
+        {
+          "url": "https://1password.com/pricing",
           "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-17T10:09:41Z"
+          "nextCheckAt": "2026-12-17T14:21:43Z"
         },
         {
-          "url": "https://page.kakao.com/open/webview/event/?hash_uid=118d85c2d7e33cfb0f2dcc4ced8c0e99",
+          "url": "https://bitwarden.com/pricing-all/",
           "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-17T18:09:41Z"
+          "nextCheckAt": "2026-12-17T14:21:43Z"
         },
         {
-          "url": "https://www.spotify.com/kr-ko/purchase/offer/default-duo-master?country=KR&ref=spotifycom_premium_plans",
+          "url": "https://www.backblaze.com/cloud-storage/pricing",
+          "reason": "captcha",
+          "nextCheckAt": "2026-12-18T13:21:43Z"
+        },
+        {
+          "url": "https://runwayml.com/pricing",
           "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T18:09:41Z"
+          "nextCheckAt": "2026-12-18T01:21:43Z"
         },
         {
-          "url": "https://www.deezer.com/offers_sitemap/free.xml",
-          "reason": "unexpected_content_type",
-          "nextCheckAt": "2026-12-17T18:09:41Z"
+          "url": "https://www.forbes.com/advisor/business/software/best-free-ecommerce-website-builder/",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-18T13:21:43Z"
         },
         {
-          "url": "https://webtoon.kakao.com/event?event_id=9737495731",
-          "reason": "http_500",
-          "nextCheckAt": "2026-12-17T18:09:41Z"
+          "url": "https://event.sessions.us/kwhero/mastering-keyword-research-&-content-creation-with-kwhero-ai",
+          "reason": "non_public_url",
+          "nextCheckAt": "2026-12-18T01:21:43Z"
         },
         {
-          "url": "https://page.kakao.com/open/webview/event/?hash_uid=5de0c44b91486884affb476426d44f5e",
+          "url": "https://help.hubhopper.com/hc/en-us/articles/360001723116-How-to-Migrate-Your-Podcast-to-Hubhopper-",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-18T13:21:43Z"
+        },
+        {
+          "url": "https://www.canva.com/",
+          "reason": "http_403",
+          "nextCheckAt": "2026-12-18T13:21:43Z"
+        },
+        {
+          "url": "https://www.duolingo.com/super",
           "reason": "render_budget_exhausted",
-          "nextCheckAt": "2026-12-17T18:09:41Z"
+          "nextCheckAt": "2026-12-17T14:21:43Z"
         },
         {
-          "url": "https://www.museum.go.kr/MUSEUM/contents/M0202030000.do?menuId=past&exhiSpThemId=3672087&schM=view&listType=list",
-          "reason": "tls_error",
-          "nextCheckAt": "2026-12-17T07:09:41Z"
+          "url": "https://www.duolingo.com/",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-18T01:21:43Z"
         },
         {
-          "url": "https://www.tving.com/live/C52470",
+          "url": "https://webtoon.kakao.com/",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-17T14:21:43Z"
+        },
+        {
+          "url": "https://drive.kakao.com/",
           "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T12:16:56Z"
+          "nextCheckAt": "2026-12-18T01:21:43Z"
         },
         {
-          "url": "https://www.tving.com/live/C01583",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T12:16:56Z"
-        },
-        {
-          "url": "https://tidal.com/",
+          "url": "https://www.midjourney.com/",
           "reason": "http_403",
-          "nextCheckAt": "2026-12-18T00:16:56Z"
+          "nextCheckAt": "2026-12-18T13:21:43Z"
         },
         {
-          "url": "https://quasarzone.com/bbs/qb_saleinfo",
+          "url": "https://www.kakaocorp.com/",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-18T01:21:43Z"
+        },
+        {
+          "url": "https://nordvpn.com/",
           "reason": "http_403",
-          "nextCheckAt": "2026-12-18T00:16:56Z"
+          "nextCheckAt": "2026-12-18T13:21:43Z"
         },
         {
-          "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=61775241823&cat_id=50007351&query=YouTube+Music+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxqq3pdz&h=d0b53688c98c127a8e9a04f4e336bd81456e1657&frm=NVSCPRO",
+          "url": "https://www.notion.com/",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-18T01:21:43Z"
+        },
+        {
+          "url": "https://page.kakao.com/open/webview/event/?hash_uid=865b67a38f30190a6b14edc48b81570f",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-18T01:21:43Z"
+        },
+        {
+          "url": "https://page.kakao.com/landing/event/0/",
+          "reason": "render_budget_exhausted",
+          "nextCheckAt": "2026-12-18T01:21:43Z"
+        },
+        {
+          "url": "https://www.spotify.com/kr-ko/purchase/offer/2026-q4-tentpole-global-campaign-intro?country=KR&ref=spotifycom_premium_hero",
           "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T01:16:56Z"
+          "nextCheckAt": "2026-12-18T01:21:43Z"
         },
         {
-          "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=86182866784&cat_id=50007351&query=YouTube+Music+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxqq3pdz&h=b4837e8d8284f23ca9ce629c475725b67fe98962&frm=NVSCPRO",
+          "url": "https://www.spotify.com/kr-ko/purchase/offer/2026-q4-tentpole-global-campaign-intro?country=KR&ref=spotifycom_premium_plans",
           "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T01:16:56Z"
+          "nextCheckAt": "2026-12-18T01:21:43Z"
         },
         {
-          "url": "https://www.trustradius.com/",
-          "reason": "http_403",
-          "nextCheckAt": "2026-12-18T00:16:56Z"
-        },
-        {
-          "url": "https://www.trustradius.com/products/locker-password-manager/pricing",
-          "reason": "http_403",
-          "nextCheckAt": "2026-12-18T00:16:56Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TlRhLWlhb0F5OUdkZFFiclUzNlNIY2UzLTZmNUtaM1FodURGcDVDTGZHUHJINXJ0U3N0X1VISWsydjhteElVWlNfeUNBQmZnbGdCeTZB?oc=5",
-          "reason": "http_429",
-          "nextCheckAt": "2026-12-17T01:16:56Z"
-        },
-        {
-          "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=62732829698&cat_id=50000235&query=Apple+Music+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxqt5y40&h=eae053cf9b22582b48e19219dc9bd0ed602890aa&frm=NVSCPRO",
+          "url": "https://www.spotify.com/kr-ko/purchase/offer/default-intro-discounted?country=KR&ref=spotifycom_premium_plans",
           "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T01:16:56Z"
-        },
-        {
-          "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=62150544407&cat_id=50000234&query=Apple+Music+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxqt5y40&h=bf8b65c7ec9638fcbe72a4b248eb23bbb084838e&frm=NVSCPRO",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T01:16:56Z"
-        },
-        {
-          "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=55797472586&cat_id=50002589&query=Deezer+%EA%B5%AC%EB%8F%85+%ED%95%A0%EC%9D%B8+%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98+%EA%B0%80%EA%B2%A9+2026+12&t=mxqt61ao&h=e54df729449704719701dc09d5efcf96de7f03a7&frm=NVSCPRO",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T01:16:56Z"
-        },
-        {
-          "url": "https://appleid.apple.com/es",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T01:16:56Z"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1haVEwakVOZ09jaG9yT0ctTjNpMzdDak1PbGNXN0lIUWNVUWV3bXRrYzc4cWtsUjBPZ040aXZsS0RYWmhjRWJTQmk3Nkg5RUV2ZVhtREowR0NRYzV5VHdWLTgzV2hPR1BTR1dVN1p3?oc=5",
-          "reason": "http_429",
-          "nextCheckAt": "2026-12-17T01:16:56Z"
-        },
-        {
-          "url": "https://namu.wiki/w/Wavve",
-          "reason": "http_403",
-          "nextCheckAt": "2026-12-18T00:16:56Z"
-        },
-        {
-          "url": "https://www.zoom.com/en/products/virtual-meetings/",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T12:16:56Z"
-        },
-        {
-          "url": "https://emoticon.kakao.com/",
-          "reason": "cross_site_redirect",
-          "nextCheckAt": "2026-12-17T12:16:56Z"
+          "nextCheckAt": "2026-12-18T01:21:43Z"
         }
       ]
     },
@@ -9791,7 +9691,7 @@
       {
         "name": "AppSumo",
         "status": "ok",
-        "attempts": 3
+        "attempts": 2
       },
       {
         "name": "Bing",
@@ -9801,12 +9701,12 @@
       {
         "name": "Bing",
         "status": "no_relevant_results",
-        "attempts": 6
+        "attempts": 5
       },
       {
         "name": "Bing",
         "status": "ok",
-        "attempts": 13
+        "attempts": 8
       },
       {
         "name": "Bing",
@@ -9816,12 +9716,12 @@
       {
         "name": "Bing RSS",
         "status": "no_relevant_results",
-        "attempts": 8
+        "attempts": 7
       },
       {
         "name": "Bing RSS",
         "status": "ok",
-        "attempts": 10
+        "attempts": 8
       },
       {
         "name": "DealMirror",
@@ -9831,12 +9731,12 @@
       {
         "name": "Dealify",
         "status": "ok",
-        "attempts": 3
+        "attempts": 2
       },
       {
         "name": "Google",
         "status": "deferred",
-        "attempts": 33
+        "attempts": 27
       },
       {
         "name": "Google",
@@ -9845,23 +9745,13 @@
       },
       {
         "name": "Google News",
-        "status": "deferred",
-        "attempts": 2
-      },
-      {
-        "name": "Google News",
         "status": "ok",
-        "attempts": 9
-      },
-      {
-        "name": "Google News",
-        "status": "unavailable",
-        "attempts": 1
+        "attempts": 10
       },
       {
         "name": "Naver",
         "status": "ok",
-        "attempts": 36
+        "attempts": 30
       },
       {
         "name": "Official links: apple-music",
@@ -9874,6 +9764,11 @@
         "attempts": 1
       },
       {
+        "name": "Official links: claude",
+        "status": "ok",
+        "attempts": 1
+      },
+      {
         "name": "Official links: deezer",
         "status": "ok",
         "attempts": 1
@@ -9881,16 +9776,6 @@
       {
         "name": "Official links: duolingo",
         "status": "no_relevant_results",
-        "attempts": 1
-      },
-      {
-        "name": "Official links: evernote",
-        "status": "ok",
-        "attempts": 1
-      },
-      {
-        "name": "Official links: figma",
-        "status": "ok",
         "attempts": 1
       },
       {
@@ -9909,11 +9794,6 @@
         "attempts": 1
       },
       {
-        "name": "Official links: kakao-emoticon",
-        "status": "unavailable",
-        "attempts": 1
-      },
-      {
         "name": "Official links: kakao-page",
         "status": "no_relevant_results",
         "attempts": 1
@@ -9924,12 +9804,12 @@
         "attempts": 1
       },
       {
-        "name": "Official links: onedrive",
+        "name": "Official links: krea",
         "status": "ok",
         "attempts": 1
       },
       {
-        "name": "Official links: slack",
+        "name": "Official links: lovable",
         "status": "ok",
         "attempts": 1
       },
@@ -9949,14 +9829,9 @@
         "attempts": 1
       },
       {
-        "name": "Official links: zoom",
-        "status": "unavailable",
-        "attempts": 1
-      },
-      {
         "name": "Public tool directory",
         "status": "ok",
-        "attempts": 6
+        "attempts": 5
       },
       {
         "name": "Sitemap: apple-music",
@@ -9966,6 +9841,11 @@
       {
         "name": "Sitemap: chatgpt",
         "status": "no_relevant_results",
+        "attempts": 1
+      },
+      {
+        "name": "Sitemap: claude",
+        "status": "ok",
         "attempts": 1
       },
       {
@@ -9979,16 +9859,6 @@
         "attempts": 1
       },
       {
-        "name": "Sitemap: evernote",
-        "status": "no_relevant_results",
-        "attempts": 1
-      },
-      {
-        "name": "Sitemap: figma",
-        "status": "no_relevant_results",
-        "attempts": 1
-      },
-      {
         "name": "Sitemap: grok",
         "status": "ok",
         "attempts": 1
@@ -9999,12 +9869,12 @@
         "attempts": 1
       },
       {
-        "name": "Sitemap: onedrive",
-        "status": "unavailable",
+        "name": "Sitemap: krea",
+        "status": "ok",
         "attempts": 1
       },
       {
-        "name": "Sitemap: slack",
+        "name": "Sitemap: lovable",
         "status": "no_relevant_results",
         "attempts": 1
       },
@@ -10016,12 +9886,12 @@
       {
         "name": "Slickdeals",
         "status": "ok",
-        "attempts": 4
+        "attempts": 3
       },
       {
         "name": "StackSocial",
         "status": "ok",
-        "attempts": 3
+        "attempts": 2
       },
       {
         "name": "Sumo 구독 할인",
@@ -10069,36 +9939,6 @@
         "name": "Sitemap: youtube-music",
         "status": "unavailable",
         "nextCheckAt": "2026-12-11T06:00:02Z"
-      },
-      {
-        "name": "Official links: lovable",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Sitemap: lovable",
-        "status": "no_relevant_results",
-        "nextCheckAt": "2026-12-11T13:52:03Z"
-      },
-      {
-        "name": "Official links: krea",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Sitemap: krea",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Official links: claude",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Sitemap: claude",
-        "status": "ok",
-        "nextCheckAt": null
       },
       {
         "name": "Official links: gemini",
@@ -10451,11 +10291,6 @@
         "nextCheckAt": "2026-12-17T18:02:45Z"
       },
       {
-        "name": "Bing",
-        "status": "unavailable",
-        "nextCheckAt": "2026-12-17T06:49:25Z"
-      },
-      {
         "name": "Official links: kakao",
         "status": "unavailable",
         "nextCheckAt": "2026-12-17T22:49:25Z"
@@ -10476,19 +10311,9 @@
         "nextCheckAt": "2026-12-17T22:49:25Z"
       },
       {
-        "name": "Dealify",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
         "name": "뽐뿌 해외뽐뿌",
         "status": "unavailable",
         "nextCheckAt": "2026-12-17T22:49:25Z"
-      },
-      {
-        "name": "Google",
-        "status": "no_relevant_results",
-        "nextCheckAt": "2026-12-17T06:15:17Z"
       },
       {
         "name": "Official links: apple-music",
@@ -10526,21 +10351,6 @@
         "nextCheckAt": null
       },
       {
-        "name": "Naver",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Bing RSS",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
-        "name": "Public tool directory",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
         "name": "Official links: duolingo",
         "status": "no_relevant_results",
         "nextCheckAt": "2026-12-17T12:07:51Z"
@@ -10571,11 +10381,6 @@
         "nextCheckAt": null
       },
       {
-        "name": "Google News",
-        "status": "ok",
-        "nextCheckAt": null
-      },
-      {
         "name": "Sumo 구독 할인",
         "status": "ok",
         "nextCheckAt": null
@@ -10591,47 +10396,113 @@
         "nextCheckAt": null
       },
       {
+        "name": "Google",
+        "status": "no_relevant_results",
+        "nextCheckAt": "2026-12-17T19:19:38Z"
+      },
+      {
+        "name": "Naver",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Bing",
+        "status": "no_relevant_results",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Bing RSS",
+        "status": "no_relevant_results",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Public tool directory",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Official links: lovable",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Sitemap: lovable",
+        "status": "no_relevant_results",
+        "nextCheckAt": "2026-12-17T19:19:38Z"
+      },
+      {
+        "name": "Official links: krea",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Sitemap: krea",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Official links: claude",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Sitemap: claude",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Google News",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
         "name": "DealMirror",
+        "status": "ok",
+        "nextCheckAt": null
+      },
+      {
+        "name": "Dealify",
         "status": "ok",
         "nextCheckAt": null
       }
     ],
-    "candidateCount": 5594,
-    "rawCandidateCount": 6451,
-    "factChecks": 1512,
+    "candidateCount": 5606,
+    "rawCandidateCount": 6463,
+    "factChecks": 1514,
     "verifiedCatalogCount": 14,
     "catalogCount": 79,
     "metrics": {
       "candidateOutcomes": {
         "catalog_verified": 26,
-        "needs_dates": 193,
+        "needs_dates": 192,
         "needs_official": 16,
         "needs_service": 1389,
-        "needs_verification": 1011,
+        "needs_verification": 1013,
         "official_verified": 7,
         "partial_match": 33,
-        "pending": 2883,
+        "pending": 2893,
         "rejected": 857,
-        "unavailable": 36
+        "unavailable": 37
       },
       "catalogOutcomes": {
         "discovered_links": 559,
-        "known": 569,
-        "needs_identity": 2350,
+        "known": 570,
+        "needs_identity": 2351,
         "needs_price": 242,
+        "pending": 5,
         "rejected": 848,
-        "unavailable": 810,
+        "unavailable": 812,
         "verified": 26
       },
       "factCheckOutcomes": {
-        "needs_verification": 1471,
+        "needs_verification": 1473,
         "official_verified": 7,
         "partial_match": 34
       },
       "newServiceCount": 26,
       "verifiedPlanCount": 56,
       "candidatePlanCount": 61,
-      "rejectedLinkCount": 8574,
+      "rejectedLinkCount": 6905,
       "featureCoverage": {
         "android": 4,
         "familyMembers": 1,
@@ -10650,7 +10521,7 @@
       }
     },
     "latestRun": {
-      "startedAt": "2026-12-17T06:07:51Z",
+      "startedAt": "2026-12-17T13:19:38Z",
       "searchAttempts": 34,
       "newServices": 0,
       "factChecks": {
@@ -10666,10 +10537,47 @@
         "waitingOfficial": 0
       },
       "icons": {
-        "attempted": 0,
+        "attempted": 9,
         "updated": 0,
         "available": 70,
-        "failures": []
+        "failures": [
+          {
+            "service": "canva",
+            "reason": "cross_site_redirect,http_404"
+          },
+          {
+            "service": "duolingo",
+            "reason": "network_error,http_404"
+          },
+          {
+            "service": "expressvpn",
+            "reason": "http_404"
+          },
+          {
+            "service": "kakao",
+            "reason": "http_404"
+          },
+          {
+            "service": "kakao-drawer",
+            "reason": "cross_site_redirect"
+          },
+          {
+            "service": "kakao-webtoon",
+            "reason": "network_error"
+          },
+          {
+            "service": "midjourney",
+            "reason": "http_403"
+          },
+          {
+            "service": "nordvpn",
+            "reason": "http_403"
+          },
+          {
+            "service": "notion",
+            "reason": "http_404"
+          }
+        ]
       }
     }
   }
