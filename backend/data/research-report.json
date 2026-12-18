@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:14:18Z",
+  "generatedAt": "2026-12-18T21:14:01Z",
   "pipelineVersion": 5,
   "benefitChanges": {
     "new": 0,
@@ -10,15 +10,15 @@
   "catalogueServices": 80,
   "newServicesCumulative": 27,
   "newServicesThisRun": 0,
-  "candidatesRetained": 5738,
-  "candidatesIncludingRejected": 6595,
+  "candidatesRetained": 5756,
+  "candidatesIncludingRejected": 6613,
   "factCheckOutcomes": {
     "needs_verification": 1474,
     "official_verified": 7,
     "partial_match": 34
   },
   "latestRun": {
-    "startedAt": "2026-12-18T20:12:35Z",
+    "startedAt": "2026-12-18T21:12:51Z",
     "searchAttempts": 33,
     "newServices": 0,
     "factChecks": {
@@ -60,11 +60,11 @@
         "student": true
       },
       "checked": "2026-12-18",
-      "verifiedAt": "2026-12-18T20:14:18Z",
+      "verifiedAt": "2026-12-18T21:14:01Z",
       "firstSeen": "2026-11-11T08:37:25Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-18T20:14:18Z",
+        "checkedAt": "2026-12-18T21:14:01Z",
         "officialSource": "https://lovable.dev/students"
       }
     },
@@ -87,11 +87,11 @@
         "student": true
       },
       "checked": "2026-12-18",
-      "verifiedAt": "2026-12-18T20:14:18Z",
+      "verifiedAt": "2026-12-18T21:14:01Z",
       "firstSeen": "2026-10-27T15:02:51Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-18T20:14:18Z",
+        "checkedAt": "2026-12-18T21:14:01Z",
         "officialSource": "https://www.spotify.com/kr/premium/"
       }
     },
@@ -115,11 +115,11 @@
         "newCustomer": true
       },
       "checked": "2026-12-18",
-      "verifiedAt": "2026-12-18T20:14:18Z",
+      "verifiedAt": "2026-12-18T21:14:01Z",
       "firstSeen": "2026-10-27T14:55:54Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-18T20:14:18Z",
+        "checkedAt": "2026-12-18T21:14:01Z",
         "officialSource": "https://www.apple.com/kr/apple-music/"
       }
     },
@@ -137,11 +137,11 @@
       "endsKnown": false,
       "audience": {},
       "checked": "2026-12-18",
-      "verifiedAt": "2026-12-18T20:14:18Z",
+      "verifiedAt": "2026-12-18T21:14:01Z",
       "firstSeen": "2026-10-25T09:41:23Z",
       "factCheck": {
         "status": "official_verified",
-        "checkedAt": "2026-12-18T20:14:18Z",
+        "checkedAt": "2026-12-18T21:14:01Z",
         "officialSource": "https://surfshark.com/pricing"
       }
     }
@@ -1365,31 +1365,6 @@
       "nextCheckAt": "2026-12-13T12:08:59Z"
     },
     {
-      "name": "Official links: nordvpn",
-      "status": "unavailable",
-      "nextCheckAt": "2026-12-15T05:58:20Z"
-    },
-    {
-      "name": "Official links: expressvpn",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Sitemap: expressvpn",
-      "status": "unavailable",
-      "nextCheckAt": "2026-12-15T05:58:20Z"
-    },
-    {
-      "name": "Official links: protonvpn",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Sitemap: protonvpn",
-      "status": "no_relevant_results",
-      "nextCheckAt": "2026-12-14T23:35:37Z"
-    },
-    {
       "name": "Official links: microsoft365",
       "status": "ok",
       "nextCheckAt": null
@@ -1770,11 +1745,6 @@
       "nextCheckAt": null
     },
     {
-      "name": "Dealify",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
       "name": "Google",
       "status": "no_relevant_results",
       "nextCheckAt": "2026-12-18T22:20:07Z"
@@ -1815,26 +1785,6 @@
       "nextCheckAt": null
     },
     {
-      "name": "Naver",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Bing",
-      "status": "no_relevant_results",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Bing RSS",
-      "status": "no_relevant_results",
-      "nextCheckAt": null
-    },
-    {
-      "name": "Public tool directory",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
       "name": "Official links: amazon-prime",
       "status": "ok",
       "nextCheckAt": null
@@ -1860,11 +1810,6 @@
       "nextCheckAt": "2026-12-19T02:12:35Z"
     },
     {
-      "name": "Google News",
-      "status": "ok",
-      "nextCheckAt": null
-    },
-    {
       "name": "Sumo 구독 할인",
       "status": "ok",
       "nextCheckAt": null
@@ -1880,28 +1825,83 @@
       "nextCheckAt": null
     },
     {
+      "name": "Naver",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Bing",
+      "status": "no_relevant_results",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Bing RSS",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Public tool directory",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Official links: nordvpn",
+      "status": "unavailable",
+      "nextCheckAt": "2026-12-19T21:12:51Z"
+    },
+    {
+      "name": "Official links: expressvpn",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Sitemap: expressvpn",
+      "status": "unavailable",
+      "nextCheckAt": "2026-12-19T21:12:51Z"
+    },
+    {
+      "name": "Official links: protonvpn",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Sitemap: protonvpn",
+      "status": "no_relevant_results",
+      "nextCheckAt": "2026-12-19T03:12:51Z"
+    },
+    {
+      "name": "Google News",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
       "name": "DealMirror",
+      "status": "ok",
+      "nextCheckAt": null
+    },
+    {
+      "name": "Dealify",
       "status": "ok",
       "nextCheckAt": null
     }
   ],
   "retrieval": {
     "outcomes": {
-      "captcha": 4,
-      "cross_site_redirect": 69,
-      "deferred_captcha": 4,
-      "deferred_cross_site_redirect": 8,
-      "deferred_http_403": 23,
-      "deferred_http_404": 3,
+      "captcha": 5,
+      "cross_site_redirect": 71,
+      "deferred_captcha": 5,
+      "deferred_cross_site_redirect": 11,
+      "deferred_http_403": 27,
+      "deferred_http_404": 4,
       "deferred_render_budget_exhausted": 6,
-      "deferred_render_http_403": 4,
-      "gzip": 8,
+      "deferred_render_http_403": 5,
+      "gzip": 10,
       "http_302": 2,
       "http_403": 64,
-      "http_404": 39,
+      "http_404": 40,
       "http_500": 11,
-      "non_public_url": 2,
-      "ok": 480,
+      "non_public_url": 3,
+      "ok": 576,
       "parse_error": 2,
       "render_budget_exhausted": 73,
       "render_http_403": 6,
@@ -1909,9 +1909,24 @@
       "tls_error": 6,
       "unexpected_content_type": 11
     },
-    "cacheHitsThisRun": 13,
-    "renderAttemptsThisRun": 10,
+    "cacheHitsThisRun": 23,
+    "renderAttemptsThisRun": 9,
     "recentFailures": [
+      {
+        "url": "https://www.cnet.com/tech/services-and-software/nordvpn-review/",
+        "reason": "captcha",
+        "nextCheckAt": "2026-12-19T21:14:01Z"
+      },
+      {
+        "url": "https://personaforce.ai/",
+        "reason": "non_public_url",
+        "nextCheckAt": "2026-12-19T05:14:01Z"
+      },
+      {
+        "url": "https://www.zoom.com/en/products/virtual-meetings/",
+        "reason": "cross_site_redirect",
+        "nextCheckAt": "2026-12-19T09:14:01Z"
+      },
       {
         "url": "https://www.tving.com/live/C01723",
         "reason": "cross_site_redirect",
@@ -2045,21 +2060,6 @@
       {
         "url": "https://event.sessions.us/kwhero/mastering-keyword-research-&-content-creation-with-kwhero-ai",
         "reason": "non_public_url",
-        "nextCheckAt": "2026-12-19T04:22:20Z"
-      },
-      {
-        "url": "https://help.hubhopper.com/hc/en-us/articles/360001723116-How-to-Migrate-Your-Podcast-to-Hubhopper-",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-19T16:22:20Z"
-      },
-      {
-        "url": "https://www.canva.com/",
-        "reason": "http_403",
-        "nextCheckAt": "2026-12-19T16:22:20Z"
-      },
-      {
-        "url": "https://www.duolingo.com/",
-        "reason": "render_budget_exhausted",
         "nextCheckAt": "2026-12-19T04:22:20Z"
       }
     ]
